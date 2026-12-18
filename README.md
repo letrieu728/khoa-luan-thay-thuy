@@ -81,7 +81,11 @@ Làm trọn bài này trước, chưa mở phần huấn luyện của TKG-Think
 đoán rõ vì sao pipeline không chạy được trên nền tảng miễn phí kèm phương án đã thử.
 Chưa đạt điều kiện này thì chưa chuyển bài.
 
-### Bài 2 - TKG-Thinker (tuần 3-4)
+### Bài 2 - TKG-Thinker (tuần 3-4, khóa cho tới khi xong bài 1)
+
+Chưa nghiên cứu xong PersonalAI 2.0 thì chưa làm TKG-Thinker. Kết quả tầng A dưới đây
+là phần đã làm sớm trước khi chốt thứ tự này, giữ nguyên làm mốc so sánh, không mở
+thêm việc mới của TKG-Thinker cho tới khi bài 1 đạt điều kiện qua bài ở trên.
 
 - [x] **T0 - Sửa lỗi repo và dựng dữ liệu.** Năm lỗi của repo gốc đã xác nhận và có bản
   sửa sẵn; corpus MULTITQ đã dựng, mã băm đã ghi.
