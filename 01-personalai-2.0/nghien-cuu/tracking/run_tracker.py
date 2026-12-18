@@ -91,6 +91,26 @@ class RunTracker:
             for k, v in clean.items():
                 self._tb.add_scalar(k, v, step)
 
+    def log_qa(self, idx, latency_s, em, contains_gold=None, llm_calls=None):
+        """Log mot cau QA kem trung binh tich luy, de W&B tu sinh duong cong
+        chat luong va do tre theo thu tu cau nhu form bao cao bai bao."""
+        if not hasattr(self, "_qa"):
+            self._qa = []
+        self._qa.append((latency_s, em))
+        n = len(self._qa)
+        metrics = {
+            "qa/latency_s": latency_s,
+            "qa/em": em,
+            "qa/em_cum": sum(e for _, e in self._qa) / n,
+            "qa/latency_mean_cum": sum(l for l, _ in self._qa) / n,
+            "qa/n_done": n,
+        }
+        if contains_gold is not None:
+            metrics["qa/contains_gold"] = contains_gold
+        if llm_calls is not None:
+            metrics["qa/llm_calls"] = llm_calls
+        self.log(step=idx, metrics=metrics)
+
     def log_system(self, step):
         """RAM/VRAM hien tai (do that tu he thong, khong uoc luong)."""
         metrics = {}

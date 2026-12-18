@@ -40,7 +40,29 @@ không tạo tracking giả. Chưa chạy thật thì chưa có biểu đồ th�
 
 ## Trạng thái hiện tại
 
-Chưa có lần chạy thật P1 hoàn chỉnh nên chưa có biểu đồ tracking thật nào.
-Code trên chỉ phát huy khi Triệu chạy notebook trên Kaggle/Colab có GPU và đặt
-khóa W&B. Số chẩn đoán TF-IDF trong `../ket-qua-chay-thu-nhe.json` là log số thật
-của lần chạy nhẹ trong VM, không kèm biểu đồ vẽ lại.
+Lượt P1 Version 6 trên Kaggle bắt đầu chạy 18/12/2026, run W&B:
+https://wandb.ai/24022750-vietnamnet/personalai-2.0/runs/wtmwuk2p
+Biểu đồ sinh thật trên W&B trong lúc chạy. Số chẩn đoán TF-IDF trong
+`../ket-qua-chay-thu-nhe.json` là log số thật của lần chạy nhẹ trong VM,
+không kèm biểu đồ vẽ lại.
+
+## Bố cục panel W&B theo form bài báo gốc
+
+Sắp xếp workspace/report trên W&B thành các mục như cấu trúc kết quả của
+bài báo, mỗi panel ghi tên run, cấu hình, cỡ mẫu:
+
+1. Dựng đồ thị (Memorize): đường `memorize/docs_done` và
+   `memorize/docs_per_min` theo thời gian.
+2. Độ trễ hỏi đáp: đường `qa/latency_s` từng câu và `qa/latency_mean_cum`,
+   mốc tham chiếu 115 giây/câu của bài báo ghi rõ nguồn.
+3. Chất lượng hỏi đáp: đường `qa/em_cum` theo số câu đã trả lời.
+4. Ablation 3 cấu hình (P2/P3): biểu đồ cột từ `summary/qa_em_rate` của
+   3 run BS+NR plan bật, BS+NR plan tắt, BS+WC plan bật, kèm khoảng tin
+   cậy tính từ điểm từng câu và cỡ mẫu.
+5. Đánh đổi chất lượng - chi phí: điểm `summary/qa_em_rate` theo
+   `summary/qa_latency_mean_s` hoặc số lượt gọi LLM trung bình, mỗi điểm
+   một cấu hình.
+6. Hệ thống: RAM/VRAM theo bước.
+
+Metric tích lũy `qa/em_cum`, `qa/latency_mean_cum`, `qa/n_done` và
+`qa/llm_calls` log qua `RunTracker.log_qa` từ các lượt P2/P3.
