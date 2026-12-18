@@ -53,3 +53,41 @@ P2 dự kiến 100 câu HotpotQA (chưa khởi động, chờ chốt nền tản
 2. Quyết định sửa driver `neo4j`/fallback rồi chạy lại P1 để có EM đáng tin, hay ghi
    nhận lượt này là degraded và đi tiếp.
 3. Không khởi động P2 khi chưa chốt nền tảng và phạm vi đồ thị.
+
+## Cập nhật Version 9 (chạy lại sau khi sửa Neo4j, kiểm tra 17:34-17:43 18/12/2026)
+
+- Version 9, Private, GPU T4 x2, bắt đầu 16:53:52 18/12/2026 (+07), chạy 24 phút 21 giây
+  ("1461.4 second run - successful"), Output 36 file, `pai-p1-results.tgz` 148,58 kB.
+- W&B run: https://wandb.ai/24022750-vietnamnet/personalai-2.0/runs/6wtx9pzh
+  (số đọc từ log Kaggle/summary.json; giao diện W&B vẫn chưa đăng nhập được,
+  chuyển hướng forge.coreweave.com trả 404 khi chưa đăng nhập).
+- Memorize: 20 tài liệu, 8,62 phút, 2,319 tài liệu/phút, exit 0
+  (dòng tóm tắt W&B trong log: 2,335 tài liệu/phút).
+- QA: 20 câu, n_ok 20, n_error 0, EM 2/20, contains_gold 8/20,
+  độ trễ trung bình 16,1 giây/câu, max 31,1 giây. summary.json không công bố
+  p50/p95/min/tổng chính xác; độ trễ từng câu làm tròn (giây):
+  20, 17, 31, 11, 13, 24, 11, 11, 14, 14, 21, 26, 24, 18, 12, 10, 14, 9, 13, 11.
+- RAM: đầu lượt 1,85/31,35 GB, VRAM 0,0 GB; cuối lượt RAM 6,77/31,35 GB,
+  VRAM không có số trong đoạn log đọc được. Chưa tách được RAM/VRAM riêng
+  Memorize so với QA ở lượt này.
+- Driver Neo4j có mặt ("OK neo4j driver 6.4.1"), log không còn
+  "GraphRetriever"/"fallback"/"in-memory". Còn một Traceback không làm hỏng lượt:
+  `AttributeError: 'Neo4jGraphConnector' object has no attribute 'execute_query'`
+  ở nhánh kiểm tra/đếm nút đồ thị; chưa rõ có ảnh hưởng truy hồi QA ngoài
+  cell kiểm tra hay không, nên chưa coi chất lượng QA là sạch hoàn toàn.
+- Lỗi log W&B: cảnh báo step không tăng đơn điệu ở QA step 0-16
+  ("Tried to log to step 0 that is less than the current step 17"),
+  bản tải cuối ghi "uploading history steps 17-19"; lịch sử từng câu QA 0-16
+  trên W&B nhiều khả năng đã bị rớt, số tổng vẫn có trong summary.
+- Nhiều đáp án là `<|NotEnoughtInfo|>`; đáp án đúng mẫu: câu 3 "No" (gold "no"),
+  câu 6 "Eenasul Fateh" khớp gold. EM tăng 0/20 (V8) lên 2/20 (V9) nhưng
+  không quy riêng cho thay đổi driver nếu chưa đối chiếu toàn bộ log hai lượt.
+
+### Ước tính P2 suy từ V9
+
+- QA 100 câu: 100 x 16,1 giây = khoảng 26,8 phút.
+- Memorize: khoảng 43,1 phút cho mỗi 100 tài liệu (2,319 tài liệu/phút).
+- Setup/đóng gói suy ra: tổng 24,4 phút trừ Memorize 8,62 phút và QA khoảng
+  5,4 phút còn khoảng 10,4 phút.
+- Chưa khởi động P2; chờ chốt nền tảng và phạm vi đồ thị, và đăng nhập
+  W&B/CoreWeave để kiểm chứng run + hoàn thiện report riêng tư.
