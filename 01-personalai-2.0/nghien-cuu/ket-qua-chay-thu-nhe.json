@@ -1,0 +1,382 @@
+{
+ "note": "Chan doan TF-IDF, khong phai tai hien PersonalAI 2.0 (khong KG, khong LLM, khong planning).",
+ "data": {
+  "qa_pairs": 2000,
+  "contexts": 3933
+ },
+ "runs": [
+  {
+   "pool": "P1_20cau_pool40",
+   "n_questions": 20,
+   "n_docs": 40,
+   "seconds": 0.01,
+   "methods": {
+    "single": {
+     "recall@2": 0.975,
+     "recall@5": 0.975,
+     "recall@10": 0.975,
+     "both@2": 0.95,
+     "both@5": 0.95,
+     "both@10": 0.95,
+     "any@2": 1.0,
+     "any@5": 1.0,
+     "any@10": 1.0,
+     "mrr_first_gold": 1.0,
+     "answer_in_top2_rate_non_yesno": 0.9333,
+     "answer_in_top5_rate_non_yesno": 0.9333,
+     "n_non_yesno": 15
+    },
+    "iter2": {
+     "recall@2": 0.975,
+     "recall@5": 0.975,
+     "recall@10": 0.975,
+     "both@2": 0.95,
+     "both@5": 0.95,
+     "both@10": 0.95,
+     "any@2": 1.0,
+     "any@5": 1.0,
+     "any@10": 1.0,
+     "mrr_first_gold": 1.0,
+     "answer_in_top2_rate_non_yesno": 0.9333,
+     "answer_in_top5_rate_non_yesno": 0.9333,
+     "n_non_yesno": 15
+    }
+   }
+  },
+  {
+   "pool": "P2_100cau_pool200",
+   "n_questions": 100,
+   "n_docs": 200,
+   "seconds": 0.05,
+   "methods": {
+    "single": {
+     "recall@2": 0.915,
+     "recall@5": 0.975,
+     "recall@10": 0.985,
+     "both@2": 0.83,
+     "both@5": 0.95,
+     "both@10": 0.97,
+     "any@2": 1.0,
+     "any@5": 1.0,
+     "any@10": 1.0,
+     "mrr_first_gold": 1.0,
+     "answer_in_top2_rate_non_yesno": 0.8409,
+     "answer_in_top5_rate_non_yesno": 0.9545,
+     "n_non_yesno": 88
+    },
+    "iter2": {
+     "recall@2": 0.915,
+     "recall@5": 0.965,
+     "recall@10": 0.98,
+     "both@2": 0.83,
+     "both@5": 0.93,
+     "both@10": 0.96,
+     "any@2": 1.0,
+     "any@5": 1.0,
+     "any@10": 1.0,
+     "mrr_first_gold": 1.0,
+     "answer_in_top2_rate_non_yesno": 0.8409,
+     "answer_in_top5_rate_non_yesno": 0.9318,
+     "n_non_yesno": 88
+    }
+   }
+  },
+  {
+   "pool": "P2_100cau_pool3933",
+   "n_questions": 100,
+   "n_docs": 3933,
+   "seconds": 0.51,
+   "methods": {
+    "single": {
+     "recall@2": 0.825,
+     "recall@5": 0.9,
+     "recall@10": 0.92,
+     "both@2": 0.66,
+     "both@5": 0.8,
+     "both@10": 0.84,
+     "any@2": 0.99,
+     "any@5": 1.0,
+     "any@10": 1.0,
+     "mrr_first_gold": 0.9925,
+     "answer_in_top2_rate_non_yesno": 0.75,
+     "answer_in_top5_rate_non_yesno": 0.8295,
+     "n_non_yesno": 88
+    },
+    "iter2": {
+     "recall@2": 0.76,
+     "recall@5": 0.875,
+     "recall@10": 0.915,
+     "both@2": 0.52,
+     "both@5": 0.75,
+     "both@10": 0.83,
+     "any@2": 1.0,
+     "any@5": 1.0,
+     "any@10": 1.0,
+     "mrr_first_gold": 0.995,
+     "answer_in_top2_rate_non_yesno": 0.6818,
+     "answer_in_top5_rate_non_yesno": 0.8068,
+     "n_non_yesno": 88
+    }
+   }
+  }
+ ],
+ "error_analysis_P2_fullpool": {
+  "single_fail_both@2": 34,
+  "of": 100,
+  "iter2_rescued_both@2": 6,
+  "examples_10": [
+   {
+    "qa_idx": 1,
+    "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+    "answer": "Chief of Protocol",
+    "gold_titles": [
+     "Kiss and Tell (1945 film)",
+     "Shirley Temple"
+    ],
+    "single_top5": [
+     "Kiss and Tell (1945 film)",
+     "A Woman Called Moses",
+     "November (2004 film)",
+     "Woman's Era",
+     "As One (film)"
+    ],
+    "iter2_top5": [
+     "Kiss and Tell (1945 film)",
+     "As One (film)",
+     "I&quot;s",
+     "Robert Aldrich",
+     "1945 VFL Grand Final"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": false
+   },
+   {
+    "qa_idx": 2,
+    "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+    "answer": "Animorphs",
+    "gold_titles": [
+     "The Hork-Bajir Chronicles",
+     "Animorphs"
+    ],
+    "single_top5": [
+     "Animorphs",
+     "Ursula K. Le Guin",
+     "Young adult fiction",
+     "The Hork-Bajir Chronicles",
+     "Alien Intelligence (Palladium Books)"
+    ],
+    "iter2_top5": [
+     "Animorphs",
+     "The Hork-Bajir Chronicles",
+     "Ursula K. Le Guin",
+     "Young adult fiction",
+     "Alien Intelligence (Palladium Books)"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": true
+   },
+   {
+    "qa_idx": 4,
+    "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+    "answer": "Greenwich Village, New York City",
+    "gold_titles": [
+     "Big Stone Gap (film)",
+     "Adriana Trigiani"
+    ],
+    "single_top5": [
+     "Big Stone Gap (film)",
+     "Robert Stone (novelist)",
+     "Mind the Gap Theatre",
+     "St. Paul's School (Garden City, New York)",
+     "Garden City, New York"
+    ],
+    "iter2_top5": [
+     "Big Stone Gap (film)",
+     "Robert Stone (novelist)",
+     "Mind the Gap Theatre",
+     "2009 Big 12 Conference football season",
+     "Rolling Stone"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": false
+   },
+   {
+    "qa_idx": 5,
+    "question": "2014 S/S is the debut album of a South Korean boy group that was formed by who?",
+    "answer": "YG Entertainment",
+    "gold_titles": [
+     "2014 S/S",
+     "Winner (band)"
+    ],
+    "single_top5": [
+     "2014 S/S",
+     "Boy (album)",
+     "Winner (band)",
+     "D.O. (entertainer)",
+     "The Boy Next Door (album)"
+    ],
+    "iter2_top5": [
+     "2014 S/S",
+     "Winner (band)",
+     "Boy (album)",
+     "D.O. (entertainer)",
+     "The Boy Next Door (album)"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": true
+   },
+   {
+    "qa_idx": 7,
+    "question": "The arena where the Lewiston Maineiacs played their home games can seat how many people?",
+    "answer": "3,677 seated",
+    "gold_titles": [
+     "Lewiston Maineiacs",
+     "Androscoggin Bank Colisée"
+    ],
+    "single_top5": [
+     "Lewiston Maineiacs",
+     "PPG Paints Arena",
+     "Manchester Arena",
+     "Androscoggin Bank Colisée",
+     "Arena of Khazan"
+    ],
+    "iter2_top5": [
+     "Lewiston Maineiacs",
+     "Androscoggin Bank Colisée",
+     "PPG Paints Arena",
+     "Manchester Arena",
+     "Arena of Khazan"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": true
+   },
+   {
+    "qa_idx": 11,
+    "question": "What screenwriter with credits for \"Evolution\" co-wrote a film starring Nicolas Cage and Téa Leoni?",
+    "answer": "David Weissman",
+    "gold_titles": [
+     "David Weissman",
+     "The Family Man"
+    ],
+    "single_top5": [
+     "The Family Man",
+     "Nicolas Cage",
+     "David Weissman",
+     "Lady in a Cage",
+     "A Summer in the Cage"
+    ],
+    "iter2_top5": [
+     "The Family Man",
+     "David Weissman",
+     "Nicolas Cage",
+     "A Summer in the Cage",
+     "Lady in a Cage"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": true
+   },
+   {
+    "qa_idx": 14,
+    "question": "The football manager who recruited David Beckham managed Manchester United during what timeframe?",
+    "answer": "from 1986 to 2013",
+    "gold_titles": [
+     "1995–96 Manchester United F.C. season",
+     "Alex Ferguson"
+    ],
+    "single_top5": [
+     "David Beckham",
+     "Manchester United F.C.",
+     "Manchester United F.C. in European football",
+     "1995–96 Manchester United F.C. season",
+     "Alex Ferguson"
+    ],
+    "iter2_top5": [
+     "David Beckham",
+     "1995–96 Manchester United F.C. season",
+     "Manchester United F.C.",
+     "Manchester United F.C. in European football",
+     "David Weissman"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": false
+   },
+   {
+    "qa_idx": 18,
+    "question": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?",
+    "answer": "1969 until 1974",
+    "gold_titles": [
+     "Roger O. Egeberg",
+     "Richard Nixon"
+    ],
+    "single_top5": [
+     "Roger O. Egeberg",
+     "Nelson Rockefeller",
+     "Edward C. Hugler",
+     "Vivian Pinn",
+     "John F. Kelly"
+    ],
+    "iter2_top5": [
+     "Roger O. Egeberg",
+     "Roger Ebert",
+     "Nelson Rockefeller",
+     "Edward C. Hugler",
+     "Roger Donaldson"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": false
+   },
+   {
+    "qa_idx": 20,
+    "question": "Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?",
+    "answer": "Pedro Rodríguez",
+    "gold_titles": [
+     "Formula One drivers from Mexico",
+     "Sergio Pérez"
+    ],
+    "single_top5": [
+     "Formula One drivers from Mexico",
+     "Force India VJM10",
+     "Car and Driver",
+     "Sergio Pérez",
+     "Esteban Ocon"
+    ],
+    "iter2_top5": [
+     "Formula One drivers from Mexico",
+     "Phil Hill",
+     "1974 South African Grand Prix",
+     "Force India VJM10",
+     "Esteban Ocon"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": false
+   },
+   {
+    "qa_idx": 25,
+    "question": "Who was the writer of These Boots Are Made for Walkin' and who died in 2007?",
+    "answer": "Barton Lee Hazlewood",
+    "gold_titles": [
+     "These Boots Are Made for Walkin'",
+     "Lee Hazlewood"
+    ],
+    "single_top5": [
+     "These Boots Are Made for Walkin'",
+     "Ugg boots",
+     "Big for Your Boots",
+     "Swiss made",
+     "What Are Little Boys Made Of?"
+    ],
+    "iter2_top5": [
+     "These Boots Are Made for Walkin'",
+     "Ugg boots",
+     "Big for Your Boots",
+     "Swiss made",
+     "What Are Little Boys Made Of?"
+    ],
+    "single_both@2": false,
+    "iter2_both@2": false
+   }
+  ]
+ },
+ "total_seconds": 0.67,
+ "peak_rss_mb": 45.8
+}
