@@ -30,6 +30,7 @@ class RunTracker:
         self._mlflow = None
         self._tb = None
         self._t0 = time.time()
+        self._step_counter = 0
 
         # Weights & Biases: chi khi co WANDB_API_KEY trong moi truong
         # (dat qua Kaggle Secrets / Colab Secrets, khong ghi khoa vao notebook).
@@ -82,6 +83,8 @@ class RunTracker:
     def log(self, step, metrics):
         """Log metric cua buoc chay that. metrics: dict ten -> so."""
         clean = {k: float(v) for k, v in metrics.items() if v is not None}
+        self._step_counter += 1
+        step = self._step_counter  # step don dieu, tranh W&B rot lich su QA
         self._write_local({"event": "log", "step": step, "metrics": clean})
         if self._wandb is not None:
             self._wandb.log(clean, step=step)
