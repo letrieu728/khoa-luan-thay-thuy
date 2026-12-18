@@ -1,0 +1,16 @@
+# Du lieu lon va trong so mo hinh - tai lai theo data/README.md
+data/*
+!data/README.md
+*.safetensors
+*.zip
+corpus_full.jsonl
+multitq/
+hotpotqa-full/
+e5-base-v2/
+
+# Moi truong va file tam
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log.tmp

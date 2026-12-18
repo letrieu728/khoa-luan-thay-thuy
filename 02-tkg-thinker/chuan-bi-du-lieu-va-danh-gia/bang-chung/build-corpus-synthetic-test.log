@@ -1,0 +1,39 @@
+# Build corpus — synthetic validation log (22/11/2026, evening +07)
+
+Command:
+  rm -rf /tmp/kg-sample && mkdir -p /tmp/kg-sample
+  (7-line synthetic train.txt: 1 duplicate, 1 malformed line, 1 bad date;
+   1-line valid.txt; empty test.txt)
+  python3 t0-data/build_corpus.py --kg-dir /tmp/kg-sample --out /tmp/kg-sample/corpus_full.jsonl
+
+Script output:
+{
+  "input_lines": 7,
+  "malformed": 1,
+  "bad_date": 1,
+  "duplicates": 1,
+  "output_lines": 4,
+  "output_bytes": 409,
+  "output_sha256": "4a674ff2ca3e9769677c6fb14c15da9c4927413dae1b64c5bc05cce678602207",
+  "first_time": "2005-01-10",
+  "last_time": "2015-12-13"
+}
+
+Output corpus_full.jsonl:
+{"id": 0, "contents": "Togo Request a meeting Head of Government (Togo) at 2005-01-10", "time": "2005-01-10"}
+{"id": 1, "contents": "Jack Straw Make a visit Iraq at 2005-03-14", "time": "2005-03-14"}
+{"id": 2, "contents": "China Express intent to cooperate Ethiopia at 2006-06-20", "time": "2006-06-20"}
+{"id": 3, "contents": "Aam Aadmi Party Negotiate with Harish Rawat at 2015-12-13", "time": "2015-12-13"}
+
+Assertion checks (plain python, on the script's own output):
+  - ids sequential 0..3: PASS
+  - fields exactly {id, contents, time}: PASS
+  - rows sorted by time ascending: PASS
+  - every contents matches server regex (\d{4}-\d{2}-\d{2}) and agent regex (\bat\s+YYYY...): PASS
+  - expected 4 unique valid rows: PASS
+
+Result: SYNTHETIC VALIDATION PASSED.
+Note: the script has NOT yet run on real KG data (Dataset.zip not downloaded
+in this session, per task constraint). T0 must run it on the real files and
+re-check the stats.
+Sample data removed afterwards (rm -rf /tmp/kg-sample).

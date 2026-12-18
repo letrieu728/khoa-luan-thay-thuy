@@ -1,0 +1,9 @@
+# SHA-256 — dữ liệu HotpotQA đầy đủ cho P2 (dataset dzigen/PAI-2_PreprocessedBenchmarks)
+# Ngày tải 3 file mới: 22/11/2026 tối (+07). Kích thước đã đối chiếu với API
+# (evidence/04-hf-tree-hotpotqa.json) trước khi tải; tất cả khớp.
+# File hotpotqa_qa_pairs.csv đã tải từ Giai đoạn 0 (22/11 trưa), KHÔNG tải lại.
+# Đường dẫn trong file này tính từ prep-2026-11-22/.
+0e6aad3ad6af533f7001708dee6265e12dee52eb2f504f8c521b1da2422c4686  hotpotqa-full/relevant_contexts.csv  (1752262 byte)
+1ad926a3423337d79f398aa7560fd9f08307eb691b6f071905faac3a41922b37  hotpotqa-full/stats.json  (292 byte)
+f95c9f5ec302feb4d58f0ed25d045488329073a728c8c9ba2a09e08c4b0dc294  hotpotqa-full/tmp_hotpotqa_cntx.csv  (6333869 byte)
+817f2c236142dc8e8158359a77a86841559d6c559378162855f2971a2cb6d6fe  hotpotqa_qa_pairs.csv  (232177 byte, đã tải ở Giai đoạn 0)

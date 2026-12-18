@@ -1,0 +1,32 @@
+VM environment check — 2026-11-22T13:25:56+00:00 (re-run; first run 20:25:46 +07 output shown but tee failed: evidence/ did not exist yet)
+--- docker ---
+/bin/bash: line 1: docker: command not found
+/bin/bash: line 1: docker: command not found
+--- nvidia-smi ---
+/bin/bash: line 1: nvidia-smi: command not found
+--- dvc ---
+--- cpu/mem/disk ---
+4
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       7.0Gi       152Mi        75Mi       954Mi       775Mi
+Swap:          1.0Gi       188Mi       835Mi
+/dev/mapper/rv  150G  9.7G  140G   7% /home/hatch
+--- python ---
+Python 3.12.3
+--- repo sizes (plain listing, no code executed) ---
+308M	personalai-repo
+3.7M	tkg-repo
+3240
+226
+--- hotpotqa csv ---
+-rw-rw---- 1 root nogroup 232177 Nov 22 13:25 hotpotqa_qa_pairs.csv
+817f2c236142dc8e8158359a77a86841559d6c559378162855f2971a2cb6d6fe  hotpotqa_qa_pairs.csv
+2001 hotpotqa_qa_pairs.csv
+--- thesis pdf ---
+-rw-rw---- 1 root nogroup 3.1M Nov 12 14:04 ../AnhNTT_Luan-an_27-11-2025.pdf
+Author:          Ngan Pham Thi
+Creator:         Microsoft® Word for Microsoft 365
+Producer:        Microsoft® Word for Microsoft 365
+CreationDate:    Thu Nov 27 05:47:49 2025 UTC
+ModDate:         Thu Nov 27 05:47:49 2025 UTC
+Custom Metadata: no

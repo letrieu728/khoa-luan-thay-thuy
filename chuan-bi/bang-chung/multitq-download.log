@@ -1,0 +1,28 @@
+=== MULTITQ download started: 2026-11-22 13:44:18 UTC ===
+--- train.json ---
+attempt 1: curl -fL https://huggingface.co/datasets/chenziyang/MultiTQ/resolve/main/train.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1148  100  1148    0     0   1783      0 --:--:-- --:--:-- --:--:--  1785
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0  130M    0 15638    0     0   8040      0  4:43:08  0:00:01  4:43:07  155k 25  130M   25 32.7M    0     0  11.3M      0  0:00:11  0:00:02  0:00:09 31.4M 66  130M   66 87.2M    0     0  22.4M      0  0:00:05  0:00:03  0:00:02 42.7M100  130M  100  130M    0     0  27.9M      0  0:00:04  0:00:04 --:--:-- 46.2M
+RESULT train.json: downloaded, size 136586564 byte
+--- dev.json ---
+attempt 1: curl -fL https://huggingface.co/datasets/chenziyang/MultiTQ/resolve/main/dev.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1138  100  1138    0     0   1982      0 --:--:-- --:--:-- --:--:--  1982100  1138  100  1138    0     0   1982      0 --:--:-- --:--:-- --:--:--  1982
+  0 19.3M    0 15643    0     0  10708      0  0:31:37  0:00:01  0:31:36 10708100 19.3M  100 19.3M    0     0   9.7M      0  0:00:01  0:00:01 --:--:-- 37.3M
+RESULT dev.json: downloaded, size 20317458 byte
+--- test.json ---
+attempt 1: curl -fL https://huggingface.co/datasets/chenziyang/MultiTQ/resolve/main/test.json
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1146  100  1146    0     0   4423      0 --:--:-- --:--:-- --:--:--  4424100  1146  100  1146    0     0   4422      0 --:--:-- --:--:-- --:--:--  4407
+  0 18.3M    0  148k    0     0   121k      0  0:02:34  0:00:01  0:02:33  121k100 18.3M  100 18.3M    0     0  9996k      0  0:00:01  0:00:01 --:--:-- 27.4M
+RESULT test.json: downloaded, size 19266816 byte
+=== verification ===
+train.json: 136586564 byte, sha256 89ce10b4a1ca9b53b75a1a8d6935e70d8381457cfa36dfe92a51f483ebd3a044 [OK]
+dev.json: 20317458 byte, sha256 ad0dfe7c94dfdd7c00b4df22896d8cb3df3b860f1e5e10cd1ae110ab9791bbb7 [OK]
+test.json: 19266816 byte, sha256 d9bf3bf23b489ecc76c7940510c718260a42350d934a6edc1c1c7efcd5238fee [OK]
+overall exit: 0
+=== MULTITQ download finished: 2026-11-22 13:44:27 UTC ===

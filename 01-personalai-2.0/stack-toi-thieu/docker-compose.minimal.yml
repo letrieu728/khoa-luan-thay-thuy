@@ -1,0 +1,208 @@
+# docker-compose.minimal.yml — DRAFT cho P0 (PersonalAI 2.0)
+#
+# Nguồn: deployment/docker-compose.yaml (15 service, HEAD fb65119) + notebooks/kg_building/docker-compose.yaml
+# (stack KG-building của chính tác giả) + notebooks/kg_building/create/kgconn_params.yaml
+# (vendor được pipeline chọn: neo4j / qdrant dense / opensearch BM25 / mongo KV / redis KV / sqlite stats).
+#
+# CÁCH DÙNG (ở P0, trên máy cá nhân có Docker Desktop):
+#   1. Copy file này + .env.example vào personalai-repo/deployment/
+#      (đặt tên docker-compose.minimal.yml; đổi .env.example thành .env.minimal).
+#   2. docker compose -f docker-compose.minimal.yml --env-file .env.minimal up -d
+#   3. Chỉ chạy 6 service mặc định. Service `workspace` nằm trong profile "workspace"
+#      (xem cuối file) — KHÔNG chạy mặc định.
+#
+# LƯU Ý QUAN TRỌNG:
+# - Mọi biến ${VAR} đều có giá trị mặc định (:-...) nên compose chạy được ngay cả khi
+#   thiếu file .env — đây là bản sửa lỗi "thiếu .env" của file gốc (mọi volume dùng
+#   ${VAR} không có giá trị mặc định, docker compose up sẽ lỗi).
+# - KHÔNG có service nào đặt trước GPU NVIDIA trong bản này. Ollama chạy bằng CPU nếu
+#   máy không có GPU (chậm hơn, vẫn chạy được cho P1 khói thử 20 câu). Khối GPU đã
+#   comment sẵn ở từng service để bật lại khi máy có NVIDIA GPU.
+# - Giới hạn RAM là giá trị NHÁP, cần kiểm chứng ở P0 với cấu hình máy thật (đang chờ
+#   thông tin máy cá nhân). Tổng limits 23G, tổng reservations 5,75G.
+# - Đây là BẢN NHÁP, chưa từng chạy. P0 phải kiểm chứng từng service lên được và
+#   pipeline kết nối được trước khi dùng cho P1.
+
+services:
+  # --- Graph DB: lưu đồ thị tri thức (object/thesis/episodic vertices) ---
+  neo4j:
+    container_name: personalai_min_neo4j
+    image: neo4j:5.21.0-enterprise
+    hostname: localhost
+    ports:
+      - "7474:7474"
+      - "7680:7687"
+    environment:
+      - NEO4J_AUTH=neo4j/password
+      - NEO4J_ACCEPT_LICENSE_AGREEMENT=yes
+    volumes:
+      - ${NEO4J_VOLUME:-./volumes/neo4j}:/data
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4G
+        reservations:
+          cpus: '1'
+          memory: 1G
+
+  # --- Vector DB (dense): embedding của nodes + triplets, metric Dot, dim 1024 ---
+  qdrant:
+    container_name: personalai_min_qdrant
+    image: qdrant/qdrant
+    hostname: localhost
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - ${QDRANT_VOLUME:-./volumes/qdrant}:/qdrant/storage
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4G
+        reservations:
+          cpus: '1'
+          memory: 1G
+
+  # --- Vector DB (sparse BM25): chỉ mục BM25 cho entity grounding ---
+  opensearch:
+    container_name: personalai_min_opensearch
+    image: opensearchproject/opensearch:2.11.0
+    hostname: localhost
+    ports:
+      - "9200:9200"
+      - "9600:9600"
+    environment:
+      - discovery.type=single-node
+      - ES_JAVA_OPTS=-Xms512m -Xmx512m
+      - cluster.routing.allocation.disk.threshold_enabled=false
+    volumes:
+      - ${OPENSEARCH_VOLUME:-./volumes/opensearch}:/usr/share/opensearch/data
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4G
+        reservations:
+          cpus: '1'
+          memory: 1G
+
+  # --- KV cache bền vững + LLM stats: MongoDB ---
+  mongo:
+    container_name: personalai_min_mongo
+    image: mongo:7.0.9
+    hostname: localhost
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=user
+      - MONGO_INITDB_ROOT_PASSWORD=pass
+    ports:
+      - "27017:27017"
+    volumes:
+      - ${MONGO_VOLUME:-./volumes/mongo}:/data/db
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 512M
+    tty: true
+    stdin_open: true
+
+  # --- KV cache RAM: Redis (code mặc định kết nối cổng host 6380) ---
+  redis:
+    container_name: personalai_min_redis
+    image: redis:latest
+    hostname: localhost
+    command: redis-server /usr/local/etc/redis/redis.conf
+    environment:
+      - REDIS_PASSWORD=my_redis_password
+      - REDIS_USER=my_user
+      - REDIS_USER_PASSWORD=my_user_password
+    ports:
+      - "6380:6379"
+    volumes:
+      - ../configs/redis/redis.conf:/usr/local/etc/redis/redis.conf:ro
+      - ${REDIS_VOLUME:-./volumes/redis}:/data
+    deploy:
+      resources:
+        limits:
+          cpus: '1'
+          memory: 1G
+        reservations:
+          cpus: '0.5'
+          memory: 256M
+    tty: true
+    stdin_open: true
+
+  # --- LLM local: Ollama (model Qwen2.5-7B, kéo bằng `ollama pull qwen2.5:7b`) ---
+  ollama:
+    image: ollama/ollama:0.24.0
+    container_name: personalai_min_ollama
+    ports:
+      - "11434:11434"
+    environment:
+      - OLLAMA_DEBUG=1
+    volumes:
+      - ${OLLAMA_VOLUME:-./volumes/ollama}:/root/.ollama
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 8G
+        reservations:
+          cpus: '1'
+          memory: 2G
+    # --- Bật lại khối này nếu máy có NVIDIA GPU (xóa dấu #) ---
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           device_ids: ['${OLLAMA_DEVICE_ID:-0}']
+    #           capabilities: [gpu]
+
+  # --- Môi trường dev của tác giả: TÙY CHỌN, profile "workspace", KHÔNG chạy mặc định ---
+  # Ảnh m.menschikov/workspace:v13 là ảnh cá nhân, chưa kiểm chứng khả năng pull.
+  # Có thể build từ deployment/workspace.Dockerfile (base nvidia/cuda:12.2.0, Python 3.11).
+  # Nếu build/pull không được: bỏ qua service này và chạy code pipeline trực tiếp trên
+  # máy host trong venv (xem P0-minimal-stack.md §5). Chạy bằng:
+  #   docker compose -f docker-compose.minimal.yml --env-file .env.minimal --profile workspace up -d
+  workspace:
+    profiles:
+      - workspace
+    build:
+      context: .
+      dockerfile: workspace.Dockerfile
+    image: m.menschikov/workspace:v13
+    container_name: personalai_min_workspace
+    hostname: workspaceservice
+    network_mode: "host"
+    volumes:
+      - ${EXTERNAL_DATASETS_PATH:-./volumes/datasets}:${EXTERNAL_DATASETS_PATH:-./volumes/datasets}
+      - ${EXTERNAL_SRC_PATH:-..}:${INTERNAL_SRC_PATH:-/home/workspace/personalai-repo}
+      - ${EXTERNAL_MODELS_PATH:-./volumes/models}:${INTERNAL_MODELS_PATH:-/home/workspace/models}
+    depends_on:
+      - neo4j
+      - qdrant
+      - opensearch
+      - mongo
+      - redis
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 8G
+        reservations:
+          cpus: '1'
+          memory: 2G
+    # --- Bật lại khối này nếu máy có NVIDIA GPU (xóa dấu #) ---
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           device_ids: ['${WORKSPACE_DEVICE_ID:-0}']
+    #           capabilities: [gpu]

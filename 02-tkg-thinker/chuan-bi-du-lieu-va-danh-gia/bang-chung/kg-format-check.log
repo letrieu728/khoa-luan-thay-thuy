@@ -1,0 +1,20 @@
+== train.txt
+322958 multitq-kg/train.txt
+Abdul_Kalam	Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)	Social_Worker_(India)	2005-01-01
+Abdul_Kalam	Make_statement	Swraj_Paul	2005-01-01
+Armed_Gang_(Palestinian_Territory,_Occupied)	Praise_or_endorse	Mahmoud_Abbas	2005-01-01
+== valid.txt
+69224 multitq-kg/valid.txt
+Admiral_(Iran)	Make_statement	Iran	2012-08-07
+Armed_Band_(India)	fight_with_small_arms_and_light_weapons	Military_Personnel_-_Special_(India)	2012-08-07
+Armed_Gang_(Cote_d'Ivoire)	Use_unconventional_violence	Police_(Cote_d'Ivoire)	2012-08-07
+== test.txt
+69147 multitq-kg/test.txt
+Abdel_Fattah_Al-Sisi	Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)	Head_of_Government_(Egypt)	2014-06-17
+Abdel_Fattah_Al-Sisi	Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)	Ministry_(Egypt)	2014-06-17
+African_Union	Praise_or_endorse	Manuel_Augusto	2014-06-17
+== full.txt
+461329 multitq-kg/full.txt
+Abdul_Kalam	Express_intent_to_engage_in_diplomatic_cooperation_(such_as_policy_support)	Social_Worker_(India)	2005-01-01
+Abdul_Kalam	Make_statement	Swraj_Paul	2005-01-01
+Armed_Gang_(Palestinian_Territory,_Occupied)	Praise_or_endorse	Mahmoud_Abbas	2005-01-01

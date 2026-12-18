@@ -1,0 +1,9 @@
+Archive:  Dataset.zip
+  inflating: multitq-kg/entity2id.json  
+  inflating: multitq-kg/full.txt     
+  inflating: multitq-kg/relation2id.json  
+  inflating: multitq-kg/statistics.yaml  
+  inflating: multitq-kg/test.txt     
+  inflating: multitq-kg/train.txt    
+  inflating: multitq-kg/ts2id.json   
+  inflating: multitq-kg/valid.txt    

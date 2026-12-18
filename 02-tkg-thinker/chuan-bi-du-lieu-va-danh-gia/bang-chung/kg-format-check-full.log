@@ -1,0 +1,9 @@
+=== KG format check (all lines, awk) ===
+Date (UTC): 2026-11-22 14:21:42
+train.txt: lines=322958 non-4-field=0 bad-date=0
+valid.txt: lines=69224 non-4-field=0 bad-date=0
+test.txt: lines=69147 non-4-field=0 bad-date=0
+full.txt: lines=461329 non-4-field=0 bad-date=461329
+train+valid+test = 461329 vs full.txt = 461329
+first dates: train=2005-01-01 valid=2012-08-07 test=2014-06-17
+last dates: train=2012-08-06 valid=2014-06-16 test=2015-12-31

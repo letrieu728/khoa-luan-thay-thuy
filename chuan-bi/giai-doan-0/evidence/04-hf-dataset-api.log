@@ -1,0 +1,15 @@
+HF API tree root — 2026-11-22T13:26:13+00:00
+HTTP 200
+HF API tree hotpotqa_distractor_validation
+HTTP 200
+ROOT: 2wikimultihopqa_dev 0
+ROOT: hotpotqa_distractor_validation 0
+ROOT: musique_validation 0
+ROOT: natural_questions_train 0
+ROOT: trivia_qa_rcwikipedia_validation 0
+ROOT: .gitattributes 2771
+ROOT: README.md 426
+HOTPOTQA: hotpotqa_distractor_validation/qa_pairs.csv 232177
+HOTPOTQA: hotpotqa_distractor_validation/relevant_contexts.csv 1752262
+HOTPOTQA: hotpotqa_distractor_validation/stats.json 292
+HOTPOTQA: hotpotqa_distractor_validation/tmp_hotpotqa_cntx.csv 6333869

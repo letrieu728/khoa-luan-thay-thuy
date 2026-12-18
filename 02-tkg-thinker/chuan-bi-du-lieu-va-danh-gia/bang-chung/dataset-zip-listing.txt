@@ -1,0 +1,28 @@
+Archive:  Dataset.zip
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+        0  2023-07-22 17:14   MultiTQ/
+        0  2023-07-22 17:14   MultiTQ/kg/
+   343771  2023-07-22 17:10   MultiTQ/kg/entity2id.json
+ 31497626  2023-07-22 17:10   MultiTQ/kg/full.txt
+     9525  2023-07-22 17:10   MultiTQ/kg/relation2id.json
+      702  2023-07-22 17:12   MultiTQ/kg/statistics.yaml
+  4683094  2023-07-22 17:10   MultiTQ/kg/test.txt
+        0  2023-07-22 17:14   MultiTQ/kg/tkbc_processed_data/
+   300129  2023-07-22 17:10   MultiTQ/kg/tkbc_processed_data/ent_id
+   251983  2023-07-22 17:12   MultiTQ/kg/tkbc_processed_data/probas.pickle
+     8521  2023-07-22 17:10   MultiTQ/kg/tkbc_processed_data/rel_id
+  1475108  2023-07-22 17:10   MultiTQ/kg/tkbc_processed_data/test.pickle
+ 52479059  2023-07-22 17:12   MultiTQ/kg/tkbc_processed_data/to_skip.pickle
+ 11806950  2023-07-22 17:11   MultiTQ/kg/tkbc_processed_data/train.pickle
+    63162  2023-07-22 17:12   MultiTQ/kg/tkbc_processed_data/ts_id
+  1480964  2023-07-22 17:11   MultiTQ/kg/tkbc_processed_data/valid.pickle
+ 21664433  2023-07-22 17:08   MultiTQ/kg/train.txt
+    79230  2023-07-22 17:10   MultiTQ/kg/ts2id.json
+  4687686  2023-07-22 17:10   MultiTQ/kg/valid.txt
+        0  2023-07-22 17:09   MultiTQ/questions/
+ 20317458  2023-07-22 16:14   MultiTQ/questions/dev.json
+ 19266816  2023-07-22 16:14   MultiTQ/questions/test.json
+136586564  2023-07-22 16:14   MultiTQ/questions/train.json
+---------                     -------
+307002781                     23 files

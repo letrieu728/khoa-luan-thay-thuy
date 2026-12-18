@@ -1,0 +1,12 @@
+{
+  "input_lines": 461329,
+  "malformed": 0,
+  "bad_date": 0,
+  "duplicates": 0,
+  "output_lines": 461329,
+  "output_bytes": 56297740,
+  "output_sha256": "8ea0fae8637051ef492192e177190dfaad837dd1c1fcf067a00862ca425225ce",
+  "first_time": "2005-01-01",
+  "last_time": "2015-12-31"
+}
+Wrote corpus_full.jsonl + corpus_full.jsonl.stats.json

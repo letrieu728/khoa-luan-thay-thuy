@@ -1,0 +1,26 @@
+PersonalAI 2.0 — DVC remote check, 2026-11-22
+File: prep-2026-11-22/personalai-repo/.dvc/config (verbatim):
+----------------------------------------------------------------
+[core]
+    autostage = true
+    remote = gdrive_storage
+['remote "megatron_storage"']
+    url = ssh://m.menschikov@10.16.88.76/mnt/data/personalai_dvc_storage
+    ask_password = false
+    port = 22
+----------------------------------------------------------------
+Notes:
+- Default remote is "gdrive_storage" but NO url is defined for it anywhere in .dvc/
+  (.dvc/ contains only the single file "config"; no config.local). A `dvc pull` against the
+  default remote cannot work as configured — the remote has no address.
+- The only remote WITH a URL is "megatron_storage": ssh://m.menschikov@10.16.88.76/...
+  10.16.88.76 is a private (RFC1918) IP — the author's internal network, not reachable
+  from outside.
+- Reachability test 2026-11-22 20:25 +07: `timeout 10 nc -vz 10.16.88.76 22`
+  -> "nc: connect to 10.16.88.76 port 22 (tcp) failed: Operation not permitted" (exit 1).
+- `which dvc` on this VM: not found — DVC is not installed here (see evidence/08).
+- No .dvc data files were listed in Phase 0; the DVC-tracked datasets were NOT pulled
+  (no pull was attempted — a pull would need a working remote and could download large files).
+VERDICT: DVC data NOT retrievable via the configured remotes. Plan B stands: build the
+mini HotpotQA subset from the HuggingFace CSVs (see evidence/04, 05) or from the repo's
+own preprocessing notebooks, and record the substitution in the report.

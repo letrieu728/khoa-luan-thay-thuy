@@ -1,0 +1,23 @@
+Thesis PDF — 2026-11-22T13:26:14+00:00
+-rw-rw---- 1 root nogroup 3249856 Nov 12 14:04 ../AnhNTT_Luan-an_27-11-2025.pdf
+../AnhNTT_Luan-an_27-11-2025.pdf: PDF document, version 1.7, 153 page(s)
+Author:          Ngan Pham Thi
+Creator:         Microsoft® Word for Microsoft 365
+Producer:        Microsoft® Word for Microsoft 365
+CreationDate:    Thu Nov 27 05:47:49 2025 UTC
+ModDate:         Thu Nov 27 05:47:49 2025 UTC
+Custom Metadata: no
+Metadata Stream: yes
+Tagged:          yes
+UserProperties:  no
+Suspects:        no
+Form:            none
+JavaScript:      no
+Pages:           153
+Encrypted:       no
+Page size:       595.32 x 841.92 pts (A4)
+Page rot:        0
+File size:       3249856 bytes
+Optimized:       no
+PDF version:     1.7
+0b9c26fed6e9cf20018e3ebf3dc0ff6b  ../AnhNTT_Luan-an_27-11-2025.pdf

@@ -1,0 +1,13 @@
+TKG-Thinker — veRL version check, 2026-11-22
+- veRL is VENDORED in the repo under tkg-repo/verl/ (a full copy, not a pip dependency).
+- tkg-repo/verl/version/version contains: 0.1
+- No requirements.txt, no setup.py/pyproject pin, no LICENSE in the repo root
+  (root listing 22/11: README.md, image.png, instruction.txt, llm_agent/, retriever/,
+  scripts/, verl/).
+- README Step 1 installs unpinned: torch transformers datasets faiss-gpu fastapi uvicorn
+  pydantic ray hydra-core omegaconf tqdm numpy (conda python=3.10).
+- "0.1" is the vendored copy's internal version stamp; it does NOT identify an upstream
+  veRL release. The upstream veRL commit that this copy was taken from is UNKNOWN.
+  Consequence: environment reproducibility for Tier B depends on pinning the CURRENT
+  working set (torch/transformers/vllm/ray versions) at T0 time and recording them, not on
+  any version the repo declares.

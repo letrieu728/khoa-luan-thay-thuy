@@ -1,0 +1,14 @@
+PersonalAI 2.0 clone — run 2026-11-22 20:22 +07 (13:22 UTC)
+Command: git clone --depth 1 https://github.com/Dzigen/PersonalAI personalai-repo
+Result: exit 0. "Cloning into 'personalai-repo'... Updating files: 100% (3211/3211), done."
+HEAD (git log -1, shallow clone): fb6511983dedee393713128ccf03a630547b52f0  2026-11-21  "quick fix"
+Repo size on disk: 308M, 3240 files (see evidence/08-vm-environment.log).
+
+EXPECTED per verification 12/11/2026: HEAD 82bf3ac, 12/10/2026.
+VERDICT: HEAD MISMATCH — the repo has moved on since 12/11. The 12/11-verified commit
+82bf3ac is no longer HEAD. Whether 82bf3ac still exists in the repo history was NOT
+checked (a fetch of that SHA was avoided: see note in phase0-readiness.md §0 about the
+execution-risk notice on cloned content). P0 must pin the commit explicitly
+(e.g. fetch + checkout 82bf3ac) if reproducibility against the 12/11 verification matters,
+or re-verify the new HEAD fb65119 before building on it.
+Local path: prep-2026-11-22/personalai-repo

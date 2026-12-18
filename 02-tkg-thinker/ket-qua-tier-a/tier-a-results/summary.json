@@ -1,0 +1,80 @@
+{
+  "n": 200,
+  "hits_at_1_subset_primary": 0.27,
+  "hits_subset": 54,
+  "hits_at_1_em_reward_style_secondary": 0.22,
+  "hits_em_reward_style": 44,
+  "per_qtype": {
+    "after_first": {
+      "hit": 0,
+      "total": 23,
+      "hits_at_1": 0.0
+    },
+    "before_after": {
+      "hit": 14,
+      "total": 41,
+      "hits_at_1": 0.34146341463414637
+    },
+    "before_last": {
+      "hit": 1,
+      "total": 23,
+      "hits_at_1": 0.043478260869565216
+    },
+    "equal": {
+      "hit": 29,
+      "total": 63,
+      "hits_at_1": 0.4603174603174603
+    },
+    "equal_multi": {
+      "hit": 4,
+      "total": 12,
+      "hits_at_1": 0.3333333333333333
+    },
+    "first_last": {
+      "hit": 6,
+      "total": 38,
+      "hits_at_1": 0.15789473684210525
+    }
+  },
+  "per_answer_type": {
+    "entity": {
+      "hit": 46,
+      "total": 141,
+      "hits_at_1": 0.3262411347517731
+    },
+    "time": {
+      "hit": 8,
+      "total": 59,
+      "hits_at_1": 0.13559322033898305
+    }
+  },
+  "per_time_level": {
+    "day": {
+      "hit": 31,
+      "total": 129,
+      "hits_at_1": 0.24031007751937986
+    },
+    "month": {
+      "hit": 9,
+      "total": 35,
+      "hits_at_1": 0.2571428571428571
+    },
+    "year": {
+      "hit": 14,
+      "total": 36,
+      "hits_at_1": 0.3888888888888889
+    }
+  },
+  "status_counts": {
+    "no_answer": 72,
+    "answered": 128
+  },
+  "mean_search_calls": 2.385,
+  "model": "/kaggle/tmp/models/Qwen2.5-7B-Instruct",
+  "prompt_style": "chat",
+  "backend": "transformers 8-bit (goc: vLLM qua veRL — do lech co chu y)",
+  "topk": 15,
+  "max_turns": 8,
+  "seed": 42,
+  "note": "Tier A la evaluation-only cua mo hinh nen Qwen2.5-7B-Instruct 8-bit, KHONG phai tai hien TKG-Thinker. Metric chinh = subset check cua repo (ray_trainer_tkg.py); metric phu = EM kieu reward (qa_em_format_tkg.py)."
+}
