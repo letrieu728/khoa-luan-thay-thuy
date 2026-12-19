@@ -1,0 +1,18 @@
+{
+  "memorize": {
+    "docs": 200,
+    "minutes": 86.89,
+    "docs_per_min": 2.302,
+    "exit_code": 0
+  },
+  "qa": {
+    "n_questions": 100,
+    "n_ok": 100,
+    "n_error": 0,
+    "exact_match": "3/100",
+    "contains_gold": "48/100",
+    "mean_seconds_per_question": 42.5,
+    "max_seconds_per_question": 132.9
+  },
+  "note": "Diem EM/contains do nhom tu dinh nghia cho P1 smoke; KHONG phai diem LLM-as-a-Judge cua bai bao."
+}

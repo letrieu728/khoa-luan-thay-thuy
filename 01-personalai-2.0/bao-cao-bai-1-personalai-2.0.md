@@ -231,8 +231,52 @@ chờ Triệu chốt phạm vi trước khi chạy.
 - Kết quả từng lượt: `ket-qua-p1-kaggle-2026-12-18.md`, `ket-qua-p2-kaggle-2026-12-18.md`, `ket-qua-p3a-kaggle-2026-12-19.md`, `ket-qua-p3b-kaggle-2026-12-19.md`, `so-sanh-p2-p3a-p3b-2026-12-19.md`.
 - Feedback rà soát 19/12/2026: `docs/feedback-2026-12-19.md`.
 
-Chứng cứ còn thiếu trước khi gửi thầy: dữ liệu từng câu và summary P2/P3a/P3b
-trong repo, trace đầy đủ câu 0 và 17, chấm tay câu judge và contains_gold
-bất đồng, thống kê đồ thị P2/P3b, seed/temperature/cache. Repo hiện public,
-README đã sửa khớp trạng thái public ngày 19/12/2026, quyết định giữ public
-hay chuyển private chờ Triệu chốt.
+Chứng cứ còn thiếu trước khi gửi thầy: trace đầy đủ từng bước, thống kê đồ
+thị P2/P3b, seed/temperature/cache. Dữ liệu từng câu, chấm tay câu bất đồng
+và baseline TF-IDF đã bổ sung ở mục 13. Repo hiện public, quyết định giữ
+public hay chuyển private chờ Triệu chốt.
+
+## 13. Bổ sung sau feedback 19/12/2026
+
+### 13.1 Dữ liệu từng câu và trace
+
+`du-lieu/` chứa `qa_results.jsonl`, `judge_results.jsonl`, `summary.json`
+của P2, P3a, P3b, mỗi file kết quả 100 dòng. Quét mẫu khóa bí mật: không
+có kết quả. `du-lieu/trace-cau-0-17-77.md` trích câu hỏi, đáp án vàng, đáp
+án hệ thống, thời gian, lỗi, `rinfo`, phán quyết judge cho câu 0, 17, 77 ở
+cả ba lượt. Dữ liệu không chứa kế hoạch từng bước, thực thể trích,
+clue-query, đường đi đồ thị, tài liệu truy hồi hay prompt tổng hợp;
+`rinfo` chỉ là trạng thái trả về. Trace đầy đủ vẫn còn thiếu.
+
+### 13.2 Chấm tay câu judge và contains_gold bất đồng
+
+Phân loại tay toàn bộ câu bất đồng giữa judge cục bộ và contains_gold tính
+lại từ đáp án, theo đáp án vàng và nội dung câu hỏi. Đáp án một phần,
+thiếu thành phần câu hỏi yêu cầu, tính sai.
+
+| Lượt | Bất đồng | Judge đúng trong nhóm bất đồng | Dương tính giả judge | Âm tính giả judge | Judge hiệu chỉnh toàn lượt |
+|---|---:|---:|---:|---:|---:|
+| P2 | 28/100 | 8/28 | 11 | 9 | 59/100 |
+| P3a | 22/100 | 11/22 | 6 | 5 | 56/100 |
+| P3b | 18/100 | 8/18 | 6 | 4 | 57/100 |
+| Tổng | 68/300 | 27/68 (39,7%) | 23 | 18 | - |
+
+Judge hiệu chỉnh toàn lượt giả định nhóm đồng thuận đúng; chưa chấm tay
+nhóm đồng thuận. Dương tính giả gồm đáp án `None` được chấm CORRECT và
+đáp án một phần. Âm tính giả gồm đáp án đúng dạng câu đầy đủ bị chấm
+WRONG. Thứ tự ba cấu hình không đổi sau hiệu chỉnh: P2 59, P3b 57, P3a 56.
+
+### 13.3 Baseline truy hồi thường TF-IDF
+
+Chẩn đoán TF-IDF đã chạy trong `nghien-cuu/ket-qua-chay-thu-nhe.json`, không
+đồ thị tri thức, không LLM, không planning, không phải tái hiện PersonalAI.
+Cùng 100 câu, pool 200 tài liệu: recall@5 0,975, both@2 0,83, both@5 0,95.
+Pool đầy đủ 3.933 tài liệu: recall@5 0,90, both@2 0,66. Mở rộng truy vấn
+hai bước trên pool đầy đủ giảm both@2 xuống 0,52. Baseline chỉ đo truy hồi
+tài liệu, không sinh đáp án, không so trực tiếp EM/judge của P2/P3.
+
+### 13.4 Khoảng tin cậy tầng A TKG-Thinker
+
+Wilson 95%: Hits@1 54/200 = 0,2700, khoảng [0,2132; 0,3354]. EM-style
+44/200 = 0,2200, khoảng [0,1682; 0,2824]. Chi tiết trong
+`02-tkg-thinker/ket-qua-tier-a/khoang-tin-cay-tier-a.md`.

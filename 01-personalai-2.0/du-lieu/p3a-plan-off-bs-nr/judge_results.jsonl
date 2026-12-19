@@ -1,0 +1,100 @@
+{"qa_idx": "0", "gold": "yes", "answer": "Scott Derrickson and Ed Wood are both American, so they are of the same nationality.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "1", "gold": "Chief of Protocol", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "2", "gold": "Animorphs", "answer": "The science fantasy young adult series told in first person with companion books about enslaved worlds and alien species is \"animorphs.\"", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "3", "gold": "no", "answer": "No, the Laleli Mosque and Esma Sultan Mansion are not located in the same neighborhood.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "4", "gold": "Greenwich Village, New York City", "answer": "The director of \"Big Stone Gap\" is based in Greenwich Village, New York City.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "5", "gold": "YG Entertainment", "answer": "The South Korean boy group Winner, whose debut album was \"2014 S/S\", was formed by YG Entertainment.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "6", "gold": "Eenasul Fateh", "answer": "Eenasul Fateh, known by his stage name Aladin, helped organizations improve their performance as a consultant.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "7", "gold": "3,677 seated", "answer": "The arena where the Lewiston Maineiacs played their home games can seat 4,000 people, with 3,677 of those seats being seated.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "8", "gold": "Terry Richardson", "answer": "Terry Richardson is older than Annie Morton.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "9", "gold": "yes", "answer": "Yes, both Local H and For Against are from the United States.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "10", "gold": "Kansas Song", "answer": "The name of the fight song of the university whose main campus is in Lawrence, Kansas, is \"Kansas.\"", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "11", "gold": "David Weissman", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "12", "gold": "1999", "answer": "Guns N Roses performed a promo for \"End of Days\" in 2004.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "13", "gold": "no", "answer": "Random House Tower is not used for real estate, while 888 7th Avenue is used for real estate.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "14", "gold": "from 1986 to 2013", "answer": "Alex Ferguson managed Manchester United from 1986 to 2013, which is the timeframe during which he recruited David Beckham.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "15", "gold": "9,984", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "16", "gold": "the North Atlantic Conference", "answer": "The Vermont Catamounts men's soccer team's current conference was formerly known as the North Atlantic Conference from 1988 to 1996.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "17", "gold": "yes", "answer": null, "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "18", "gold": "1969 until 1974", "answer": "Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president who served from 1969 to 1974.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "19", "gold": "Robert Erskine Childers DSC", "answer": "Robert Erskine Childers was from England.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "20", "gold": "Pedro Rodríguez", "answer": "Pedro Rodríguez.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "21", "gold": "Sonic", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "22", "gold": "keyboard function keys", "answer": "The Siri Remote and keyboard function keys can control Apple TV, aside from the Apple Remote.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "23", "gold": "Badly Drawn Boy", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "24", "gold": "World's Best Goalkeeper", "answer": null, "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "25", "gold": "Barton Lee Hazlewood", "answer": "Lee Hazlewood wrote the song \"These Boots Are Made for Walkin'\", and he died in 2007.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "26", "gold": "1838", "answer": "Virginia Commonwealth University, represented by the 2011–12 VCU Rams men's basketball team, was founded in 1838.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "27", "gold": "yes", "answer": null, "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "28", "gold": "Henry J. Kaiser", "answer": "Henry J. Kaiser founded Kaiser Ventures and is known as the father of modern American shipbuilding.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "29", "gold": "Arena of Khazan", "answer": "The name of the adventure in \"Tunnels and Trolls\" is \"Arena of Khazan\".", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "30", "gold": "2000", "answer": "Poison's album \"Shut Up, Make Love\" was released in 2000.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "31", "gold": "Fujioka, Gunma", "answer": "Buck-Tick hails from Fujioka, Gunma, Japan.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "32", "gold": "Charles Eugène", "answer": "Charles Nungesser was the French ace pilot and adventurer who flew L'Oiseau Blanc.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "33", "gold": "no", "answer": "No, both \"Freakonomics\" and \"In the Realm of the Hackers\" are not American documentaries.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "34", "gold": "Letters to Cleo", "answer": "Letters to Cleo had more members than Screaming Trees.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "36", "gold": "2000", "answer": "Carlo Rovelli, the Italian physicist who wrote \"Seven Brief Lessons on Physics,\" has worked in France since 2000.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "37", "gold": "World War II", "answer": "The Livesey Hall War Memorial commemorates the fallen of World War II, which had over 60 million casualties.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "38", "gold": "no", "answer": "No, both Elko Regional Airport and Gerald R. Ford International Airport are not located in Michigan.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "39", "gold": "New York City", "answer": "Ralph Hefferline was a psychology professor at a university located in New York City.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "40", "gold": "Scotch Collie", "answer": "The Manchester Terrier's ancestors include Gordon and Irish Setters.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "41", "gold": "Mumbai", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "42", "gold": "1962", "answer": "The author of the manga series based on the 16-year-old high school student Ichitaka Seto, Masakazu Katsura, was born in 1962.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "43", "gold": "sovereignty", "answer": "The battle in which Giuseppe Arimondi lost his life secured Ethiopian sovereignty.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "44", "gold": "Nelson Rockefeller", "answer": "Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under United States Vice President Nelson Rockefeller.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "45", "gold": "Yellowcraig", "answer": "The coastal area that borders the south side of the medieval fortress in Dirleton, East Lothian, Scotland is Yellowcraig.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "46", "gold": "Phil Spector", "answer": "The writers of the song \"To Know Him Is to Love Him\" are Robert & Richard Sherman.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "47", "gold": "Organizations could come together to address global issues", "answer": "The forum initiated by a former Soviet statesman is the World Summit of Nobel Peace Laureates.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "48", "gold": "yes", "answer": null, "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "50", "gold": "2009 Big 12 Conference", "answer": "The 14th season for the conference as part of NCAA Division I was in 2009, and the Colorado Buffaloes had a 2-6 record in conference play that year.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "51", "gold": "1,462", "answer": null, "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "52", "gold": "Indianapolis Motor Speedway", "answer": "The Indianapolis Motor Speedway hosts a 500 mile race every May in the midwest.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "53", "gold": "Rome", "answer": "The \"Prince of tenors\" starred in a film based on Giacomo Puccini's opera \"Tosca\" in Rome.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "54", "gold": "Max Martin, Savan Kotecha and Ilya Salmanzadeh", "answer": "Ellie Goulding worked with Ilya Salmanzadeh, Max Martin, Savan Kotecha, Ludacris, Sean Garrett, Patrick J. Que Smith, and Robert McDowell on her third studio album, Delirium.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "55", "gold": "Marion, South Australia", "answer": "The Australian city that was founded in 1838 and contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name is Marion.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "56", "gold": "Drifting", "answer": "D1NZ is based on the oversteering technique of intentional oversteering.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "57", "gold": "Keith Bostic", "answer": "Jerry Glanville is younger than Keith Bostic.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "58", "gold": "35,124", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "59", "gold": "no", "answer": null, "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "60", "gold": "shortest player ever to play in the National Basketball Association", "answer": "Muggsy Bogues is the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "61", "gold": "Ronald Shusett", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "62", "gold": "Adeline Virginia Woolf", "answer": "Virginia Woolf was born earlier than Emma Bull.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "63", "gold": "821", "answer": "The Roud Folk Song Index of the nursery rhyme inspiring \"What Are Little Girls Made Of\" is 821.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "64", "gold": "more than 70 countries", "answer": "Scott Parkin has been a vocal critic of Halliburton, which has operations in more than 70 countries.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "65", "gold": "Charmed", "answer": "Rose McGowan is best known for being in the WB supernatural drama series *Charmed*.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "66", "gold": "International Boxing Hall of Fame", "answer": "Vince Phillips held a junior welterweight title recognized by the International Boxing Hall of Fame.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "67", "gold": "Usher", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "68", "gold": "Bill Murray", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "69", "gold": "Carabao Cup", "answer": "The team competed in the EFL Cup (also known as the Carabao Cup) for sponsorship reasons.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "70", "gold": "Teen Titans Go!", "answer": "Tara Strong's major voice role in the animated series \"Teen Titans,\" which is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans,\" is one of her roles.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "71", "gold": "276,170 inhabitants", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "72", "gold": "orange", "answer": null, "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "73", "gold": "Tromeo and Juliet", "answer": "The name of the 1996 loose adaptation of William Shakespeare's \"Romeo & Juliet\" written by James Gunn is \"tromeo and juliet\".", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "74", "gold": "William Jefferson Clinton", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "75", "gold": "John John Florence", "answer": "John John Florence.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "76", "gold": "Ann", "answer": "The middle name of the actress who plays Bobbi Bacha in \"Suburban Madness\" is Lyn.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "77", "gold": "Apalachees", "answer": "Alvaro Mexia had a diplomatic mission with the Seminole people.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "78", "gold": "British", "answer": "Both Alfred Gell and Edmund Leach were British.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "79", "gold": "1865", "answer": "1892", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "80", "gold": "Newport", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "81", "gold": "Bob Seger", "answer": "The Rock singer's stage name is Bob Seger.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "82", "gold": "Conscription", "answer": "Rostker v. Goldberg held that the requirement for only men to register for the draft and fill vacancies in the United States armed forces was constitutional.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "83", "gold": "Mondelez International, Inc.", "answer": "Handi-Snacks are a snack food product line sold by Mondelez International, an American multinational confectionery, food, and beverage company based in Illinois.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "84", "gold": "Monica Lewinsky", "answer": "Monica Lewinsky.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "85", "gold": "April 1, 1949", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "86", "gold": "1866", "answer": null, "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "87", "gold": "Canary Islands, Spain", "answer": "Teide National Park is located in Tenerife, Spain, while Garajonay National Park is located in the center and north of La Gomera, Canary Islands, Spain.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "88", "gold": "250 million", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "89", "gold": "director", "answer": "Chris Menges and Aram Avakian do not share the same occupation.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "90", "gold": "The Conversation", "answer": "<|NotEnoughtInfo|>", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "91", "gold": "John Waters", "answer": "John Waters hosted the 18th Independent Spirit Awards in 2002.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "92", "gold": "Las Vegas Strip in Paradise", "answer": "The hotel and casino where Bill Cosby's third album was recorded is the Flamingo Hotel in Las Vegas, Nevada.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "93", "gold": "no", "answer": "Yes, the Gibson cocktail contains gin, but the Zurracapote cocktail does not.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "94", "gold": "March and April", "answer": "The annual documentary film festival is held in March and April.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "95", "gold": "Fairfax County", "answer": "Tysons Galleria is located in Fairfax County.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "96", "gold": "IT products and services", "answer": "Bordan Tkachuk was the CEO of a company that provided IT products and services, including data/voice communications equipment, workstations, servers, storage systems, and IT services.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "97", "gold": "Levni Yilmaz", "answer": "Lev Yilmaz was known for animation.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "98", "gold": "Beijing", "answer": null, "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "99", "gold": "no", "answer": "No, Yingkou and Fuding are not the same level of city.", "judge": 1, "judge_raw": "CORRECT"}
+{"qa_idx": "100", "gold": "Coahuila, Mexico", "answer": "The descendants of the group of black Indians associated with the Seminole people settled in Oklahoma.", "judge": 0, "judge_raw": "WRONG"}
+{"qa_idx": "102", "gold": "2003", "answer": "The brother of the first round draft pick by the Washington Redskins was drafted in 1999.", "judge": 0, "judge_raw": "WRONG"}
