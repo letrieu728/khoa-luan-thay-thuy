@@ -15,15 +15,19 @@ bản thu nhỏ và mọi độ lệch cấu hình đều ghi rõ nhãn, không 
 Toàn bộ chạy bằng công nghệ miễn phí, chi phí 0 đồng, không dùng Modal. Báo cáo gửi
 thầy chỉ gửi sau khi Triệu duyệt.
 
-## Trạng thái hiện tại (18/12/2026)
+## Trạng thái hiện tại (19/12/2026)
 
 - Phần chuẩn bị trước khi thực hiện đã xong và nằm trong repo này: tóm tắt, kiểm chứng
   số liệu từ nguồn gốc, báo cáo sẵn sàng giai đoạn 0, stack tối thiểu cho PersonalAI,
   bản sửa lỗi repo TKG-Thinker, notebook Colab/Kaggle, script dựng corpus và harness
   đánh giá, kèm bằng chứng và mã băm dữ liệu.
-- **PersonalAI 2.0 chưa có số.** Lượt chạy khói thử P1 trên Kaggle xếp hàng từ
-  29/11/2026 và chưa đọc được trạng thái, nên chưa khẳng định lượt chạy hỏng hay đã
-  xong. Dữ liệu HotpotQA cho pha sau đã chuẩn bị xong, điểm kẹt nằm ở pipeline chạy.
+- **Bài 1 PersonalAI 2.0 hoàn thành.** P1 khói thử: Memorize 2,319 tài liệu/phút,
+  EM 2/20, độ trễ 16,1 giây/câu. P2/P3a/P3b trên 100 câu HotpotQA, pool 200 tài
+  liệu vàng: judge hiệu chỉnh 52/53/55 trên 100, contains_gold 53/48/49, độ trễ
+  trung bình 34,9/42,5/36,0 giây/câu. Báo cáo Bài 1:
+  `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`, chưa gửi thầy.
+- **Bài 2 TKG-Thinker mở khóa, chờ Triệu chốt** phạm vi tầng B và trần giờ GPU
+  trước khi chạy.
 - **TKG-Thinker đã có kết quả tầng A** (đánh giá mô hình nền, làm sớm ngày 26/11/2026):
   Qwen2.5-7B-Instruct chưa huấn luyện, lượng tử hóa 4-bit NF4, 200 câu MULTITQ phân
   tầng, Hits@1 0,2700 (54/200), EM-style 0,2200 (44/200). Đây không phải kết quả
@@ -53,27 +57,27 @@ chốt ngày khởi động, không dùng lại các mốc ngày đã qua.
 - [x] Ghi nguồn, kích thước và mã băm của dữ liệu lớn không đưa vào repo:
   `data/README.md`.
 
-### Bài 1 - PersonalAI 2.0 (tuần 1-2)
+### Bài 1 - PersonalAI 2.0 (hoàn thành 19/12/2026)
 
 Làm trọn bài này trước, chưa mở phần huấn luyện của TKG-Thinker.
 
-- [ ] **P0 - Dựng stack.** Chạy stack tối thiểu 6 service (Neo4j, Qdrant, OpenSearch,
+- [x] **P0 - Dựng stack.** Chạy stack tối thiểu 6 service (Neo4j, Qdrant, OpenSearch,
   MongoDB, Redis, Ollama) thay cho file compose gốc 15 service, kiểm tra từng service
   và chạy được một ví dụ của repo gốc. Xong khi stack lên ổn định hoặc có ghi chép lỗi
   cụ thể kèm phương án thay thế. Không kéo dài quá 2 ngày ở bước này.
-- [ ] **P1 - Khói thử.** Dựng đồ thị bộ nhớ từ khoảng 20 tài liệu, chạy 20 câu hỏi,
+- [x] **P1 - Khói thử.** Dựng đồ thị bộ nhớ từ khoảng 20 tài liệu, chạy 20 câu hỏi,
   giữ ít nhất một trace đầy đủ gồm kế hoạch tìm kiếm, truy vấn gợi ý và bằng chứng
   truy hồi. Đo tốc độ xây đồ thị và độ trễ mỗi câu, đối chiếu với số trong bài báo.
   Việc đầu tiên là đọc trạng thái lượt chạy Kaggle đang treo, sửa và chạy lại nếu hỏng.
-- [ ] **P2 - Tái hiện thu nhỏ.** Mở rộng đồ thị đủ cho 100 câu HotpotQA đầu tiên, chạy
+- [x] **P2 - Tái hiện thu nhỏ.** Mở rộng đồ thị đủ cho 100 câu HotpotQA đầu tiên, chạy
   cấu hình BS+NR có tăng cường kế hoạch, chấm bằng mô hình phán xét chạy cục bộ.
   Xong khi có bảng điểm 100 câu đặt cạnh cột HotpotQA của bài báo, ghi rõ mọi độ lệch.
-- [ ] **P3 - Ablation một biến.** Trên cùng 100 câu và cùng đồ thị: tắt tăng cường kế
+- [x] **P3 - Ablation một biến.** Trên cùng 100 câu và cùng đồ thị: tắt tăng cường kế
   hoạch, rồi đổi thuật toán duyệt sang BS+WC. Xong khi có bảng 3 cấu hình và kết luận
   về đóng góp của tăng cường kế hoạch.
-- [ ] **Phân tích lỗi.** Phân nhóm 10 câu sai theo nguyên nhân: không tìm thấy bằng
+- [x] **Phân tích lỗi.** Phân nhóm 10 câu sai theo nguyên nhân: không tìm thấy bằng
   chứng, kế hoạch sai, tổng hợp sai. Giữ một trace chạy đúng và một trace chạy sai.
-- [ ] **Báo cáo bài 1.** Viết báo cáo ngắn theo khung: phạm vi trung thực, cách làm,
+- [x] **Báo cáo bài 1.** Viết báo cáo ngắn theo khung: phạm vi trung thực, cách làm,
   bảng số của mình đối chiếu bài báo, khó khăn và độ lệch, kết luận. Triệu duyệt rồi
   mới gửi thầy.
 
@@ -81,11 +85,11 @@ Làm trọn bài này trước, chưa mở phần huấn luyện của TKG-Think
 đoán rõ vì sao pipeline không chạy được trên nền tảng miễn phí kèm phương án đã thử.
 Chưa đạt điều kiện này thì chưa chuyển bài.
 
-### Bài 2 - TKG-Thinker (tuần 3-4, khóa cho tới khi xong bài 1)
+### Bài 2 - TKG-Thinker (mở khóa, chờ Triệu chốt)
 
-Chưa nghiên cứu xong PersonalAI 2.0 thì chưa làm TKG-Thinker. Kết quả tầng A dưới đây
-là phần đã làm sớm trước khi chốt thứ tự này, giữ nguyên làm mốc so sánh, không mở
-thêm việc mới của TKG-Thinker cho tới khi bài 1 đạt điều kiện qua bài ở trên.
+Bài 1 đã đạt điều kiện qua bài ngày 19/12/2026. Kết quả tầng A dưới đây giữ
+nguyên làm mốc so sánh. Việc mới của TKG-Thinker mở sau khi Triệu chốt phạm vi
+tầng B và trần giờ GPU.
 
 - [x] **T0 - Sửa lỗi repo và dựng dữ liệu.** Năm lỗi của repo gốc đã xác nhận và có bản
   sửa sẵn; corpus MULTITQ đã dựng, mã băm đã ghi.
