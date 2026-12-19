@@ -1,0 +1,200 @@
+{"quid": 3007134, "qtype": "equal", "gold": ["Japan"], "pred": null, "n_search": 0}
+{"quid": 3038954, "qtype": "after_first", "gold": ["Citizen (International)"], "pred": null, "n_search": 0}
+{"quid": 3053581, "qtype": "equal", "gold": ["Yerlan Idrisov", "South Korea", "Chuck Hagel", "Barack Obama"], "pred": null, "n_search": 0}
+{"quid": 3035590, "qtype": "after_first", "gold": ["Citizen (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3009990, "qtype": "first_last", "gold": ["2012-08-07"], "pred": null, "n_search": 0}
+{"quid": 3039431, "qtype": "first_last", "gold": ["2012-03"], "pred": null, "n_search": 0}
+{"quid": 3009765, "qtype": "equal", "gold": ["China"], "pred": null, "n_search": 0}
+{"quid": 3014495, "qtype": "before_last", "gold": ["Abdel Fattah Al-Sisi"], "pred": null, "n_search": 0}
+{"quid": 3028141, "qtype": "equal", "gold": ["2012-06"], "pred": null, "n_search": 0}
+{"quid": 3004398, "qtype": "equal", "gold": ["2015-05"], "pred": null, "n_search": 0}
+{"quid": 3042028, "qtype": "before_after", "gold": ["UN Security Council", "Benedict XVI", "Thailand", "Police (Malaysia)", "Indigenous People (Malaysia)", "Newspaper (Denmark)", "Tony Blair", "Vietnam", "China", "Iraq"], "pred": null, "n_search": 0}
+{"quid": 3016964, "qtype": "equal", "gold": ["2015-04-20"], "pred": null, "n_search": 0}
+{"quid": 3017502, "qtype": "before_after", "gold": ["Ireland"], "pred": null, "n_search": 0}
+{"quid": 3032931, "qtype": "before_after", "gold": ["South Korea", "Okada Katsuya", "Ma Ying Jeou", "Grand National Party", "Japan"], "pred": null, "n_search": 0}
+{"quid": 3026641, "qtype": "after_first", "gold": ["Cambodia"], "pred": null, "n_search": 0}
+{"quid": 3010619, "qtype": "equal", "gold": ["France"], "pred": null, "n_search": 0}
+{"quid": 3020136, "qtype": "equal", "gold": ["Japan"], "pred": null, "n_search": 0}
+{"quid": 3005589, "qtype": "after_first", "gold": ["Cabinet / Council of Ministers / Advisors (United States)"], "pred": null, "n_search": 0}
+{"quid": 3013826, "qtype": "first_last", "gold": ["2009"], "pred": null, "n_search": 0}
+{"quid": 3011622, "qtype": "before_after", "gold": ["Head of Government (Egypt)", "Head of Government (Bahrain)"], "pred": null, "n_search": 0}
+{"quid": 3029005, "qtype": "equal", "gold": ["2006-07"], "pred": null, "n_search": 0}
+{"quid": 3029752, "qtype": "before_after", "gold": ["Chaturon Chaisang", "Vietnam", "China", "Insurgent (Thailand)", "Company - Owner or Operator (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3049221, "qtype": "before_last", "gold": ["United Arab Emirates"], "pred": null, "n_search": 0}
+{"quid": 3037710, "qtype": "first_last", "gold": ["2012"], "pred": null, "n_search": 0}
+{"quid": 3040837, "qtype": "first_last", "gold": ["2008"], "pred": null, "n_search": 0}
+{"quid": 3030835, "qtype": "before_last", "gold": ["Haider Al-Abadi"], "pred": null, "n_search": 0}
+{"quid": 3000026, "qtype": "after_first", "gold": ["National United Front for Democracy Against Dictatorship"], "pred": null, "n_search": 0}
+{"quid": 3000655, "qtype": "equal", "gold": ["2006"], "pred": null, "n_search": 0}
+{"quid": 3053767, "qtype": "after_first", "gold": ["South Africa"], "pred": null, "n_search": 0}
+{"quid": 3032870, "qtype": "before_last", "gold": ["Industry (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3039088, "qtype": "equal", "gold": ["2008-06"], "pred": null, "n_search": 0}
+{"quid": 3014119, "qtype": "first_last", "gold": ["Qatar"], "pred": null, "n_search": 0}
+{"quid": 3029324, "qtype": "equal", "gold": ["National Army"], "pred": null, "n_search": 0}
+{"quid": 3041990, "qtype": "equal_multi", "gold": ["Malaysia"], "pred": null, "n_search": 0}
+{"quid": 3017346, "qtype": "before_after", "gold": ["Iran", "South Sudan", "Sudan", "Head of Government (Ukraine)", "Citizen (Sudan)", "Ethiopia", "Citizen (Mauritania)", "Farouk al-Sharaa", "France", "Civil Aviation Authority", "International Government Organizations", "UN Security Council"], "pred": null, "n_search": 0}
+{"quid": 3004179, "qtype": "after_first", "gold": ["Cambodia"], "pred": null, "n_search": 0}
+{"quid": 3022493, "qtype": "first_last", "gold": ["2006-04-15"], "pred": null, "n_search": 0}
+{"quid": 3054687, "qtype": "first_last", "gold": ["2012"], "pred": null, "n_search": 0}
+{"quid": 3037492, "qtype": "equal", "gold": ["2015-04"], "pred": null, "n_search": 0}
+{"quid": 3019170, "qtype": "before_last", "gold": ["Prem Tinsulanonda"], "pred": null, "n_search": 0}
+{"quid": 3030599, "qtype": "equal", "gold": ["France"], "pred": null, "n_search": 0}
+{"quid": 3041318, "qtype": "after_first", "gold": ["Head of Government (Turkmenistan)"], "pred": null, "n_search": 0}
+{"quid": 3044364, "qtype": "first_last", "gold": ["2011"], "pred": null, "n_search": 0}
+{"quid": 3015763, "qtype": "equal_multi", "gold": ["Rio Tinto", "Reserve Personnel (Taiwan)"], "pred": null, "n_search": 0}
+{"quid": 3041229, "qtype": "before_after", "gold": ["Islamic Courts Union", "Barack Obama"], "pred": null, "n_search": 0}
+{"quid": 3031032, "qtype": "equal", "gold": ["2007"], "pred": null, "n_search": 0}
+{"quid": 3039938, "qtype": "equal", "gold": ["Japan", "Qatar", "Sudan", "South Sudan"], "pred": null, "n_search": 0}
+{"quid": 3021487, "qtype": "first_last", "gold": ["2005-11-30"], "pred": null, "n_search": 0}
+{"quid": 3004632, "qtype": "equal", "gold": ["Barack Obama"], "pred": null, "n_search": 0}
+{"quid": 3009084, "qtype": "after_first", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3035517, "qtype": "equal", "gold": ["2005-11"], "pred": null, "n_search": 0}
+{"quid": 3054316, "qtype": "before_after", "gold": ["International Monetary Fund", "Vincent C. Siew", "Lesotho", "Angola", "Teodoro Obiang Nguema Mbasogo", "Rupiah Banda", "Foreign Affairs (Denmark)", "South Africa", "Kamalesh Sharma", "France", "Ma Ying Jeou", "Trade Union Congress"], "pred": null, "n_search": 0}
+{"quid": 3004644, "qtype": "equal_multi", "gold": ["Japan"], "pred": null, "n_search": 0}
+{"quid": 3048110, "qtype": "before_after", "gold": ["Vietnam", "China", "South Korea", "Laos"], "pred": null, "n_search": 0}
+{"quid": 3025103, "qtype": "first_last", "gold": ["2014-03-14"], "pred": null, "n_search": 0}
+{"quid": 3022696, "qtype": "after_first", "gold": ["Naval (United States)"], "pred": null, "n_search": 0}
+{"quid": 3016659, "qtype": "equal", "gold": ["2006-10"], "pred": null, "n_search": 0}
+{"quid": 3006119, "qtype": "after_first", "gold": ["China"], "pred": null, "n_search": 0}
+{"quid": 3026732, "qtype": "before_after", "gold": ["UN Security Council", "Anas Khalid Al Saleh", "High Commission for Refugees", "Iran", "Romania", "Sudan", "Sheikh Khaled Al Jarrah Al Sabah", "Yemen", "United Arab Emirates", "China", "Iraq", "Mohamed El Ghazi"], "pred": null, "n_search": 0}
+{"quid": 3010092, "qtype": "equal", "gold": ["2005-02-09"], "pred": null, "n_search": 0}
+{"quid": 3040093, "qtype": "before_last", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3036272, "qtype": "equal", "gold": ["South Korea", "Kim Kye Gwan"], "pred": null, "n_search": 0}
+{"quid": 3023443, "qtype": "equal", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3043830, "qtype": "after_first", "gold": ["African Union"], "pred": null, "n_search": 0}
+{"quid": 3045987, "qtype": "before_after", "gold": ["Donald Rumsfeld"], "pred": null, "n_search": 0}
+{"quid": 3002589, "qtype": "equal", "gold": ["Police (Croatia)"], "pred": null, "n_search": 0}
+{"quid": 3003304, "qtype": "equal", "gold": ["2008"], "pred": null, "n_search": 0}
+{"quid": 3025940, "qtype": "before_after", "gold": ["Men (Malaysia)", "Criminal (Somalia)", "Women (Malaysia)", "Police (Malaysia)", "Women (China)"], "pred": null, "n_search": 0}
+{"quid": 3039228, "qtype": "equal_multi", "gold": ["Vietnam"], "pred": null, "n_search": 0}
+{"quid": 3012937, "qtype": "equal", "gold": ["Mexico", "Police (Peru)", "Iran", "Thanong Bidaya", "Angela Merkel", "Ali Abdullah Saleh", "Head of Government (Togo)", "Treasury/Finance Ministry (Japan)", "Finance / Economy / Commerce / Trade Ministry (Japan)", "Mahmoud Ahmadinejad", "Pervez Musharraf", "Chang Song Taek", "South Africa", "Robert Jones Portman", "Citizen (United Kingdom)", "Japan", "Roh Moo Hyun"], "pred": null, "n_search": 0}
+{"quid": 3020874, "qtype": "equal", "gold": ["South Korea", "Ma Ying Jeou"], "pred": null, "n_search": 0}
+{"quid": 3010460, "qtype": "equal", "gold": ["Abhisit Vejjajiva"], "pred": null, "n_search": 0}
+{"quid": 3053191, "qtype": "before_after", "gold": ["Citizen (Thailand)", "Police (Malaysia)", "Thailand", "Armed Gang (India)", "Lawyer/Attorney (Malaysia)", "Vietnam", "Moro Islamic Liberation Front"], "pred": null, "n_search": 0}
+{"quid": 3015290, "qtype": "before_last", "gold": ["Tanzania"], "pred": null, "n_search": 0}
+{"quid": 3005383, "qtype": "before_after", "gold": ["Iran", "Yemen", "France", "Mauritania", "United Arab Emirates", "Qatar", "Iraq"], "pred": null, "n_search": 0}
+{"quid": 3016252, "qtype": "equal", "gold": ["China", "Thailand"], "pred": null, "n_search": 0}
+{"quid": 3047748, "qtype": "before_last", "gold": ["Nuri al-Maliki"], "pred": null, "n_search": 0}
+{"quid": 3054871, "qtype": "first_last", "gold": ["Citizen (Djibouti)"], "pred": null, "n_search": 0}
+{"quid": 3022233, "qtype": "before_after", "gold": ["Cabinet / Council of Ministers / Advisors (United States)", "Mulatu Teshome", "Head of Government (Ethiopia)"], "pred": null, "n_search": 0}
+{"quid": 3021791, "qtype": "before_after", "gold": ["France", "Kuwait", "Iran", "Japan"], "pred": null, "n_search": 0}
+{"quid": 3044495, "qtype": "before_after", "gold": ["Representatives (Japan)"], "pred": null, "n_search": 0}
+{"quid": 3048037, "qtype": "equal", "gold": ["United Arab Emirates", "Qatar"], "pred": null, "n_search": 0}
+{"quid": 3015508, "qtype": "first_last", "gold": ["2010"], "pred": null, "n_search": 0}
+{"quid": 3046925, "qtype": "before_after", "gold": ["Governor (Thailand)", "Media (Thailand)", "Citizen (Thailand)", "Media Personnel (Thailand)", "Insurgent (Thailand)", "Company - Owner or Operator (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3014501, "qtype": "equal", "gold": ["2008-02-29"], "pred": null, "n_search": 0}
+{"quid": 3005569, "qtype": "first_last", "gold": ["2014"], "pred": null, "n_search": 0}
+{"quid": 3017138, "qtype": "first_last", "gold": ["2005-05"], "pred": null, "n_search": 0}
+{"quid": 3040091, "qtype": "equal", "gold": ["2005"], "pred": null, "n_search": 0}
+{"quid": 3018769, "qtype": "before_after", "gold": ["Japan", "South Korea"], "pred": null, "n_search": 0}
+{"quid": 3009273, "qtype": "first_last", "gold": ["2006-07"], "pred": null, "n_search": 0}
+{"quid": 3040104, "qtype": "equal", "gold": ["Cambodia", "South Africa", "France"], "pred": null, "n_search": 0}
+{"quid": 3009656, "qtype": "equal", "gold": ["2005"], "pred": null, "n_search": 0}
+{"quid": 3039118, "qtype": "after_first", "gold": ["Treasury/Finance Ministry (Saudi Arabia)"], "pred": null, "n_search": 0}
+{"quid": 3017657, "qtype": "after_first", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3022048, "qtype": "before_after", "gold": ["Armed Rebel (Mali)", "Japan", "Criminal (Mali)", "Militant (Mali)", "Citizen (Mali)"], "pred": null, "n_search": 0}
+{"quid": 3001676, "qtype": "equal_multi", "gold": ["Cambodia", "Abhisit Vejjajiva", "Wen Jiabao", "United Arab Emirates"], "pred": null, "n_search": 0}
+{"quid": 3039581, "qtype": "after_first", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3003097, "qtype": "equal", "gold": ["Military Personnel (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3031106, "qtype": "before_after", "gold": ["Vietnam"], "pred": null, "n_search": 0}
+{"quid": 3013313, "qtype": "first_last", "gold": ["2011-04-27"], "pred": null, "n_search": 0}
+{"quid": 3029345, "qtype": "equal", "gold": ["2012"], "pred": null, "n_search": 0}
+{"quid": 3000220, "qtype": "first_last", "gold": ["2007-09"], "pred": null, "n_search": 0}
+{"quid": 3038223, "qtype": "before_after", "gold": ["African Union", "Ethiopia", "Islamic Courts Union", "Peacekeeping Troop (African Union)", "UN Security Council"], "pred": null, "n_search": 0}
+{"quid": 3017860, "qtype": "equal", "gold": ["Abhisit Vejjajiva"], "pred": null, "n_search": 0}
+{"quid": 3033279, "qtype": "first_last", "gold": ["2011"], "pred": null, "n_search": 0}
+{"quid": 3010633, "qtype": "equal", "gold": ["Vietnam"], "pred": null, "n_search": 0}
+{"quid": 3036681, "qtype": "first_last", "gold": ["2008-08"], "pred": null, "n_search": 0}
+{"quid": 3008101, "qtype": "equal", "gold": ["Head of Government (Brazil)", "Stephen W. Bosworth", "Ethiopia"], "pred": null, "n_search": 0}
+{"quid": 3035441, "qtype": "before_after", "gold": ["Citizen (Thailand)", "Student (Thailand)", "Military (Cambodia)", "Employee (Laos)", "Malaysia", "Villager (Thailand)", "Military (Myanmar)"], "pred": null, "n_search": 0}
+{"quid": 3001359, "qtype": "after_first", "gold": ["Oman"], "pred": null, "n_search": 0}
+{"quid": 3018012, "qtype": "before_after", "gold": ["Legislature (Eritrea)", "China", "Eritrea"], "pred": null, "n_search": 0}
+{"quid": 3048192, "qtype": "before_after", "gold": ["Vietnam", "China"], "pred": null, "n_search": 0}
+{"quid": 3026009, "qtype": "before_after", "gold": ["Iran", "Vietnam", "South Korea", "Kazakhstan", "Romania", "Thailand", "Japan", "Iraq"], "pred": null, "n_search": 0}
+{"quid": 3009020, "qtype": "equal", "gold": ["Mexico", "France"], "pred": null, "n_search": 0}
+{"quid": 3041992, "qtype": "equal_multi", "gold": ["Wen Jiabao"], "pred": null, "n_search": 0}
+{"quid": 3048697, "qtype": "equal", "gold": ["Liu Yandong", "Wen Jiabao", "Straits Exchange Foundation", "National Iranian Petrochemical Company", "Lin Join-sane", "Xu Caihou"], "pred": null, "n_search": 0}
+{"quid": 3039314, "qtype": "before_last", "gold": ["Military (El Salvador)"], "pred": null, "n_search": 0}
+{"quid": 3008105, "qtype": "after_first", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3052359, "qtype": "before_last", "gold": ["Thailand"], "pred": null, "n_search": 0}
+{"quid": 3046347, "qtype": "before_after", "gold": ["Military (Cambodia)", "Employee (Laos)", "Malaysia"], "pred": null, "n_search": 0}
+{"quid": 3024009, "qtype": "equal_multi", "gold": ["Insurgent (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3017541, "qtype": "after_first", "gold": ["Court Judge (Egypt)"], "pred": null, "n_search": 0}
+{"quid": 3011246, "qtype": "before_after", "gold": ["Combatant (Ogaden National Liberation Front)", "Armed Opposition (Somalia)", "Armed Rebel (Somalia)", "Al-Shabaab", "Police (Sudan)", "Detainee (Ethiopia)", "Combatant (Al-Shabaab)", "Combatant (Hizbul Islam)"], "pred": null, "n_search": 0}
+{"quid": 3021614, "qtype": "before_after", "gold": ["Iran", "Leire Pajín", "Ministry of Women (Cambodia)", "Foreign Affairs (Israel)", "Abdelkader Messahel", "China", "Yoon Sang-jick", "Japan"], "pred": null, "n_search": 0}
+{"quid": 3022786, "qtype": "first_last", "gold": ["2007"], "pred": null, "n_search": 0}
+{"quid": 3011356, "qtype": "before_after", "gold": ["Iran", "Japan", "Barack Obama", "Sudan"], "pred": null, "n_search": 0}
+{"quid": 3025533, "qtype": "first_last", "gold": ["2007"], "pred": null, "n_search": 0}
+{"quid": 3002639, "qtype": "before_after", "gold": ["South Korea", "Islam Karimov", "Yasuo Fukuda", "Lee Myung Bak", "Barack Obama", "Roh Moo Hyun"], "pred": null, "n_search": 0}
+{"quid": 3046227, "qtype": "first_last", "gold": ["2006-08-15"], "pred": null, "n_search": 0}
+{"quid": 3052942, "qtype": "before_after", "gold": ["Iran", "Defense / Security Ministry (United States)", "Philip Hammond", "Nicos Anastasiades", "Chongwadai", "Guy Ryder", "Massoud Barzani", "Abdullah Gül", "Abdel Fattah Al-Sisi", "Member of Legislative (Govt) (Iran)", "Royal Administration (Saudi Arabia)", "Head of Government (Sweden)", "Qatar"], "pred": null, "n_search": 0}
+{"quid": 3017990, "qtype": "before_after", "gold": ["Barack Obama", "Asylum Seeker (Iraq)", "Massoud Barzani", "China"], "pred": null, "n_search": 0}
+{"quid": 3011545, "qtype": "equal", "gold": ["2015"], "pred": null, "n_search": 0}
+{"quid": 3032815, "qtype": "before_after", "gold": ["Thailand", "Xi Jinping", "China", "Wang Yi"], "pred": null, "n_search": 0}
+{"quid": 3015297, "qtype": "equal_multi", "gold": ["Japan"], "pred": null, "n_search": 0}
+{"quid": 3009229, "qtype": "after_first", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3040740, "qtype": "before_after", "gold": ["Military (Philippines)", "Police (Indonesia)"], "pred": null, "n_search": 0}
+{"quid": 3031800, "qtype": "before_last", "gold": ["Congress (United States)"], "pred": null, "n_search": 0}
+{"quid": 3029281, "qtype": "first_last", "gold": ["2011-11-22"], "pred": null, "n_search": 0}
+{"quid": 3037556, "qtype": "before_last", "gold": ["Japan"], "pred": null, "n_search": 0}
+{"quid": 3050819, "qtype": "before_last", "gold": ["China"], "pred": null, "n_search": 0}
+{"quid": 3038107, "qtype": "equal", "gold": ["Evo Morales", "Japan"], "pred": null, "n_search": 0}
+{"quid": 3017282, "qtype": "equal_multi", "gold": ["Anupong Paochinda", "Qatar", "Association of Southeast Asian Nations"], "pred": null, "n_search": 0}
+{"quid": 3044580, "qtype": "equal", "gold": ["2007"], "pred": null, "n_search": 0}
+{"quid": 3025712, "qtype": "equal", "gold": ["Seyoum Mesfin", "South Korea", "Wen Jiabao", "Togo", "Vietnam", "Ethiopia", "Japan", "African Union", "Sudan", "Holy See", "Thailand", "Romania", "Kazakhstan"], "pred": null, "n_search": 0}
+{"quid": 3027233, "qtype": "before_last", "gold": ["Association of Southeast Asian Nations"], "pred": null, "n_search": 0}
+{"quid": 3022955, "qtype": "equal", "gold": ["Cambodia", "Vietnam", "Laos"], "pred": null, "n_search": 0}
+{"quid": 3034668, "qtype": "before_last", "gold": ["Wen Jiabao"], "pred": null, "n_search": 0}
+{"quid": 3032274, "qtype": "first_last", "gold": ["2015-09"], "pred": null, "n_search": 0}
+{"quid": 3032984, "qtype": "first_last", "gold": ["2011-07"], "pred": null, "n_search": 0}
+{"quid": 3047549, "qtype": "equal", "gold": ["Thailand"], "pred": null, "n_search": 0}
+{"quid": 3004961, "qtype": "after_first", "gold": ["Protester (Thailand)"], "pred": null, "n_search": 0}
+{"quid": 3048286, "qtype": "first_last", "gold": ["2011"], "pred": null, "n_search": 0}
+{"quid": 3008614, "qtype": "equal_multi", "gold": ["Ignacio Bunye", "Iran", "Newspaper (United Kingdom)", "Abdullah Gül", "Citizen (International)", "China", "Jack Straw", "Legislature (Iraq)", "Donald Rumsfeld", "Benedict XVI"], "pred": null, "n_search": 0}
+{"quid": 3023928, "qtype": "equal", "gold": ["2005"], "pred": null, "n_search": 0}
+{"quid": 3038608, "qtype": "before_last", "gold": ["Benjamin Netanyahu"], "pred": null, "n_search": 0}
+{"quid": 3027883, "qtype": "equal", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3052034, "qtype": "first_last", "gold": ["2014"], "pred": null, "n_search": 0}
+{"quid": 3055959, "qtype": "first_last", "gold": ["2009-11-05"], "pred": null, "n_search": 0}
+{"quid": 3053607, "qtype": "before_last", "gold": ["South Korea"], "pred": null, "n_search": 0}
+{"quid": 3024458, "qtype": "equal", "gold": ["Haider Al-Abadi"], "pred": null, "n_search": 0}
+{"quid": 3013398, "qtype": "before_after", "gold": ["France", "Malaysia"], "pred": null, "n_search": 0}
+{"quid": 3022645, "qtype": "equal", "gold": ["Foreign Affairs (South Korea)"], "pred": null, "n_search": 0}
+{"quid": 3037976, "qtype": "before_after", "gold": ["Nuri al-Maliki", "Adil Abdul-Mahdi", "Presidential Family (United States)", "Muhammad Naji al-Otari", "Shaukat Aziz", "Mahmoud Abbas", "Sudan", "Pervez Musharraf", "Saud bin Faisal bin Abdul-Aziz", "Jack Straw", "Japan"], "pred": null, "n_search": 0}
+{"quid": 3007344, "qtype": "before_after", "gold": ["Secret Agent (Philippines)", "Yu Zhengsheng", "Dmitry Anatolyevich Medvedev", "Activist (United States)", "National Security Advisor (Pakistan)", "Alhaji Lai Mohammed", "Sheikh Hamad bin Khalifa al-Thani", "Terrorist (Syria)", "Maithripala Sirisena"], "pred": null, "n_search": 0}
+{"quid": 3016192, "qtype": "equal_multi", "gold": ["Member of Legislative (Govt) (United States)", "Envoy (United States)", "Iran", "Defense / Security Ministry (United States)"], "pred": null, "n_search": 0}
+{"quid": 3029318, "qtype": "equal", "gold": ["Julia Gillard"], "pred": null, "n_search": 0}
+{"quid": 3048355, "qtype": "before_last", "gold": ["Legislature (South Africa)"], "pred": null, "n_search": 0}
+{"quid": 3024440, "qtype": "equal", "gold": ["China", "Iran"], "pred": null, "n_search": 0}
+{"quid": 3000892, "qtype": "first_last", "gold": ["2005"], "pred": null, "n_search": 0}
+{"quid": 3009557, "qtype": "first_last", "gold": ["2014-09"], "pred": null, "n_search": 0}
+{"quid": 3014006, "qtype": "first_last", "gold": ["2005-01-03"], "pred": null, "n_search": 0}
+{"quid": 3020253, "qtype": "before_after", "gold": ["China", "Sudan"], "pred": null, "n_search": 0}
+{"quid": 3052064, "qtype": "first_last", "gold": ["2010"], "pred": null, "n_search": 0}
+{"quid": 3011852, "qtype": "before_last", "gold": ["Jawad al-Bulani"], "pred": null, "n_search": 0}
+{"quid": 3055463, "qtype": "before_last", "gold": ["Lien Chan"], "pred": null, "n_search": 0}
+{"quid": 3035898, "qtype": "equal", "gold": ["Barack Obama"], "pred": null, "n_search": 0}
+{"quid": 3008184, "qtype": "equal", "gold": ["2012-08-26"], "pred": null, "n_search": 0}
+{"quid": 3004129, "qtype": "first_last", "gold": ["Sudan"], "pred": null, "n_search": 0}
+{"quid": 3022435, "qtype": "before_last", "gold": ["Romania"], "pred": null, "n_search": 0}
+{"quid": 3025707, "qtype": "equal", "gold": ["Grand Duke Henri", "Henry M. Paulson", "Vietnam", "Dmitry Anatolyevich Medvedev", "Envoy (United States)", "South Korea", "Kazakhstan", "Head of Government (South Korea)", "France", "Women (China)", "Japan", "Roh Moo Hyun"], "pred": null, "n_search": 0}
+{"quid": 3046869, "qtype": "first_last", "gold": ["2005-03-12"], "pred": null, "n_search": 0}
+{"quid": 3035751, "qtype": "after_first", "gold": ["Vietnam"], "pred": null, "n_search": 0}
+{"quid": 3023948, "qtype": "after_first", "gold": ["African Union"], "pred": null, "n_search": 0}
+{"quid": 3037850, "qtype": "equal", "gold": ["Julie Bishop", "Japan"], "pred": null, "n_search": 0}
+{"quid": 3053193, "qtype": "first_last", "gold": ["2007-02-09"], "pred": null, "n_search": 0}
+{"quid": 3038438, "qtype": "equal", "gold": ["China", "Malaysia"], "pred": null, "n_search": 0}
+{"quid": 3009749, "qtype": "first_last", "gold": ["2008-02-24"], "pred": null, "n_search": 0}
+{"quid": 3044520, "qtype": "before_last", "gold": ["Iran"], "pred": null, "n_search": 0}
+{"quid": 3004617, "qtype": "before_after", "gold": ["UN Security Council", "Abdel Fattah Al-Sisi", "Other Authorities / Officials (Egypt)", "Eritrea", "Citizen (Nigeria)"], "pred": null, "n_search": 0}
+{"quid": 3007297, "qtype": "equal", "gold": ["2005-11-03"], "pred": null, "n_search": 0}
+{"quid": 3043730, "qtype": "first_last", "gold": ["2012"], "pred": null, "n_search": 0}
+{"quid": 3000675, "qtype": "equal_multi", "gold": ["Abdullah Gül"], "pred": null, "n_search": 0}
+{"quid": 3032498, "qtype": "before_after", "gold": ["Vuk Jeremić", "United States Senate", "Mahmoud Ahmadinejad", "Wen Jiabao"], "pred": null, "n_search": 0}
+{"quid": 3044517, "qtype": "equal", "gold": ["2009"], "pred": null, "n_search": 0}
+{"quid": 3044302, "qtype": "equal", "gold": ["2007"], "pred": null, "n_search": 0}
+{"quid": 3022034, "qtype": "equal", "gold": ["Xi Jinping", "Eric Chu", "Sedki Sobhi"], "pred": null, "n_search": 0}
+{"quid": 3002755, "qtype": "equal", "gold": ["Malaysia"], "pred": null, "n_search": 0}
+{"quid": 3055632, "qtype": "after_first", "gold": ["Colombia"], "pred": null, "n_search": 0}
+{"quid": 3028951, "qtype": "before_last", "gold": ["United Arab Emirates"], "pred": null, "n_search": 0}
+{"quid": 3023161, "qtype": "equal", "gold": ["2014-03-23"], "pred": null, "n_search": 0}
