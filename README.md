@@ -26,8 +26,9 @@ thầy chỉ gửi sau khi Triệu duyệt.
   liệu vàng: judge hiệu chỉnh 52/53/55 trên 100, contains_gold 53/48/49, độ trễ
   trung bình 34,9/42,5/36,0 giây/câu. Báo cáo Bài 1:
   `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`, chưa gửi thầy.
-- **Bài 2 TKG-Thinker mở khóa, chờ Triệu chốt** phạm vi tầng B và trần giờ GPU
-  trước khi chạy.
+- **Bài 2 TKG-Thinker triển khai hướng ưu tiên nhất: tầng B thu nhỏ SFT LoRA +
+  GRPO.** Kế hoạch và notebook đã chuẩn bị, trần đề xuất 20 giờ GPU, chưa chạy
+  Kaggle. Kế hoạch: `02-tkg-thinker/ke-hoach-tang-b.md`.
 - **TKG-Thinker đã có kết quả tầng A** (đánh giá mô hình nền, làm sớm ngày 26/11/2026):
   Qwen2.5-7B-Instruct chưa huấn luyện, lượng tử hóa 4-bit NF4, 200 câu MULTITQ phân
   tầng, Hits@1 0,2700 (54/200), EM-style 0,2200 (44/200). Đây không phải kết quả
@@ -85,11 +86,11 @@ Làm trọn bài này trước, chưa mở phần huấn luyện của TKG-Think
 đoán rõ vì sao pipeline không chạy được trên nền tảng miễn phí kèm phương án đã thử.
 Chưa đạt điều kiện này thì chưa chuyển bài.
 
-### Bài 2 - TKG-Thinker (mở khóa, chờ Triệu chốt)
+### Bài 2 - TKG-Thinker (tầng B thu nhỏ, đã chuẩn bị, chưa chạy)
 
 Bài 1 đã đạt điều kiện qua bài ngày 19/12/2026. Kết quả tầng A dưới đây giữ
-nguyên làm mốc so sánh. Việc mới của TKG-Thinker mở sau khi Triệu chốt phạm vi
-tầng B và trần giờ GPU.
+nguyên làm mốc so sánh. Hướng ưu tiên nhất: tầng B thu nhỏ SFT LoRA + GRPO,
+cổng dừng từng giai đoạn, dự phòng đào sâu tầng A nếu không khả thi.
 
 - [x] **T0 - Sửa lỗi repo và dựng dữ liệu.** Năm lỗi của repo gốc đã xác nhận và có bản
   sửa sẵn; corpus MULTITQ đã dựng, mã băm đã ghi.
@@ -97,13 +98,13 @@ tầng B và trần giờ GPU.
   `02-tkg-thinker/ket-qua-tier-a/`. Không chạy lại, trừ khi đổi giao thức đánh giá.
   Điểm yếu rõ nhất là câu hỏi thứ tự thời gian: after_first 0/23, before_last 1/23,
   trong khi equal đạt 0,4603 (29/63).
-- [ ] **Quyết định tầng B.** Chỉ mở khi bài 1 đã qua điều kiện chuyển bài và còn đủ
-  hạn mức GPU miễn phí trong tuần. Triệu chốt có chạy SFT + GRPO thu nhỏ hay không,
-  kèm trần giờ GPU. Vượt trần thì dừng và báo cáo phần dở dang.
-- [ ] **Tầng B - Huấn luyện thu nhỏ, nếu được duyệt.** SFT bằng LoRA trên tập quỹ đạo tự
-  xây, rồi GRPO vài trăm prompt trên 1 GPU miễn phí. Mọi số ghi nhãn "run thu nhỏ",
-  không so trực tiếp với 0,855 của bài báo. Nếu không chạy tầng B thì đào sâu tầng A:
-  thêm 200 câu CronQuestions và phân tích lỗi theo loại câu hỏi.
+- [x] **Chuẩn bị tầng B.** Kế hoạch `02-tkg-thinker/ke-hoach-tang-b.md`, notebook
+  `02-tkg-thinker/kaggle-tkg-tier-b.ipynb`: 2.000 quỹ đạo SFT tự dựng, QLoRA r=16,
+  đánh giá đúng 200 câu tầng A, GRPO 40 bước khi qua cổng. Trần đề xuất 20 giờ GPU.
+- [ ] **Chạy tầng B trên Kaggle.** B1 dựng quỹ đạo và SFT, B2 đánh giá SFT, B3 GRPO
+  khi Hits@1 tối thiểu 0,35 và answered tối thiểu 150/200, B4 đánh giá GRPO.
+  Mọi số ghi nhãn "run thu nhỏ", không so trực tiếp với 0,855 của bài báo.
+  Không qua cổng thì đào sâu tầng A: thêm 200 câu CronQuestions, phân tích lỗi.
 - [ ] **Báo cáo bài 2.** Cùng khung với báo cáo bài 1, đặt số của mình cạnh số bài báo
   kèm giải thích độ lệch cấu hình.
 
