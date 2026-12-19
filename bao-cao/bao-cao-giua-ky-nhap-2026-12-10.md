@@ -1,5 +1,7 @@
 # Nháp báo cáo giữa kỳ thử nghiệm - soạn 10/12/2026, chưa gửi thầy
 
+Trạng thái 19/12/2026: nháp cũ 10/12, số PersonalAI đã có ở `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`.
+
 Trạng thái: bản nháp sạch để Triệu duyệt (cổng G2) trước tối 11/12/2026.
 Mọi số dưới đây lấy từ bằng chứng đã xác minh; phần PersonalAI chưa có
 số thì ghi thẳng là chưa có, không điền số dự đoán. Lịch 5 tuần là lịch

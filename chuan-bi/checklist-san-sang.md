@@ -1,5 +1,7 @@
 # Checklist sẵn sàng cuối cùng — kế hoạch 3 tài liệu
 
+Trạng thái 19/12/2026: checklist chuẩn bị giai đoạn 0, trạng thái hiện hành ở README gốc.
+
 Ngày làm: 22/11/2026 tối (+07). Mọi mục "SẴN SÀNG" nghĩa là đã chuẩn bị xong
 trên VM này và đã kiểm chứng (xem `week1-prep/evidence/final-verification-2026-11-22.md`).
 Mọi mục "CHỜ" đều ghi rõ chờ cái gì — không còn việc chuẩn bị nào làm được

@@ -57,7 +57,7 @@
 - QA đủ 100 câu, n_error ghi rõ, EM và contains_gold trên 100 câu.
 - Bảng đối chiếu Bảng VI kèm lệch cấu hình và lệch thang chấm.
 - Biểu đồ W&B sinh từ log thật: Memorize, độ trễ từng câu, EM tích lũy, RAM/VRAM.
-- Đạt các mục trên thì sang P3: cùng đồ thị, tắt plan enhancement, rồi BS+WC.
+- Đạt các mục trên thì sang P3: cùng pool 200 tài liệu, đồ thị dựng lại mỗi lượt, tắt plan enhancement, rồi BS+WC.
 
 ## Điểm cần Triệu chốt trước khi chạy
 

@@ -1,6 +1,6 @@
 # Khóa luận tốt nghiệp - thử nghiệm hai bài báo thầy Thụy giao
 
-Repo private của Lê Quốc Triệu (K69, Hệ thống thông tin, VNU-UET), dùng để chuẩn bị
+Repo được gom và đẩy lên GitHub ngày 18/12/2026, công việc gốc từ tháng 11/2026 ghi ngày trong từng file. Repo public của Lê Quốc Triệu (K69, Hệ thống thông tin, VNU-UET), dùng để chuẩn bị
 khóa luận tốt nghiệp dưới sự hướng dẫn dự kiến của PGS.TS Hà Quang Thụy.
 
 Thầy giao thử nghiệm hai bài báo, kèm luận án Tiến sĩ của TS. Nguyễn Thị Thùy Anh về
@@ -73,7 +73,7 @@ Làm trọn bài này trước, chưa mở phần huấn luyện của TKG-Think
 - [x] **P2 - Tái hiện thu nhỏ.** Mở rộng đồ thị đủ cho 100 câu HotpotQA đầu tiên, chạy
   cấu hình BS+NR có tăng cường kế hoạch, chấm bằng mô hình phán xét chạy cục bộ.
   Xong khi có bảng điểm 100 câu đặt cạnh cột HotpotQA của bài báo, ghi rõ mọi độ lệch.
-- [x] **P3 - Ablation một biến.** Trên cùng 100 câu và cùng đồ thị: tắt tăng cường kế
+- [x] **P3 - Ablation một biến.** Trên cùng 100 câu và cùng pool 200 tài liệu, đồ thị dựng lại mỗi lượt: tắt tăng cường kế
   hoạch, rồi đổi thuật toán duyệt sang BS+WC. Xong khi có bảng 3 cấu hình và kết luận
   về đóng góp của tăng cường kế hoạch.
 - [x] **Phân tích lỗi.** Phân nhóm 10 câu sai theo nguyên nhân: không tìm thấy bằng

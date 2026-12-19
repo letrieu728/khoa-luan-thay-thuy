@@ -12,11 +12,11 @@
 | Nhóm | Số câu | Cơ chế | Thuộc phạm vi |
 | --- | --- | --- | --- |
 | Trả `None` | 12 | Tổng hợp cuối không sinh đáp án, pipeline trả rỗng quy về chuỗi `None` | Ngoài ablation: sửa prompt/tổng hợp là đổi biến thứ hai, không làm ở P3. Ghi đếm riêng từng cấu hình để so sánh |
-| Trả `<|NotEnoughtInfo|>` | 10 | Prompt tổng hợp chặt (strict_answers_summarisation) yêu cầu token này khi bằng chứng truy hồi không đủ; truy hồi hoặc khớp entity thiếu bằng chứng | Một phần thuộc ablation: P3a tắt plan enhancement và P3b đổi BS+WC đo trực tiếp nhóm này tăng hay giảm. Không sửa prompt ở P3 |
+| Trả `<|NotEnoughtInfo|>` | 12 | Prompt tổng hợp chặt (strict_answers_summarisation) yêu cầu token này khi bằng chứng truy hồi không đủ; truy hồi hoặc khớp entity thiếu bằng chứng | Một phần thuộc ablation: P3a tắt plan enhancement và P3b đổi BS+WC đo trực tiếp nhóm này tăng hay giảm. Không sửa prompt ở P3 |
 | EM thấp, contains_gold/judge cao hơn | EM 3, contains 53, judge 61 | Đáp án dài dạng câu, EM so khớp chuỗi gần như luôn trượt; contains_gold và judge đo nội dung | Thang đo, không phải lỗi pipeline. P3 giữ cả ba thang, kết luận chính theo judge và contains_gold, EM ghi kèm |
 | `execute_query` AttributeError | 1 nhánh kiểm tra | Nhánh đếm nút gọi phương thức không tồn tại ở commit 82bf3ac, không fatal | Ngoài ablation. Không sửa ở P3 để giữ nguyên điều kiện so sánh, ghi trong báo cáo |
 
-- 22/100 câu `None`/`NotEnoughtInfo` là nhóm lỗi lớn nhất. Nếu hai cấu hình P3 giữ nguyên tỉ lệ này, kết luận chất lượng phải ghi kèm giới hạn đó, không kết luận riêng về truy hồi.
+- 24/100 câu `None`/`NotEnoughtInfo` là nhóm lỗi lớn nhất. Nếu hai cấu hình P3 giữ nguyên tỉ lệ này, kết luận chất lượng phải ghi kèm giới hạn đó, không kết luận riêng về truy hồi.
 - Phân nhóm chi tiết 10 câu sai theo nguyên nhân (không tìm thấy bằng chứng, kế hoạch sai, tổng hợp sai) thực hiện sau P3 trên trace của cả ba cấu hình, theo lộ trình README.
 
 ## Cấu hình P3

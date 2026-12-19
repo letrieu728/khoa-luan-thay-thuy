@@ -35,7 +35,7 @@
   (`latency_s_mean 34.9`, `latency_s_max 138.9`); tổng suy ra khoảng 3.490 giây.
 - Đáp án bất thường đếm từ log: `got='None'` ở 12 câu
   (qa_idx 11, 17, 24, 42, 48, 51, 67, 71, 72, 86, 98, 100);
-  `got='<|NotEnoughtInfo|>'` ở 10 câu
+  `got='<|NotEnoughtInfo|>'` ở 12 câu (đính chính 19/12/2026: đếm lại từ dữ liệu từng câu, thay số 10 đếm từ log)
   (qa_idx 6, 15, 33, 36, 58, 63, 68, 74, 88, 102). Không có traceback làm hỏng
   lượt; một lỗi không fatal đã ghi ở các lần kiểm tra trước:
   `AttributeError: 'Neo4jGraphConnector' object has no attribute 'execute_query'`
@@ -58,7 +58,7 @@
   không so trực tiếp với thang judge của bài báo.
 - Độ trễ bài báo HotpotQA 115 giây/câu; P2 đo 34,9 giây/câu ở cấu hình thu nhỏ
   trên.
-- 22/100 câu trả `None` hoặc `<|NotEnoughtInfo|>` là nhóm lỗi lớn nhất cần phân
+- 24/100 câu trả `None` hoặc `<|NotEnoughtInfo|>` là nhóm lỗi lớn nhất cần phân
   tích trước khi kết luận chất lượng truy hồi/suy luận.
 
 ## Việc còn lại
@@ -66,6 +66,6 @@
 1. Đăng nhập W&B/CoreWeave để kiểm chứng run `36zg8fis` trực tiếp và hoàn thiện
    report theo thứ tự dựng đồ thị, độ trễ, chất lượng, hệ thống; biểu đồ chỉ từ
    log thật trên W&B.
-2. Phân tích lỗi 22 câu `None`/`<|NotEnoughtInfo|>` và nhánh `execute_query`.
-3. P3 chưa khởi động: chờ Triệu chốt (cùng đồ thị, tắt plan enhancement, rồi
+2. Phân tích lỗi 24 câu `None`/`<|NotEnoughtInfo|>` và nhánh `execute_query`.
+3. P3 chưa khởi động: chờ Triệu chốt (cùng pool 200 tài liệu, đồ thị dựng lại mỗi lượt, tắt plan enhancement, rồi
    BS+WC theo kế hoạch P2).

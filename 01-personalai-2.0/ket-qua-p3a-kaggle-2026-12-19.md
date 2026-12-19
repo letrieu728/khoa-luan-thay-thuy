@@ -77,12 +77,12 @@ giá trị cuối ở `summary/qa_contains_gold_rate` 0,48), `qa_judge_acc`,
 | Độ trễ trung bình | 34,9 giây/câu | 42,5 giây/câu |
 | Độ trễ tối đa | 138,9 giây | 132,9 giây |
 | `None` | 12 | 9 |
-| `<|NotEnoughtInfo|>` | 10 | 16 |
-| Tổng hai nhóm | 22/100 | 25/100 |
+| `<|NotEnoughtInfo|>` | 12 | 16 |
+| Tổng hai nhóm | 24/100 | 25/100 |
 
 - Tắt plan enhancement: judge giảm 4 điểm, contains_gold giảm 5 điểm, EM giữ
   nguyên 3/100, độ trễ trung bình tăng 7,6 giây/câu. Nhóm `None` giảm 3 câu,
-  nhóm `<|NotEnoughtInfo|>` tăng 6 câu.
+  nhóm `<|NotEnoughtInfo|>` tăng 4 câu.
 - Giới hạn giữ nguyên như P2: pool 200 tài liệu vàng không tài liệu gây nhiễu
   so với đồ thị HotpotQA 3.933 tài liệu của bài báo, stack dựng tay trên
   Kaggle, judge cục bộ Qwen2.5 7B tự chấm thay judge của bài báo. EM và

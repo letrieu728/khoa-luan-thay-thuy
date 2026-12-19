@@ -1,6 +1,8 @@
 # Báo cáo Bài 1 - PersonalAI 2.0
 
-Ngày lập: 19/12/2026. Trạng thái: hoàn thành P1, P2, P3a, P3b. Chưa gửi thầy.
+Ngày lập: 19/12/2026. Trạng thái: hoàn thành phần chạy và bảng số P1, P2, P3a, P3b. Chưa gửi thầy.
+
+Tóm tắt: pipeline PersonalAI 2.0 chạy thật trên Kaggle miễn phí ở ba cấu hình, cùng 100 câu HotpotQA và pool 200 tài liệu vàng, đồ thị dựng lại mỗi lượt. Judge hiệu chỉnh P2 52/100, P3a 53/100, P3b 55/100, khoảng tin cậy chồng lấp rộng, không cấu hình nào hơn chắc chắn. Giới hạn chính: 24-27/100 câu không sinh đáp án nội dung, judge tự chấm chưa kiểm chứng người, dữ liệu từng câu và trace đầy đủ chưa đưa vào repo. Token `<|NotEnoughtInfo|>` là nguyên văn mã nguồn gốc.
 
 ## 1. Mục tiêu
 
@@ -8,7 +10,7 @@ Ngày lập: 19/12/2026. Trạng thái: hoàn thành P1, P2, P3a, P3b. Chưa g�
 - Đo tốc độ dựng đồ thị bộ nhớ, độ trễ hỏi đáp và chất lượng trả lời trên HotpotQA.
 - Kiểm chứng đóng góp của plan enhancement và thuật toán duyệt BS+NR so với BS+WC
   bằng ablation một biến.
-- Ghi rõ mọi độ lệch so với bài báo, không trộn số của nhóm với số của bài báo.
+- Ghi rõ mọi độ lệch so với bài báo, không trộn số của lượt chạy này với số của bài báo.
 
 Bài báo: PersonalAI 2.0, arXiv:2605.13481 v5, preprint chưa qua phản biện.
 Mã nguồn gốc: `Dzigen/PersonalAI`, commit chạy `82bf3ac`.
@@ -24,7 +26,12 @@ Quy trình bốn bước:
 | P3a | Ablation: tắt plan enhancement, giữ BS+NR | 200 tài liệu vàng, 100 câu |
 | P3b | Ablation: đổi retriever thứ hai NR sang WC, plan bật | 200 tài liệu vàng, 100 câu |
 
-Mỗi lượt P2/P3a/P3b dựng lại đồ thị từ đầu, checkpoint từng câu, log metric
+Mỗi lượt P2/P3a/P3b dựng lại đồ thị từ đầu trên cùng pool 200 tài liệu, nên
+ablation chưa phải một biến thuần: khác biệt chất lượng và độ trễ có thể chứa
+khác biệt do lần dựng đồ thị và dao động hạ tầng. Thống kê đồ thị mới có ở P3a
+(1.363 entities, 1.211 events, 1.950 relations), P2 và P3b chưa có số tương
+ứng trong file kết quả. Seed, temperature và trạng thái cache chưa ghi.
+Checkpoint từng câu, log metric
 theo thời gian thật lên Weights & Biases. Biểu đồ trong báo cáo là ảnh panel
 xuất trực tiếp từ W&B, không vẽ lại từ số tổng hợp.
 
@@ -49,7 +56,7 @@ Chấm điểm ba thang:
 
 ## 4. Độ lệch so với bài báo
 
-| Hạng mục | Bài báo | Lượt chạy của nhóm |
+| Hạng mục | Bài báo | Lượt chạy này |
 | --- | --- | --- |
 | Đồ thị HotpotQA | 3.933 tài liệu, dựng 35 giờ (Bảng XII) | 200 tài liệu vàng, không tài liệu gây nhiễu |
 | Cỡ mẫu chấm | 1.000 câu (Bảng III), 100 câu ablation (Bảng VI) | 100 câu |
@@ -94,8 +101,8 @@ P3a 0,433-0,625, P3b 0,452-0,644. Chồng lấp rộng, không kết luận cấ
 nào hơn chắc chắn. Paired win/loss judge hiệu chỉnh: P2 vs P3a 11-12,
 P2 vs P3b 10-13, P3a vs P3b 10-12, hòa 77-78/100.
 
-Đối chiếu bài báo Bảng VI, HotpotQA 100 câu: BS+NR plan bật 0,75, plan tắt
-0,58, BS+WC plan bật 0,73. Số của nhóm thấp hơn ở cả ba cấu hình và thứ tự
+Chưa xác minh 100 câu của nhóm trùng tập ablation của bài báo. Đối chiếu bài báo Bảng VI, HotpotQA 100 câu, chỉ tham chiếu quy mô: BS+NR plan bật 0,75, plan tắt
+0,58, BS+WC plan bật 0,73. Số của lượt chạy này thấp hơn ở cả ba cấu hình và thứ tự
 khác bài báo, trong điều kiện đồ thị nhỏ hơn, judge tự chấm và stack dựng tay.
 
 Nhận định kĩ thuật:
@@ -122,14 +129,19 @@ Chi tiết: `ket-qua-p2-kaggle-2026-12-18.md`,
   `So-sanh_qa_latency_s.png`, `So-sanh_memorize_docs_per_min.png`.
 - Từng lượt: tiền tố `P2_`, `P3a_`, `P3b_` gồm Memorize tiến độ và tốc độ,
   EM tích lũy, judge tích lũy, độ trễ, bộ nhớ GPU.
-- Report so sánh riêng tư trên W&B, bản nháp chưa publish:
-  https://forge.coreweave.com/wandb/24022750-vietnamnet/personalai-2.0/reports/Untitled-Report--VmlldzoxODQ1OTI1Nw/edit?draftId=VmlldzoxODQ1OTI1Nw==
+- Report so sánh trên W&B là bản nháp riêng tư chưa publish, không kèm link edit trong báo cáo. Ảnh panel đã xuất trong `hinh-anh/` là chứng cứ kèm theo.
 
 ![Cột so sánh 3 cấu hình](hinh-anh/So-sanh_summary_bar.png)
 
+Hình 1. Cột so sánh 3 cấu hình từ panel W&B, n=100 câu mỗi cấu hình.
+
 ![Judge tích lũy 3 cấu hình](hinh-anh/So-sanh_qa_judge_acc.png)
 
+Hình 2. Judge tích lũy theo tiến độ chấm, panel W&B.
+
 ![Độ trễ trung bình tích lũy 3 cấu hình](hinh-anh/So-sanh_qa_latency_mean_cum.png)
+
+Hình 3. Độ trễ QA trung bình tích lũy, không gồm thời gian judge.
 
 Chưa có trên W&B: heatmap câu hỏi x cấu hình, scatter độ trễ x chất lượng,
 paired win/loss dạng biểu đồ, cột kèm khoảng tin cậy. Số paired và khoảng
@@ -210,3 +222,17 @@ chờ Triệu chốt phạm vi trước khi chạy.
   200 câu CronQuestions và phân tích lỗi theo loại câu hỏi.
 - Chốt trần giờ GPU miễn phí cho tầng B trước khi chạy.
 - Báo cáo Bài 1 gửi thầy sau khi Triệu duyệt, không tự gửi.
+
+## 12. Tài liệu tham khảo
+
+- PersonalAI 2.0, arXiv:2605.13481 v5, preprint.
+- Mã nguồn gốc `Dzigen/PersonalAI`, commit chạy `82bf3ac`.
+- HotpotQA, dữ liệu chuẩn bị từ `dzigen/PAI-2_PreprocessedBenchmarks`, mã băm trong `data/README.md`.
+- Kết quả từng lượt: `ket-qua-p1-kaggle-2026-12-18.md`, `ket-qua-p2-kaggle-2026-12-18.md`, `ket-qua-p3a-kaggle-2026-12-19.md`, `ket-qua-p3b-kaggle-2026-12-19.md`, `so-sanh-p2-p3a-p3b-2026-12-19.md`.
+- Feedback rà soát 19/12/2026: `docs/feedback-2026-12-19.md`.
+
+Chứng cứ còn thiếu trước khi gửi thầy: dữ liệu từng câu và summary P2/P3a/P3b
+trong repo, trace đầy đủ câu 0 và 17, chấm tay câu judge và contains_gold
+bất đồng, thống kê đồ thị P2/P3b, seed/temperature/cache. Repo hiện public,
+README đã sửa khớp trạng thái public ngày 19/12/2026, quyết định giữ public
+hay chuyển private chờ Triệu chốt.

@@ -1,5 +1,7 @@
 # Báo cáo nghiên cứu PersonalAI 2.0
 
+Trạng thái 19/12/2026: báo cáo nghiên cứu trước khi chạy, số thật ở `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`.
+
 Ngày lập: 18/12/2026. Phạm vi: Bài 1 trong lộ trình khóa luận, làm xong mới chuyển
 sang TKG-Thinker. Báo cáo này gồm nghiên cứu bài báo và mã nguồn, đánh giá khả thi
 P0-P3 trên công nghệ miễn phí, kết quả chạy thử nhẹ thật trong VM, trạng thái thật
