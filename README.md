@@ -15,7 +15,7 @@ bản thu nhỏ và mọi độ lệch cấu hình đều ghi rõ nhãn, không 
 Toàn bộ chạy bằng công nghệ miễn phí, chi phí 0 đồng, không dùng Modal. Báo cáo gửi
 thầy chỉ gửi sau khi Triệu duyệt.
 
-## Trạng thái hiện tại (19/12/2026)
+## Trạng thái hiện tại (20/12/2026)
 
 - Phần chuẩn bị trước khi thực hiện đã xong và nằm trong repo này: tóm tắt, kiểm chứng
   số liệu từ nguồn gốc, báo cáo sẵn sàng giai đoạn 0, stack tối thiểu cho PersonalAI,
@@ -26,9 +26,14 @@ thầy chỉ gửi sau khi Triệu duyệt.
   liệu vàng: judge hiệu chỉnh 52/53/55 trên 100, contains_gold 53/48/49, độ trễ
   trung bình 34,9/42,5/36,0 giây/câu. Báo cáo Bài 1:
   `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`, chưa gửi thầy.
-- **Bài 2 TKG-Thinker triển khai hướng ưu tiên nhất: tầng B thu nhỏ SFT LoRA +
-  GRPO.** Kế hoạch và notebook đã chuẩn bị, trần đề xuất 20 giờ GPU, chưa chạy
-  Kaggle. Kế hoạch: `02-tkg-thinker/ke-hoach-tang-b.md`.
+- **Bài 2 TKG-Thinker tầng B thu nhỏ SFT LoRA + GRPO đang chạy.** SFT QLoRA
+  xong 19/12: 1.286 quỹ đạo, 321 bước, loss cuối 0,010862. Đánh giá lượt đầu
+  answered 0/200 do lỗi harness sinh/parse; chẩn đoán sửa harness đánh giá lại
+  Hits@1 0,470 (94/200), EM 0,470, answered 200/200, mean_search 1,0, qua cổng
+  GRPO. Báo cáo: `02-tkg-thinker/ket-qua-tier-b/bao-cao-chan-doan-sft.md`.
+  GRPO 40 bước đã chuẩn bị notebook, chưa chạy. Kế hoạch:
+  `02-tkg-thinker/ke-hoach-grpo-tier-b.md`. Tổng giờ GPU tầng B đã dùng khoảng
+  8,5 giờ, trần 20 giờ.
 - **TKG-Thinker đã có kết quả tầng A** (đánh giá mô hình nền, làm sớm ngày 26/11/2026):
   Qwen2.5-7B-Instruct chưa huấn luyện, lượng tử hóa 4-bit NF4, 200 câu MULTITQ phân
   tầng, Hits@1 0,2700 (54/200), EM-style 0,2200 (44/200). Đây không phải kết quả
@@ -86,7 +91,7 @@ Làm trọn bài này trước, chưa mở phần huấn luyện của TKG-Think
 đoán rõ vì sao pipeline không chạy được trên nền tảng miễn phí kèm phương án đã thử.
 Chưa đạt điều kiện này thì chưa chuyển bài.
 
-### Bài 2 - TKG-Thinker (tầng B thu nhỏ, đã chuẩn bị, chưa chạy)
+### Bài 2 - TKG-Thinker (tầng B thu nhỏ, SFT xong, GRPO đã chuẩn bị)
 
 Bài 1 đã đạt điều kiện qua bài ngày 19/12/2026. Kết quả tầng A dưới đây giữ
 nguyên làm mốc so sánh. Hướng ưu tiên nhất: tầng B thu nhỏ SFT LoRA + GRPO,
@@ -101,10 +106,13 @@ cổng dừng từng giai đoạn, dự phòng đào sâu tầng A nếu không 
 - [x] **Chuẩn bị tầng B.** Kế hoạch `02-tkg-thinker/ke-hoach-tang-b.md`, notebook
   `02-tkg-thinker/kaggle-tkg-tier-b.ipynb`: 2.000 quỹ đạo SFT tự dựng, QLoRA r=16,
   đánh giá đúng 200 câu tầng A, GRPO 40 bước khi qua cổng. Trần đề xuất 20 giờ GPU.
-- [ ] **Chạy tầng B trên Kaggle.** B1 dựng quỹ đạo và SFT, B2 đánh giá SFT, B3 GRPO
-  khi Hits@1 tối thiểu 0,35 và answered tối thiểu 150/200, B4 đánh giá GRPO.
-  Mọi số ghi nhãn "run thu nhỏ", không so trực tiếp với 0,855 của bài báo.
-  Không qua cổng thì đào sâu tầng A: thêm 200 câu CronQuestions, phân tích lỗi.
+- [x] **SFT tầng B và đánh giá.** Quỹ đạo sau lọc 1.286, SFT QLoRA 321 bước,
+  loss cuối 0,010862. Đánh giá harness sửa Hits@1 0,470 (94/200), answered
+  200/200, qua cổng GRPO Hits@1 tối thiểu 0,35 và answered tối thiểu 150/200.
+- [ ] **GRPO và đánh giá lại.** 40 bước, 160 prompt, nhóm 4 rollout, reward
+  công thức 5-8, đánh giá lại 200 câu, kém mốc SFT 0,470 thì quay lui
+  adapter SFT. Mọi số ghi nhãn "run thu nhỏ", không so trực tiếp với 0,855
+  của bài báo.
 - [ ] **Báo cáo bài 2.** Cùng khung với báo cáo bài 1, đặt số của mình cạnh số bài báo
   kèm giải thích độ lệch cấu hình.
 

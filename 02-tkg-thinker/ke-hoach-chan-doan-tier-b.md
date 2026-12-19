@@ -1,6 +1,8 @@
 # Chẩn đoán lỗi đánh giá TKG tầng B và sửa harness (19/12/2026)
 
-Trạng thái: notebook chẩn đoán đã chuẩn bị, chưa chạy Kaggle.
+Trạng thái: đã chạy Kaggle 19-20/12/2026, khói thử 20/20 answered, đánh giá
+200 câu Hits@1 0,470, answered 200/200, qua cổng GRPO. Báo cáo kết quả:
+`ket-qua-tier-b/bao-cao-chan-doan-sft.md`.
 Notebook: `kaggle-tkg-tier-b-diagnostic.ipynb`. Không huấn luyện lại.
 Adapter: Output notebook `tkg-tier-b` Version 2, thư mục `adapter-sft`.
 
