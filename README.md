@@ -23,7 +23,7 @@ thầy chỉ gửi sau khi Triệu duyệt.
   đánh giá, kèm bằng chứng và mã băm dữ liệu.
 - **Bài 1 PersonalAI 2.0 hoàn thành.** P1 khói thử: Memorize 2,319 tài liệu/phút,
   EM 2/20, độ trễ 16,1 giây/câu. P2/P3a/P3b trên 100 câu HotpotQA, pool 200 tài
-  liệu vàng: judge hiệu chỉnh 52/53/55 trên 100, contains_gold 53/48/49, độ trễ
+  liệu vàng: judge hiệu chỉnh chấm tay 59/56/57 trên 100, contains_gold 53/48/49, độ trễ
   trung bình 34,9/42,5/36,0 giây/câu. Báo cáo Bài 1:
   `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`, chưa gửi thầy.
 - **Bài 2 TKG-Thinker tầng B thu nhỏ SFT LoRA + GRPO hoàn thành 20/12.** SFT
@@ -35,7 +35,8 @@ thầy chỉ gửi sau khi Triệu duyệt.
   1,0, giữ adapter-grpo; hơn SFT 0,030, khoảng Wilson 95% chồng lấp nên
   chưa kết luận ý nghĩa thống kê trên mẫu 200 câu. Báo cáo:
   `02-tkg-thinker/ket-qua-tier-b/bao-cao-chan-doan-sft.md` và
-  `02-tkg-thinker/ket-qua-tier-b/bao-cao-grpo.md`. Tổng giờ GPU tầng B khoảng
+  `02-tkg-thinker/ket-qua-tier-b/bao-cao-grpo.md`. Báo cáo Bài 2 hoàn chỉnh:
+  `02-tkg-thinker/bao-cao-bai-2-tkg-thinker.md`. Tổng giờ GPU tầng B khoảng
   15,0 giờ, trần 20 giờ.
 - **TKG-Thinker đã có kết quả tầng A** (đánh giá mô hình nền, làm sớm ngày 26/11/2026):
   Qwen2.5-7B-Instruct chưa huấn luyện, lượng tử hóa 4-bit NF4, 200 câu MULTITQ phân
@@ -45,6 +46,11 @@ thầy chỉ gửi sau khi Triệu duyệt.
   đã kiểm chứng là 4-bit NF4.
 - Luận án của cô Anh đã đọc toàn văn. Một số bảng số có điểm chưa nhất quán giữa các
   chỉ số, nên chưa trích các bảng đó, chỉ nêu nhận định định tính kèm số bảng.
+- **Hai bài hoàn thành, bản tổng hợp đã lập 20/12/2026:**
+  `docs/tong-hop-hai-bai-va-huong-khoa-luan.md` nối PersonalAI 2.0,
+  TKG-Thinker và luận án của cô Anh, đề xuất hướng khóa luận hoàn thiện đồ
+  thị trước, hỏi đáp sau, kèm câu hỏi nghiên cứu và câu hỏi xin ý kiến thầy.
+  Chưa gửi thầy, chờ Triệu duyệt.
 - Nháp báo cáo giữa kỳ đã soạn ngày 10/12/2026, chưa gửi thầy.
 
 Lịch cũ neo theo ngày tháng 11-12/2026 nằm ở `docs/lich-thuc-hien-ban-22-11-2026.md`
@@ -118,18 +124,20 @@ cổng dừng từng giai đoạn, dự phòng đào sâu tầng A nếu không 
   answered 200/200, mean_search 1,0, giữ adapter-grpo. Mọi số ghi nhãn
   "run thu nhỏ", không so trực tiếp với 0,855 của bài báo. Báo cáo:
   `02-tkg-thinker/ket-qua-tier-b/bao-cao-grpo.md`.
-- [ ] **Báo cáo bài 2.** Cùng khung với báo cáo bài 1, đặt số của mình cạnh số bài báo
-  kèm giải thích độ lệch cấu hình.
+- [x] **Báo cáo bài 2.** `02-tkg-thinker/bao-cao-bai-2-tkg-thinker.md`: ba mốc
+  tầng A, SFT, GRPO cùng mẫu 200 câu, khoảng Wilson 95%, chẩn đoán harness,
+  giới hạn và độ lệch cấu hình so với bài báo. Chưa gửi thầy.
 
-### Tổng hợp và hướng khóa luận (tuần 5)
+### Tổng hợp và hướng khóa luận (hoàn thành 20/12/2026)
 
-- [ ] Nối ba tài liệu thành một pipeline: xây đồ thị tri thức (PersonalAI 2.0), hoàn
+- [x] Nối ba tài liệu thành một pipeline: xây đồ thị tri thức (PersonalAI 2.0), hoàn
   thiện đồ thị (luận án của cô Anh), khai thác và suy luận trên đồ thị thời gian
   (TKG-Thinker).
-- [ ] Đề xuất hướng khóa luận từ khoảng trống rút ra ở hai bài, kèm câu hỏi xin ý kiến
+- [x] Đề xuất hướng khóa luận từ khoảng trống rút ra ở hai bài, kèm câu hỏi xin ý kiến
   thầy.
-- [ ] Viết báo cáo cuối gồm đủ hai bài, phần chưa làm được và lý do, giờ GPU miễn phí
-  đã dùng, đề xuất hướng khóa luận. Triệu duyệt rồi mới gửi.
+- [x] Viết báo cáo tổng hợp hai bài, phần chưa làm được và lý do, giờ GPU miễn phí
+  đã dùng, đề xuất hướng khóa luận:
+  `docs/tong-hop-hai-bai-va-huong-khoa-luan.md`. Triệu duyệt rồi mới gửi.
 - [ ] Tùy chọn: thử nghiệm nhỏ DE-RotatE-sinc trên tập con ICEWS14 theo chương 4 của
   luận án, chỉ trích số bảng của luận án sau khi đã hỏi lại tác giả hoặc trích kèm
   cảnh báo.
