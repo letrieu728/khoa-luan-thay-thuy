@@ -51,6 +51,11 @@ thầy chỉ gửi sau khi Triệu duyệt.
   TKG-Thinker và luận án của cô Anh, đề xuất hướng khóa luận hoàn thiện đồ
   thị trước, hỏi đáp sau, kèm câu hỏi nghiên cứu và câu hỏi xin ý kiến thầy.
   Chưa gửi thầy, chờ Triệu duyệt.
+- **Hướng mở rộng hai bài đã lập 20/12/2026:**
+  `docs/huong-mo-rong-hai-bai.md` gồm tài liệu nền, baseline và đối thủ
+  trực tiếp đã kiểm chứng, đánh giá hướng mở rộng xếp hạng ưu tiên, lộ
+  trình từng bài theo giai đoạn kèm cổng dừng, công nghệ và thời gian ước
+  tính trên Kaggle/Colab miễn phí. Chưa chạy thực nghiệm mở rộng.
 - Nháp báo cáo giữa kỳ đã soạn ngày 10/12/2026, chưa gửi thầy.
 
 Lịch cũ neo theo ngày tháng 11-12/2026 nằm ở `docs/lich-thuc-hien-ban-22-11-2026.md`
