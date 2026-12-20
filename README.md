@@ -65,6 +65,11 @@ thầy chỉ gửi sau khi Triệu duyệt.
   cáo: `02-tkg-thinker/mo-rong-quy-dao/bao-cao-e2-multiturn-sft.md` và
   `02-tkg-thinker/mo-rong-quy-dao/bao-cao-chan-doan-cau-kho-e24.md`. Bước
   nặng tiếp theo chờ hạn mức Kaggle đặt lại 07:00 26/12/2026.
+- **Kế hoạch mở rộng Modal và Colab đã lập 21/12/2026:**
+  `docs/ke-hoach-mo-rong-modal-colab.md` gồm số đo tài khoản Modal,
+  hạn mức Colab miễn phí theo nguồn Google, thứ tự làm hết mở rộng
+  Bài 1 trước rồi mới Bài 2, GPU giờ, chi phí ước tính và cổng dừng
+  từng việc.
 - Nháp báo cáo giữa kỳ đã soạn ngày 10/12/2026, chưa gửi thầy.
 
 Lịch cũ neo theo ngày tháng 11-12/2026 nằm ở `docs/lich-thuc-hien-ban-22-11-2026.md`
