@@ -1,0 +1,75 @@
+{
+  "tier_a": {
+    "hits": 54,
+    "n": 200,
+    "wilson95": [
+      0.2132,
+      0.3354
+    ],
+    "by_qtype": {
+      "after_first": {
+        "hits": 0,
+        "n": 23,
+        "hits_at_1": 0.0,
+        "answered": 6
+      },
+      "before_after": {
+        "hits": 14,
+        "n": 41,
+        "hits_at_1": 0.3415,
+        "answered": 36
+      },
+      "before_last": {
+        "hits": 1,
+        "n": 23,
+        "hits_at_1": 0.0435,
+        "answered": 10
+      },
+      "equal": {
+        "hits": 29,
+        "n": 63,
+        "hits_at_1": 0.4603,
+        "answered": 48
+      },
+      "equal_multi": {
+        "hits": 4,
+        "n": 12,
+        "hits_at_1": 0.3333,
+        "answered": 8
+      },
+      "first_last": {
+        "hits": 6,
+        "n": 38,
+        "hits_at_1": 0.1579,
+        "answered": 20
+      }
+    }
+  },
+  "sft": {
+    "hits": 94,
+    "n": 200,
+    "wilson95": [
+      0.402,
+      0.5391
+    ],
+    "by_qtype": null,
+    "note": "eval200_raw.jsonl chi co tren Kaggle Output tkg-tier-b-diagnostic, chua tai ve repo"
+  },
+  "grpo": {
+    "hits": 100,
+    "n": 200,
+    "wilson95": [
+      0.4314,
+      0.5686
+    ],
+    "by_qtype": null,
+    "note": "eval200_grpo_raw.jsonl chi co tren Kaggle Output tkg-tier-b-grpo, chua tai ve repo"
+  },
+  "paired_sft_grpo": {
+    "status": "chua tinh duoc, thieu du lieu tung cau",
+    "mcnemar_p_range_from_margins": [
+      0.0312,
+      0.7197
+    ]
+  }
+}
