@@ -1,0 +1,30 @@
+# E1.1 Kiểm chứng judge
+
+Ngày chạy: 21/12/2026. Nơi chạy: Modal T4, Qwen2.5-7B-Instruct 4-bit NF4,
+temperature 0, lô 16, timeout cứng 45 phút. Dữ liệu: 300 đáp án P2, P3a, P3b.
+Hai thứ tự prompt: A gold trước model sau như lượt gốc, B model trước gold sau.
+Khác lượt gốc: chat template và 4-bit thay Ollama, ghi rõ khi so.
+
+| Cấu hình | Judge gốc | A | B | Đổi phán quyết A-B |
+| --- | --- | --- | --- | --- |
+| P2 plan on BS+NR | 61/100 | 69/100 | 75/100 | 12/100 |
+| P3a plan off BS+NR | 57/100 | 62/100 | 71/100 | 15/100 |
+| P3b plan on BS+WC | 59/100 | 64/100 | 73/100 | 15/100 |
+| Tổng | 177/300 | 195/300 | 219/300 | 42/300 = 14,0% |
+
+- Đồng thuận A-B 258/300 = 86,0%, Cohen kappa 0,675.
+- Đồng thuận A với judge gốc 278/300 = 92,7%, kappa 0,845.
+- Đồng thuận B với judge gốc 246/300 = 82,0%, kappa 0,608.
+- Thứ tự B cho điểm cao hơn A 24/300 = 8,0 điểm phần trăm. Judge nhạy
+  thứ tự prompt, không dùng làm thang chính đơn độc.
+- Thang chính từ E1.4: contains_gold kèm chấm tay mẫu, judge báo phụ
+  kèm thứ tự prompt cố định A.
+- Chấm tay trước: 68 ca judge và contains_gold bất đồng, judge đúng
+  27/68 = 39,7%.
+
+Chi phí Modal: metered cost tháng 12 từ 17,83 lên 17,96 USD sau hai
+phiên E1.1, tín dụng trừ 16,83 USD, billed 0,00 USD. Trần phiên này
+10 USD tín dụng, đã dùng khoảng 0,13 USD. Ngân sách workspace đặt trên
+dashboard Modal, chưa đặt được qua CLI.
+Thời gian hàm 2,5 phút, VRAM đỉnh 6,42 GB. W&B chưa gắn secret trên
+Modal, log bước lưu trong run.log, chưa có panel W&B cho E1.1.
