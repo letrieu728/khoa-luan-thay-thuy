@@ -1,0 +1,1 @@
+{"answered":200,"chosen_adapter":"adapter-grpo","em":0.5,"eval_minutes":81.78103892405828,"grpo_reward_first10":0.573125,"grpo_reward_last10":0.631875,"hits":100,"hits_at_1":0.5,"label":"GRPO thu nho, run thu nho","mean_invalid":0.0,"mean_search":1.0,"n":200,"sft_reference":{"answered":200,"hits_at_1":0.47}}
