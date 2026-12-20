@@ -55,7 +55,16 @@ thầy chỉ gửi sau khi Triệu duyệt.
   `docs/huong-mo-rong-hai-bai.md` gồm tài liệu nền, baseline và đối thủ
   trực tiếp đã kiểm chứng, đánh giá hướng mở rộng xếp hạng ưu tiên, lộ
   trình từng bài theo giai đoạn kèm cổng dừng, công nghệ và thời gian ước
-  tính trên Kaggle/Colab miễn phí. Chưa chạy thực nghiệm mở rộng.
+  tính trên Kaggle/Colab miễn phí.
+- **Mở rộng TKG quỹ đạo nhiều lượt xong 20/12/2026:** 1.200 quỹ đạo cân bằng
+  200/loại, đủ năm công cụ thời gian, SFT QLoRA, đánh giá cùng 200 câu
+  Hits@1 0,610 (122/200), answered 200/200, mean_search 2,0. Kiểm định cặp:
+  thắng SFT một lượt 37-9, p=4,056e-05; thắng GRPO 30-8, p=0,000472. Chẩn
+  đoán 46 câu after_first, before_last: ngân sách 3 lượt 1/46 hits,
+  answered 16/46; bằng chứng oracle 7/46, answered 46/46, mốc 4/46. Báo
+  cáo: `02-tkg-thinker/mo-rong-quy-dao/bao-cao-e2-multiturn-sft.md` và
+  `02-tkg-thinker/mo-rong-quy-dao/bao-cao-chan-doan-cau-kho-e24.md`. Bước
+  nặng tiếp theo chờ hạn mức Kaggle đặt lại 07:00 26/12/2026.
 - Nháp báo cáo giữa kỳ đã soạn ngày 10/12/2026, chưa gửi thầy.
 
 Lịch cũ neo theo ngày tháng 11-12/2026 nằm ở `docs/lich-thuc-hien-ban-22-11-2026.md`
