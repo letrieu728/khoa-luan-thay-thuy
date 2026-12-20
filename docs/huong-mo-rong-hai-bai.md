@@ -229,3 +229,91 @@ miễn phí. Chi phí 0 đồng, không Modal.
 Quyết định chờ Triệu và thầy: hướng chính, tập dữ liệu giữ HotpotQA và
 MULTITQ hay chuyển miền, ngân sách giờ GPU miễn phí cho giai đoạn mở
 rộng, repo giữ public hay chuyển private.
+
+## 9. Quyết định hướng chính, 20/12/2026
+
+Hướng chính duy nhất: **TKG-Thinker, quỹ đạo nhiều lượt đủ năm công cụ
+thời gian, cân bằng after_first và before_last, SFT QLoRA, đánh giá cặp
+cùng 200 câu** (E2.1-E2.3). PersonalAI chuẩn hóa thực thể và hoàn thiện
+đồ thị (E1.3-E1.4) là hướng dự phòng, mở sau khi hướng chính qua cổng
+hoặc khi thầy chốt miền ứng dụng PersonalAI.
+
+| Tiêu chí | TKG quỹ đạo nhiều lượt | PersonalAI hoàn thiện đồ thị |
+| --- | --- | --- |
+| Điểm yếu đã đo | Rõ: mean_search 1,0 ở SFT và GRPO, mô hình nền after_first 0/23, before_last 1/23 | Giả thuyết: 24-27/100 câu không sinh đáp án, chưa tách được nguyên nhân đồ thị, truy hồi, tổng hợp |
+| Thước đo | Hits@1 toàn mẫu và theo loại câu, answered, mean_search, phân bố công cụ, paired win/loss với mốc 0,470 và 0,500 | contains_gold, judge hiệu chỉnh còn nhiễu 41/68 câu bất đồng, paired win/loss n=100 |
+| Nối ba tài liệu | TKG-Thinker trực tiếp; luận án cô Anh qua pha reranker DE/TNTComplEx E2.5; PersonalAI là đầu xây dựng đồ thị của pipeline | Luận án cô Anh trực tiếp nhất; TKG là đầu khai thác |
+| Khả thi GPU miễn phí | Ước tính 8-12 giờ một phiên SFT và đánh giá, dùng lại adapter, harness, cổng khói thử đã chứng minh | Ước tính GPU 11-22 giờ cho E1.2-E1.6, sáu dịch vụ, đồ thị dựng lại mỗi lượt, trace chưa đủ |
+| Rủi ro | Quỹ đạo tự dựng hẹp hơn teacher, ghi nhãn độ lệch; rủi ro kĩ thuật thấp vì pipeline đã chạy trọn | Gộp nhầm thực thể, liên kết dự đoán sai, chênh lệch chìm trong nhiễu judge và n=100 |
+| Giá trị khóa luận | Mở rộng đúng cơ chế agent của bài báo, kết quả âm hay dương đều đọc được theo loại câu | Giá trị cao nếu tín hiệu thật, nhưng cần đóng băng đồ thị và kiểm chứng judge trước mới kết luận được |
+
+Bước đầu làm ngay, không cần GPU:
+
+1. E2.1: đưa dữ liệu từng câu ba mốc tầng A, SFT, GRPO vào repo;
+   Hits@1 theo loại câu hỏi và loại đáp án; kiểm định cặp SFT-GRPO.
+2. E2.2 phần CPU: dựng quỹ đạo nhiều lượt từ đáp án vàng tập train, lọc
+   định dạng và đáp án đúng, cân bằng after_first và before_last, kiểm
+   tra tay mẫu quỹ đạo, đóng băng tập quỹ đạo kèm thống kê phân bố công
+   cụ. Cổng: sau lọc tối thiểu 1.200 quỹ đạo.
+3. Chuẩn bị notebook SFT và khói thử 20 câu lưu đầu ra thô, kiểm tra cú
+   pháp local. Chưa chạy GPU khi hạn mức tuần chưa xác minh trên tài
+   khoản.
+4. E1.1 kiểm chứng judge giữ ở hàng chờ rẻ: chỉ chạy khi còn hạn mức
+   sau khi dành đủ cho phiên SFT chính, hoặc sau lượt đặt lại hạn mức.
+
+Cổng hướng chính: khói thử answered tối thiểu 16/20 và đọc tay đầu ra
+thô đúng định dạng mới đánh giá 200 câu. Kết quả so cặp với SFT 0,470
+và GRPO 0,500, báo riêng after_first và before_last, kèm khoảng Wilson.
+Không đạt cổng quỹ đạo hoặc khói thử thì dừng, chuyển dự phòng E1.3-E1.4
+sau E1.1 và E1.2.
+
+## 10. Hạn mức miễn phí còn lại, ước lượng 20/12/2026
+
+### Kaggle GPU
+
+Số đo thật từ nhật ký chạy, thời gian phiên GPU T4 x2:
+
+| Phiên | Bắt đầu +07 | Thời lượng |
+| --- | --- | --- |
+| personalai-p3b | 09:21 19/12 | 8.501,2 giây |
+| tkg-tier-b Version 1 | 14:06 19/12 | 390 giây |
+| tkg-tier-b Version 2 | 14:20 19/12 | 21.147,2 giây |
+| tkg-tier-b-diagnostic | tối 19/12 | 8.395,0 giây |
+| tkg-tier-b-grpo | rạng sáng 20/12 | 23.553,9 giây |
+| Tổng tuần hiện tại |  | 61.987,3 giây = 17,22 giờ |
+
+Các phiên 18/12 và personalai-p3a kết thúc 02:42 19/12 thuộc tuần
+trước, tổng đo được khoảng 6,61 giờ, không tính vào tuần hiện tại.
+Căn cứ đặt lại: tài liệu Kaggle ghi hạn mức 30 giờ mỗi tuần hoặc cao
+hơn tùy nhu cầu và tài nguyên, đặt lại sáng thứ Bảy 00:00 UTC, tức
+07:00 giờ Việt Nam (https://www.kaggle.com/docs/efficient-gpu-usage).
+Tuần hiện tại bắt đầu 07:00 19/12/2026, lượt đặt lại tiếp theo 07:00
+26/12/2026.
+
+Ước tính còn lại: 30 - 17,22 = **khoảng 12,8 giờ** nếu hạn mức tuần
+này đúng 30 giờ. Chưa kiểm chứng được số hạn mức và mức dùng hiển thị
+trên tài khoản; phiên tương tác sửa notebook, thời gian chờ gắn GPU và
+phiên lỗi ngắn ngoài nhật ký có thể đã trừ thêm. Kế hoạch an toàn:
+dành tối đa 10 giờ cho phiên chính tuần này, hoặc chờ đặt lại 26/12
+rồi chạy phiên SFT và đánh giá 8-12 giờ trong hạn mức mới khoảng 30
+giờ. Không cộng hạn mức khuyến mãi Colab Pro vì không có gói trả phí.
+
+### Google Colab miễn phí
+
+Chưa dùng Colab trong hai bài, mức dùng đo được bằng 0. Google không
+công bố hạn mức GPU cố định: giới hạn động, không bảo đảm, notebook
+miễn phí chạy tối đa 12 giờ tùy khả dụng và mẫu sử dụng
+(https://research.google.com/colaboratory/faq.html). Không quy đổi
+thành số giờ còn lại; chỉ tính là dự phòng phiên ngắn, không đặt phiên
+SFT chính lên Colab.
+
+### Weights & Biases
+
+Trang giá W&B ghi gói Free 5 ghế mô hình, lưu trữ 5 GB/tháng, Weave
+1 GB/tháng; giấy phép học thuật miễn phí có lưu trữ 200 GB
+(https://wandb.ai/site/privately-hosted-pricing/). Chưa kiểm chứng
+được gói và mức lưu trữ hiện tại của tài khoản trên trang quản trị.
+Run hai bài chỉ ghi chỉ số, cấu hình và panel, không đẩy adapter lên
+W&B, nên theo dõi thực nghiệm không phải nút thắt; giữ nguyên cách ghi
+này, không bật Weave tracing và không tải checkpoint lên W&B để tránh
+phát sinh phí vượt hạn mức. Chi phí giữ 0 đồng, không Modal.
