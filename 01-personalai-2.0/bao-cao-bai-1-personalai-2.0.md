@@ -254,17 +254,20 @@ Phân loại tay toàn bộ câu bất đồng giữa judge cục bộ và conta
 lại từ đáp án, theo đáp án vàng và nội dung câu hỏi. Đáp án một phần,
 thiếu thành phần câu hỏi yêu cầu, tính sai.
 
-| Lượt | Bất đồng | Judge đúng trong nhóm bất đồng | Dương tính giả judge | Âm tính giả judge | Judge hiệu chỉnh toàn lượt |
+| Lượt | Bất đồng | Judge đúng trong nhóm bất đồng | Dương tính giả judge | Âm tính giả judge | Điểm chấm tay câu bất đồng, toàn lượt |
 |---|---:|---:|---:|---:|---:|
 | P2 | 28/100 | 8/28 | 11 | 9 | 59/100 |
 | P3a | 22/100 | 11/22 | 6 | 5 | 56/100 |
 | P3b | 18/100 | 8/18 | 6 | 4 | 57/100 |
 | Tổng | 68/300 | 27/68 (39,7%) | 23 | 18 | - |
 
-Judge hiệu chỉnh toàn lượt giả định nhóm đồng thuận đúng; chưa chấm tay
-nhóm đồng thuận. Dương tính giả gồm đáp án `None` được chấm CORRECT và
-đáp án một phần. Âm tính giả gồm đáp án đúng dạng câu đầy đủ bị chấm
-WRONG. Thứ tự ba cấu hình không đổi sau hiệu chỉnh: P2 59, P3b 57, P3a 56.
+Điểm chấm tay câu bất đồng, toàn lượt, giả định nhóm đồng thuận đúng;
+chưa chấm tay nhóm đồng thuận. Dương tính giả gồm đáp án `None` được
+chấm CORRECT và đáp án một phần. Âm tính giả gồm đáp án đúng dạng câu
+đầy đủ bị chấm WRONG. Thang này khác thang judge hiệu chỉnh ép `None`
+thành sai ở các mục trước (P2 52, P3a 53, P3b 55, P3b cao nhất). Thứ
+tự ba cấu hình theo điểm chấm tay là P2 59, P3b 57, P3a 56, không đổi
+so với judge thô 61/57/59, khác thứ tự của thang ép `None`.
 
 ### 13.3 Baseline truy hồi thường TF-IDF
 

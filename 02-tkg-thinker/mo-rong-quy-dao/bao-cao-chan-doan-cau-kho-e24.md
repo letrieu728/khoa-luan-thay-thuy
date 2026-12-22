@@ -27,7 +27,19 @@ Tập con: after_first 23 câu, before_last 23 câu. Mốc quỹ đạo nhiều 
 
 - Ép ngân sách tìm kiếm không sửa được hai loại câu khó, còn làm mất khả
   năng trả lời.
-- Cấp bằng chứng đúng chỉ nâng 4/46 lên 7/46. Nút thắt nằm cả ở truy
-  hồi/neo thời gian và suy luận mốc cực trị.
+- Cấp bằng chứng oracle theo cách chọn hiện tại, 5 tài liệu đầu tiên
+  trong corpus chứa chuỗi đáp án vàng, không lọc thực thể, thời gian
+  hay quan hệ của câu hỏi, chỉ nâng 4/46 lên 7/46. Chưa đọc tay
+  observation oracle nên chưa biết 7/46 là trần suy luận thật hay trần
+  của tài liệu oracle nhiễu; kết luận nút thắt nằm cả ở truy hồi/neo
+  thời gian và suy luận mốc cực trị giữ ở mức giả thuyết tới khi đọc
+  mẫu observation oracle của câu sai.
+- Số còn thiếu để tái lập, bổ sung khi tải Output phiên này về: tên thư
+  mục adapter đã nạp, kết quả khói thử, hits tách riêng after_first và
+  before_last cho hai điều kiện, phân bố công cụ từng điều kiện ngoài
+  mean_search, hạn mức Kaggle còn lại sau phiên, file cặp
+  `paired-ba-moc.json` và raw rút gọn bốn mốc. Notebook trong repo chưa
+  thay đổi ở commit này nên chưa rõ bản Version 2 đã chạy có assert tập
+  quid khớp raw và assert đúng adapter hay chưa.
 - Bước nặng tiếp theo (GRPO trên adapter nhiều lượt, ablation reward, SFT
   sửa neo) chờ hạn mức Kaggle đặt lại 07:00 26/12/2026.

@@ -20,12 +20,16 @@ Số mốc đã đo, dùng làm căn cứ chọn hướng:
 ## 1. Trạng thái trích dẫn của hai bài gốc
 
 - PersonalAI 2.0: Menschikov và cộng sự, arXiv:2605.13481, bản v5
-  06/11/2026, preprint. Chưa tìm thấy công trình nào trích dẫn ngược bài
-  này trong đợt kiểm chứng 20/12/2026; các tài liệu ở mục 2 đều ra trước
+  06/11/2026, preprint. Chưa ghi nhận công trình nào trích dẫn ngược
+  bài này trong phạm vi tài liệu đã đọc đợt kiểm chứng 20/12/2026, đợt
+  này chưa kèm danh sách nơi tìm và truy vấn đã dùng nên chưa kết luận
+  được là không tồn tại; các tài liệu ở mục 2 đều ra trước
   và là tài liệu bài này trích hoặc baseline bài này so sánh.
 - TKG-Thinker: Jiang và cộng sự, arXiv:2602.05818, EMNLP 2026 trang
-  3512-3533, DOI 10.18653/2026.emnlp-main.152. Chưa tìm thấy công trình
-  trích dẫn ngược đã công bố chính thức; Temp-R1 (arXiv:2601.18296) ra
+  3512-3533, DOI 10.18653/2026.emnlp-main.152. Chưa ghi nhận công trình
+  trích dẫn ngược đã công bố chính thức trong phạm vi tài liệu đã đọc
+  đợt kiểm chứng 20/12/2026, cùng giới hạn phương pháp như trên;
+  Temp-R1 (arXiv:2601.18296) ra
   trước khoảng hai tuần, là đối thủ trực tiếp cùng bài toán, không phải
   công trình nối tiếp.
 

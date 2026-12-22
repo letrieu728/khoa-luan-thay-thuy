@@ -72,8 +72,10 @@ Hits@1 theo loại câu hỏi:
 Hành động khi đánh giá 200 câu: search_time 200, search_specific 77,
 search_before 50, search_after 44, search_between 29, answer 200. Hành vi
 nhiều lượt và đủ năm công cụ đã xuất hiện, khác mean_search 1,0 của tầng B
-cũ; nhưng mean_search đúng 2,0 ở mọi câu, mô hình chưa tự quyết định số
-lượt tìm kiếm.
+cũ; mean_search bằng 2,0, tổng 400 hành động search trên 200 câu, phân
+bố số lượt từng câu nằm trong file raw trên Kaggle Output chưa vào repo
+nên chưa chứng minh được mọi câu đúng 2 lượt. Mô hình chưa tự quyết
+định số lượt tìm kiếm.
 
 ## Giới hạn
 
@@ -88,15 +90,22 @@ lượt tìm kiếm.
   chứng chứa đáp án vàng, mô hình chưa học tự sửa khi truy hồi sai.
 - Lệch dtype FP16 thay BF16 do phần cứng T4, ghi ở trên. Retriever tự cài,
   lọc thời gian theo tiền tố ngày.
+- So với SFT một lượt, E2 là gói thay đổi nhiều biến cùng lúc: quỹ đạo
+  1.200 cân bằng 200/loại thay 1.286 lệch loại, observation 5 tài liệu
+  thay 8, truy xuất dựng quỹ đạo TF-IDF thay e5, dtype FP16 thay BF16,
+  cùng số lượt search và đủ năm công cụ. Chênh lệch điểm trên mẫu là
+  thật theo kiểm định cặp ở báo cáo E2.4, nhưng chưa tách được đóng góp
+  riêng của số lượt search; đọc kết quả theo từng loại câu hỏi.
 - Chi phí 0 đồng, không Modal. Tổng phiên 8 giờ 7 phút trong trần 10 giờ,
   hạn mức tuần còn 3 giờ 49 phút sau phiên.
 
 ## Kết luận E2
 
 - Bốn mốc cùng mẫu 200 câu: mô hình nền 0,270, SFT một lượt 0,470, GRPO
-  0,500, SFT quỹ đạo nhiều lượt 0,610. Quỹ đạo nhiều lượt cân bằng loại câu
-  và đủ năm công cụ cho mức tăng điểm lớn nhất trong các run thu nhỏ tới
-  nay, answered đầy đủ, định dạng ổn định.
+  0,500, SFT quỹ đạo nhiều lượt 0,610. Gói quỹ đạo nhiều lượt cân bằng
+  loại câu và đủ năm công cụ, kèm các biến cùng thay đổi ở mục giới hạn,
+  cho mức tăng điểm lớn nhất trong các run thu nhỏ tới nay, answered đầy
+  đủ, định dạng ổn định.
 - Điểm yếu còn lại tập trung ở after_first và before_last (2/23 mỗi loại),
   khớp vị trí neo oracle trong dữ liệu huấn luyện. Hướng sửa tiếp theo nằm
   ở cách dựng neo lượt 2, không nằm ở thêm epoch.

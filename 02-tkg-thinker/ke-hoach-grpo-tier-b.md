@@ -1,6 +1,8 @@
 # Kế hoạch GRPO tầng B TKG-Thinker (20/12/2026)
 
-Trạng thái: notebook đã chuẩn bị, chưa chạy Kaggle.
+Trạng thái: đã chạy xong 20/12/2026, GRPO 40 bước Hits@1 0,500
+(100/200), answered 200/200. Kết quả ở `ket-qua-tier-b/bao-cao-grpo.md`
+và báo cáo Bài 2. Kế hoạch dưới đây giữ nguyên làm hồ sơ trước khi chạy.
 Notebook: `kaggle-tkg-tier-b-grpo.ipynb`.
 Cổng G-B3 đã đạt ở lượt chẩn đoán: SFT harness sửa Hits@1 0,470 (94/200),
 answered 200/200, báo cáo `ket-qua-tier-b/bao-cao-chan-doan-sft.md`.

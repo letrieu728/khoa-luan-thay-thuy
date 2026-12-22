@@ -8,7 +8,7 @@ toàn văn. Chưa gửi thầy.
 
 | Khâu | Tài liệu | Việc đã làm | Số chính của lượt chạy này |
 | --- | --- | --- | --- |
-| Xây dựng đồ thị từ tài liệu, truy hồi, trả lời | PersonalAI 2.0, arXiv:2605.13481 v5, preprint | P1 khói thử, P2/P3a/P3b ablation 100 câu HotpotQA, pool 200 tài liệu vàng | Judge hiệu chỉnh chấm tay P2 59/100, P3a 56/100, P3b 57/100, khoảng tin cậy chồng lấp, 24-27/100 câu không sinh đáp án nội dung |
+| Xây dựng đồ thị từ tài liệu, truy hồi, trả lời | PersonalAI 2.0, arXiv:2605.13481 v5, preprint | P1 khói thử, P2/P3a/P3b ablation 100 câu HotpotQA, pool 200 tài liệu vàng | Điểm chấm tay câu bất đồng P2 59/100, P3a 56/100, P3b 57/100, khoảng tin cậy chồng lấp, 24-27/100 câu không sinh đáp án nội dung |
 | Hoàn thiện đồ thị tri thức | Luận án Tiến sĩ của TS. Nguyễn Thị Thùy Anh, ĐHQGHN-UET 2025 | Đọc toàn văn, kiểm chứng số liệu, chưa chạy thử nghiệm theo luận án | Ba hướng: học chuyển giao Ch.2, đa phương thức Ch.3, nhúng lịch đại DE-RotatE-sinc Ch.4. Một số bảng chưa nhất quán nội bộ, chưa trích số các bảng đó |
 | Khai thác đồ thị thời gian bằng agent | TKG-Thinker, EMNLP 2026 | Tầng A mô hình nền, tầng B SFT QLoRA + GRPO thu nhỏ, cùng mẫu 200 câu MULTITQ | Hits@1 mô hình nền 0,270, SFT 0,470, GRPO 0,500, answered 128/200 lên 200/200 |
 
@@ -32,12 +32,13 @@ tài liệu: `tom-tat-va-ke-hoach-3-tai-lieu.md`, `kiem-chung/`.
 - P1: Memorize 20/20 tài liệu, 2,319 tài liệu/phút, EM 2/20, độ trễ
   trung bình 16,1 giây/câu. Cấu hình weak + BFS chỉ kiểm chứng đường ống.
 - P2/P3a/P3b, 100 câu, pool 200 tài liệu vàng, đồ thị dựng lại mỗi lượt:
-  contains_gold 53/48/49, judge thô 61/57/59, judge hiệu chỉnh sau chấm
-  tay toàn bộ 68 câu bất đồng judge-contains_gold là 59/56/57, độ trễ
-  trung bình 34,9/42,5/36,0 giây/câu. Thứ tự ba cấu hình không đổi sau
-  hiệu chỉnh, khoảng Wilson 95% chồng lấp rộng.
+  contains_gold 53/48/49, judge thô 61/57/59, điểm chấm tay toàn bộ
+  68 câu bất đồng judge-contains_gold là 59/56/57 (thang riêng, khác
+  judge hiệu chỉnh ép `None` thành sai 52/53/55), độ trễ trung bình
+  34,9/42,5/36,0 giây/câu. Thứ tự ba cấu hình theo điểm chấm tay không
+  đổi so với judge thô, khoảng Wilson 95% chồng lấp rộng.
 - Không đo được đóng góp dương của plan enhancement trên tập con này:
-  tắt plan, judge hiệu chỉnh 59 xuống 56, contains_gold 53 xuống 48,
+  tắt plan, điểm chấm tay câu bất đồng 59 xuống 56, contains_gold 53 xuống 48,
   độ trễ tăng 7,6 giây/câu, `<|NotEnoughtInfo|>` tăng 12 lên 16. Bài báo
   Bảng VI HotpotQA 100 câu: BS+NR plan bật 0,75, plan tắt 0,58,
   BS+WC plan bật 0,73, chỉ tham chiếu quy mô vì chưa xác minh trùng tập
@@ -150,8 +151,8 @@ Khoảng trống đo được ở hai lượt chạy, xếp theo mức độ có
 Câu hỏi nghiên cứu đề xuất cho khóa luận:
 
 - RQ1: Hoàn thiện đồ thị xây từ tài liệu bằng phương pháp dự đoán liên
-  kết có cải thiện chất lượng hỏi đáp đo bằng judge hiệu chỉnh và
-  contains_gold không, trên cùng tập câu hỏi và cùng pool tài liệu?
+  kết có cải thiện chất lượng hỏi đáp đo bằng contains_gold kèm chấm
+  tay mẫu bất đồng không, trên cùng tập câu hỏi và cùng pool tài liệu?
 - RQ2: Lỗi hỏi đáp trên đồ thị tách theo khâu thế nào: đồ thị thiếu liên
   kết, truy hồi sai, duyệt sai, tổng hợp sai, thang chấm sai? Tỉ lệ từng
   khâu đo bằng trace đầy đủ và chấm tay mẫu bất đồng.
@@ -182,8 +183,8 @@ Thiết kế thí nghiệm dự kiến:
   chấp nhận liên kết dự đoán là biến thí nghiệm. Ghi số liên kết thêm,
   tỉ lệ liên kết thêm được dùng trong trace trả lời.
 - Đánh giá: cùng câu hỏi, cùng cấu hình hỏi đáp, hai điều kiện đồ thị
-  gốc và đồ thị đã hoàn thiện. Chấm contains_gold, judge hiệu chỉnh chấm
-  tay câu bất đồng, khoảng Wilson, paired win/loss theo từng câu.
+  gốc và đồ thị đã hoàn thiện. Chấm contains_gold kèm chấm tay mẫu bất
+  đồng, khoảng Wilson, paired win/loss theo từng câu.
 - Phân tích lỗi: trace đầy đủ từng bước gồm kế hoạch, clue-query, đường
   đi đồ thị, tài liệu truy hồi, prompt tổng hợp. Đây là phần còn thiếu
   của Bài 1, bổ sung trước khi chạy thí nghiệm chính.

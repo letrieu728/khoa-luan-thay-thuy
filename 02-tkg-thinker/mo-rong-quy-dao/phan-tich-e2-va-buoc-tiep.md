@@ -28,8 +28,12 @@ Triệu chưa duyệt.
 ## Phân bố công cụ khi đánh giá 200 câu
 
 search_time 200, search_specific 77, search_before 50, search_after 44,
-search_between 29, answer 200. Mean_search đúng 2,0 ở mọi câu, đủ năm
-công cụ đã xuất hiện. Mô hình chưa tự quyết định số lượt: ngân sách cố
+search_between 29, answer 200. Mean_search bằng 2,0, tổng 400 hành động
+search trên 200 câu, phân bố số lượt từng câu chưa vào repo nên chưa
+chứng minh được mọi câu đúng 2 lượt; đủ năm công cụ đã xuất hiện. E2 so
+SFT một lượt là gói thay đổi: cân bằng loại câu, observation 5 thay 8
+tài liệu, truy xuất dựng quỹ đạo TF-IDF thay e5, FP16 thay BF16, chưa
+tách được đóng góp riêng của số lượt search. Mô hình chưa tự quyết định số lượt: ngân sách cố
 định 2 lượt học từ quỹ đạo, chưa có bằng chứng lượt thứ ba giúp hay hại.
 
 ## Paired win/loss với mốc 0,470 và 0,500

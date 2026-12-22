@@ -63,7 +63,21 @@ Thời gian neo lượt 2 lấy từ ngày ghi trong câu hỏi ở 341/1.200 qu
 (after_first và before_last toàn bộ, vì câu hỏi không ghi ngày).
 Đây là lệch cần ghi rõ: quỹ đạo dạy định dạng công cụ và cách thu hẹp
 khoảng thời gian, nhưng neo oracle có thể không khớp neo mô hình tự
-sinh khi đánh giá. Chỉ giữ quỹ đạo khi observation lượt 2 chứa đáp án
+sinh khi đánh giá. Ghi thẳng mức độ: đây là rò rỉ nhãn trong dữ liệu
+huấn luyện. Neo lượt 2 của after_first là thời gian tài liệu chứa đáp
+án vàng trừ 1 ngày, của before_last và một nhánh first_last là cộng
+1 ngày, equal và equal_multi khi câu hỏi không ghi ngày dùng chính
+ngày của tài liệu chứa đáp án, before_after khi thiếu ngày dùng
+khoảng cộng trừ 365 ngày quanh thời gian đó; toàn bộ 200 quỹ đạo
+after_first, 200 before_last và 200 first_last đều neo oracle. Phần
+think mẫu không dạy suy ra neo từ observation lượt 1, chỉ khẳng định
+sẵn loại câu hỏi và độ hạt thời gian, nên khi đánh giá mô hình không
+có cách hợp lệ để sinh đúng neo sát đáp án như lúc huấn luyện; kỳ
+vọng cải thiện after_first, before_last từ quỹ đạo này phải hạ tương
+ứng, quỹ đạo chỉ chắc dạy định dạng công cụ. Lọc quỹ đạo và chọn
+thời gian tài liệu chứa đáp án dùng contains_gold khớp chuỗi con, nên
+tài liệu chứa đáp án như một phần của tên khác cũng được tính là chứa
+đáp án. Chỉ giữ quỹ đạo khi observation lượt 2 chứa đáp án
 vàng. Kiểm tra tự động 1.200/1.200 đạt: đủ 2 observation, đủ thẻ công
 cụ, thẻ answer chứa đáp án vàng đầu tiên. Đọc tay mẫu after_first và
 before_last: observation lượt 1 chứa sự kiện tham chiếu, lượt 2 thu hẹp

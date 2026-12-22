@@ -177,7 +177,12 @@ Cùng mẫu 200 câu MULTITQ phân tầng seed 42:
 Đọc số:
 
 - SFT hơn mô hình nền +40 câu, hai khoảng Wilson không chồng lấp.
-  Đóng góp đo được nằm ở giai đoạn SFT: định dạng hành động, answered
+  So sánh này đồng thời khác adapter SFT, retriever e5 tự cài thay
+  server FAISS, lọc thời gian theo tiền tố ngày, prompt không có tiền
+  tố `Question: ` và định dạng observation khớp quỹ đạo huấn luyện,
+  nên +40 câu là đóng góp của gói huấn luyện và harness đánh giá tầng
+  B, chưa tách riêng được phần của adapter SFT. Đóng góp đo được của
+  gói nằm ở định dạng hành động, answered
   128 lên 200, đáp án khớp nguyên văn (Hits@1 bằng EM ở cả hai mốc
   huấn luyện, trong khi mô hình nền Hits@1 subset cao hơn EM).
 - GRPO hơn SFT +6 câu, hai khoảng chồng lấp lớn. Trên mẫu 200 câu chưa
@@ -204,7 +209,10 @@ Cùng mẫu 200 câu MULTITQ phân tầng seed 42:
 - GRPO: `wandb-grpo-reward-mean-6859ka4b.png`,
   `wandb-eval-grpo-hits-at-1-cum-6859ka4b.png`,
   `wandb-eval-grpo-answered-cum-6859ka4b.png`, RAM/VRAM hậu tố
-  `6859ka4b`.
+  `6859ka4b`. Năm file panel GRPO này có trong bản repo local nhưng
+  chưa có trên GitHub, connector đẩy file chỉ nhận UTF-8 nên chưa đẩy
+  được PNG; hai hình GRPO tạm bỏ nhúng dưới đây cho tới khi tải năm
+  file lên `hinh-anh/` bằng GitHub web hoặc git.
 
 ![Loss SFT theo bước](hinh-anh/wandb-sft-loss-8farxcfi.png)
 
@@ -215,15 +223,9 @@ Hình 1. Loss SFT QLoRA 321 bước, panel W&B run `8farxcfi`.
 Hình 2. Hits@1 tích lũy đánh giá SFT harness sửa, n=200, panel W&B run
 `psce8kco`.
 
-![Reward GRPO theo bước](hinh-anh/wandb-grpo-reward-mean-6859ka4b.png)
-
-Hình 3. Reward GRPO trung bình theo bước, 40 bước, panel W&B run
-`6859ka4b`.
-
-![Hits@1 tích lũy sau GRPO](hinh-anh/wandb-eval-grpo-hits-at-1-cum-6859ka4b.png)
-
-Hình 4. Hits@1 tích lũy đánh giá sau GRPO, n=200, panel W&B run
-`6859ka4b`.
+Hình 3 và Hình 4, reward GRPO trung bình theo bước và Hits@1 tích lũy
+đánh giá sau GRPO n=200, panel W&B run `6859ka4b`: tạm bỏ nhúng vì file
+panel chưa có trên GitHub như ghi ở danh sách trên, tránh hình gãy.
 
 Chưa có biểu đồ Hits@1 theo loại câu hỏi cho ba mốc và nhiệt đồ loại câu
 hỏi x mốc: dữ liệu từng câu của SFT/GRPO nằm trong Kaggle Output
@@ -265,8 +267,10 @@ Không vẽ lại từ số tổng hợp.
   đoạn huấn luyện của bài báo chạy được ở quy mô thu nhỏ trên GPU miễn
   phí, cổng từng giai đoạn hoạt động đúng quy trình, kể cả lượt trượt
   cổng do lỗi harness và lượt chẩn đoán sửa harness.
-- Đóng góp đo chắc được là SFT quỹ đạo: +40 câu, answered đầy đủ, định
-  dạng ổn định. Đóng góp GRPO ở quy mô 40 bước là +6 câu, chưa đủ mẫu để
+- Đóng góp đo chắc được là gói SFT quỹ đạo cộng harness đánh giá tầng
+  B: +40 câu so mô hình nền, answered đầy đủ, định dạng ổn định; riêng
+  adapter SFT đóng góp bao nhiêu trong +40 câu chưa tách được vì tầng
+  A và tầng B khác cả retriever, lọc thời gian, prompt và observation. Đóng góp GRPO ở quy mô 40 bước là +6 câu, chưa đủ mẫu để
   kết luận ý nghĩa.
 - Khoảng cách tới 0,855 của bài báo nằm ở quy mô và độ đa dạng quỹ đạo,
   full fine-tuning, quy mô RL và hai tập dữ liệu. Run thu nhỏ không tách
