@@ -23,8 +23,9 @@ Khác lượt gốc: chat template và 4-bit thay Ollama, ghi rõ khi so.
   27/68 = 39,7%.
 
 Chi phí Modal: metered cost tháng 12 từ 17,83 lên 17,96 USD sau hai
-phiên E1.1, tín dụng trừ 16,83 USD, billed 0,00 USD. Trần phiên này
-10 USD tín dụng, đã dùng khoảng 0,13 USD. Ngân sách workspace đặt trên
+phiên E1.1 (tăng khoảng 0,13 USD), tín dụng đã trừ tăng từ 16,76 lên
+16,83 USD (tăng 0,07 USD), tín dụng còn lại 30 - 16,83 = 13,17 USD,
+billed 0,00 USD. Trần phiên này 10 USD tín dụng. Ngân sách workspace đặt trên
 dashboard Modal, chưa đặt được qua CLI.
 Thời gian hàm 2,5 phút, VRAM đỉnh 6,42 GB. W&B chưa gắn secret trên
 Modal, log bước lưu trong run.log, chưa có panel W&B cho E1.1.

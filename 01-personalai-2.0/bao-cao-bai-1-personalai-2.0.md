@@ -65,7 +65,7 @@ Chấm điểm ba thang:
 | Stack | Compose gốc của repo | Stack 6 service dựng tay, Neo4j Community |
 | Độ trễ mốc | HotpotQA 115 giây/câu (Bảng XXIII) | Đo ở quy mô thu nhỏ, không so trực tiếp |
 
-Kết luận chất lượng dùng judge hiệu chỉnh kèm contains_gold. EM thấp do đáp án
+Kết luận chất lượng dùng judge hiệu chỉnh ép `None` kèm contains_gold. EM thấp do đáp án
 dạng câu dài, không dùng làm thang chính.
 
 ## 5. Kết quả P1

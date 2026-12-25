@@ -1,6 +1,8 @@
 # Kế hoạch tầng B TKG-Thinker - SFT LoRA + GRPO thu nhỏ
 
-Trạng thái: chuẩn bị xong, chưa chạy Kaggle. Notebook: `kaggle-tkg-tier-b.ipynb`.
+Trạng thái: đã chạy xong trên Kaggle, SFT 19/12/2026 và GRPO
+20/12/2026, kết quả ở `ket-qua-tier-b/`. File này là hồ sơ kế hoạch
+trước khi chạy. Notebook: `kaggle-tkg-tier-b.ipynb`.
 Mốc so sánh tầng A (26/11/2026): Qwen2.5-7B-Instruct 4-bit NF4 chưa huấn luyện,
 200 câu MULTITQ phân tầng seed 42, Hits@1 0,2700 (54/200), EM 0,2200 (44/200),
 answered 128/200, trung bình 2,385 lượt search/câu, harness chạy 402,6 phút.

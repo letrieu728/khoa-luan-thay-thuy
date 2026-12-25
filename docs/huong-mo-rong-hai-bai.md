@@ -87,6 +87,9 @@ hiện có đỡ được giả thuyết.
 - Khả thi: CPU và một phiên Kaggle ngắn, ước tính dưới 2 giờ.
 - Rủi ro: thấp. Giá trị: bảo vệ mọi kết luận chất lượng, điều kiện trước
   mọi mở rộng khác.
+- Trạng thái: đã xong 21/12/2026, đổi phán quyết 42/300 = 14,0%,
+  kappa A-B 0,675; thang chính đổi sang contains_gold kèm chấm tay
+  mẫu bất đồng, judge báo phụ thứ tự prompt cố định A.
 
 ### Ưu tiên 2 - Chuẩn hóa thực thể, chống trùng lặp, hoàn thiện đồ thị
 
@@ -98,7 +101,8 @@ hiện có đỡ được giả thuyết.
   làm điểm ưu tiên duyệt. Liên kết dự đoán ghi nhãn suy diễn, không ghi
   thành dữ kiện.
 - Thước đo: số đỉnh và cạnh trước sau, tỉ lệ liên kết thêm được dùng
-  trong trace, contains_gold, judge hiệu chỉnh, paired win/loss cùng 100
+  trong trace, contains_gold kèm chấm tay mẫu bất đồng, judge phụ
+  thứ tự prompt cố định A, paired win/loss cùng 100
   câu, độ trễ.
 - Dữ liệu: pool 200 tài liệu và đồ thị đã dựng, mở rộng pool theo ngân
   sách sau khi thí điểm đạt cổng.
@@ -196,7 +200,7 @@ không đủ bù khởi động lạnh.
 
 | Giai đoạn | Việc | Công nghệ | Thời gian ước tính | Cổng dừng |
 | --- | --- | --- | --- | --- |
-| E1.1 | Kiểm chứng judge: chấm cặp hai thứ tự, kappa với chấm tay, báo cáo thang chấm | Python, Ollama Qwen2.5 7B, dữ liệu từng câu trong repo | 1-2 giờ | Tỉ lệ đổi phán quyết và kappa có số; judge không đạt thì đổi thang chính sang contains_gold kèm chấm tay mẫu |
+| E1.1 | Kiểm chứng judge: đã xong 21/12/2026 trên Modal T4, đổi phán quyết 42/300 = 14,0%, kappa A-B 0,675, thang chính đổi sang contains_gold kèm chấm tay mẫu bất đồng, judge báo phụ thứ tự A | Python, Qwen2.5 7B 4-bit, dữ liệu từng câu trong repo | Đã chạy, thời gian hàm khoảng 2,5 phút | Đã đạt cổng báo cáo thang chấm; judge không dùng làm thang chính đơn độc |
 | E1.2 | Đóng băng đồ thị dùng chung, trace đầy đủ từng bước, thống kê đồ thị | Neo4j, Qdrant, OpenSearch, MongoDB, Redis, Ollama, W&B | 3-5 giờ | Trace đủ kế hoạch, clue-query, đường đi, tài liệu, prompt cho 100 câu |
 | E1.3 | Chuẩn hóa thực thể và chống trùng lặp, ngưỡng là biến thí nghiệm | Embedding e5, đối sánh cặp, EDC canonicalization, Neo4j | 4-8 giờ | Precision gộp trên mẫu chấm tay tối thiểu 0,9, đồ thị thu nhỏ đo được |
 | E1.4 | Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu | Pipeline PersonalAI, W&B, judge đã kiểm chứng | 2-4 giờ GPU | Paired win/loss và khoảng tin cậy báo đủ hai chiều, kể cả kết quả âm |
@@ -222,7 +226,8 @@ miễn phí. Chi phí 0 đồng, không Modal.
 
 ## 8. Thứ tự làm chung và quyết định cần chốt
 
-1. E1.1 kiểm chứng judge và E2.1 dữ liệu từng câu: rẻ, bảo vệ số mốc.
+1. E1.1 kiểm chứng judge đã xong 21/12/2026 (đổi phán quyết 42/300,
+   kappa 0,675); E2.1 dữ liệu từng câu: rẻ, bảo vệ số mốc.
 2. Chọn một hướng chính cho khóa luận: E1.3-E1.4 hoàn thiện đồ thị trước
    hỏi đáp sau, hoặc E2.2-E2.3 quỹ đạo thời gian nhiều lượt. Làm trọn
    hướng chính trước, hướng còn lại làm đối chứng hoặc dự phòng.
@@ -245,7 +250,7 @@ hoặc khi thầy chốt miền ứng dụng PersonalAI.
 | Tiêu chí | TKG quỹ đạo nhiều lượt | PersonalAI hoàn thiện đồ thị |
 | --- | --- | --- |
 | Điểm yếu đã đo | Rõ: mean_search 1,0 ở SFT và GRPO, mô hình nền after_first 0/23, before_last 1/23 | Giả thuyết: 24-27/100 câu không sinh đáp án, chưa tách được nguyên nhân đồ thị, truy hồi, tổng hợp |
-| Thước đo | Hits@1 toàn mẫu và theo loại câu, answered, mean_search, phân bố công cụ, paired win/loss với mốc 0,470 và 0,500 | contains_gold, judge hiệu chỉnh còn nhiễu 41/68 câu bất đồng, paired win/loss n=100 |
+| Thước đo | Hits@1 toàn mẫu và theo loại câu, answered, mean_search, phân bố công cụ, paired win/loss với mốc 0,470 và 0,500 | contains_gold kèm chấm tay mẫu bất đồng, judge phụ thứ tự A (E1.1: đổi phán quyết 42/300, kappa 0,675), paired win/loss n=100 |
 | Nối ba tài liệu | TKG-Thinker trực tiếp; luận án cô Anh qua pha reranker DE/TNTComplEx E2.5; PersonalAI là đầu xây dựng đồ thị của pipeline | Luận án cô Anh trực tiếp nhất; TKG là đầu khai thác |
 | Khả thi GPU miễn phí | Ước tính 8-12 giờ một phiên SFT và đánh giá, dùng lại adapter, harness, cổng khói thử đã chứng minh | Ước tính GPU 11-22 giờ cho E1.2-E1.6, sáu dịch vụ, đồ thị dựng lại mỗi lượt, trace chưa đủ |
 | Rủi ro | Quỹ đạo tự dựng hẹp hơn teacher, ghi nhãn độ lệch; rủi ro kĩ thuật thấp vì pipeline đã chạy trọn | Gộp nhầm thực thể, liên kết dự đoán sai, chênh lệch chìm trong nhiễu judge và n=100 |
@@ -262,8 +267,9 @@ Bước đầu làm ngay, không cần GPU:
 3. Chuẩn bị notebook SFT và khói thử 20 câu lưu đầu ra thô, kiểm tra cú
    pháp local. Chưa chạy GPU khi hạn mức tuần chưa xác minh trên tài
    khoản.
-4. E1.1 kiểm chứng judge giữ ở hàng chờ rẻ: chỉ chạy khi còn hạn mức
-   sau khi dành đủ cho phiên SFT chính, hoặc sau lượt đặt lại hạn mức.
+4. E1.1 kiểm chứng judge đã chạy xong 21/12/2026 trên Modal T4: đổi
+   phán quyết 42/300, kappa 0,675, thang chính là contains_gold kèm
+   chấm tay mẫu bất đồng.
 
 Cổng hướng chính: khói thử answered tối thiểu 16/20 và đọc tay đầu ra
 thô đúng định dạng mới đánh giá 200 câu. Kết quả so cặp với SFT 0,470

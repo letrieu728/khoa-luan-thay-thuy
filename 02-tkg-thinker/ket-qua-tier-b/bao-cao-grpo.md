@@ -16,7 +16,9 @@ khi Triệu chưa duyệt.
   checkpoint mỗi 10 bước (step 10/20/30/40), thời gian train 301,96 phút.
 - W&B `24022750-vietnamnet/tkg-thinker`, run `6859ka4b` (TKG-B-GRPO-mini),
   log reward từng bước, Hits@1/EM/answered tích lũy khi đánh giá lại,
-  RAM/VRAM. Panel thật trích vào `../hinh-anh/` (file hậu tố `6859ka4b`).
+  RAM/VRAM. Năm file panel thật hậu tố `6859ka4b` có ở bản repo local
+  `../hinh-anh/` nhưng chưa có trên GitHub, vì connector đẩy file chỉ
+  nhận UTF-8; cần tải lên qua GitHub web hoặc git.
 - Đầu ra Kaggle Output: `tier-b-grpo-results.tar.gz` 744,52 MB,
   `tier-b-grpo/adapter-grpo/` cùng checkpoint step 10/20/30/40,
   `eval200_grpo_raw.jsonl` 447,11 kB, `grpo_rollouts.jsonl` 155,02 kB,

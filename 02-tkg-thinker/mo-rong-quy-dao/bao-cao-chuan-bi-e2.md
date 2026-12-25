@@ -61,6 +61,18 @@ search_after 35, first_last dùng search_after 106, search_before 94.
 Thời gian neo lượt 2 lấy từ ngày ghi trong câu hỏi ở 341/1.200 quỹ đạo;
 859/1.200 dùng thời gian tài liệu chứa đáp án vàng làm neo oracle
 (after_first và before_last toàn bộ, vì câu hỏi không ghi ngày).
+Đếm trực tiếp trường `anchor_source` trong
+`trajectories-multiturn.jsonl`:
+
+| Loại câu | Neo oracle | Neo từ câu hỏi | Tổng |
+| --- | ---: | ---: | ---: |
+| equal | 97 | 103 | 200 |
+| before_after | 50 | 150 | 200 |
+| first_last | 200 | 0 | 200 |
+| after_first | 200 | 0 | 200 |
+| before_last | 200 | 0 | 200 |
+| equal_multi | 112 | 88 | 200 |
+| Tổng | 859 | 341 | 1.200 |
 Đây là lệch cần ghi rõ: quỹ đạo dạy định dạng công cụ và cách thu hẹp
 khoảng thời gian, nhưng neo oracle có thể không khớp neo mô hình tự
 sinh khi đánh giá. Ghi thẳng mức độ: đây là rò rỉ nhãn trong dữ liệu

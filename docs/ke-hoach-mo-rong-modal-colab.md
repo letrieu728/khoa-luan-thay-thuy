@@ -38,7 +38,8 @@ dụng thì thanh toán theo giây, không cần mua trước. Có thể đặt 
 sách workspace để chặn chi tiêu.
 
 Suy ra từ số đo và gói Starter, ghi rõ là suy luận vì CLI không trả
-trường số dư: tín dụng tháng 12 còn khoảng 30 - 16,760 = **13,24 USD**,
+trường số dư: tín dụng tháng 12 trước E1.1 còn khoảng
+30 - 16,760 = 13,24 USD, sau E1.1 còn **13,17 USD** (đối chiếu mục 6),
 hết hạn cuối tháng, tháng 1/2027 có 30 USD mới. Trước phiên chạy đầu
 tiên phải đối chiếu số dư trên trang quản trị Modal và đặt ngân sách
 workspace bằng đúng phần tín dụng còn lại để không phát sinh thanh
@@ -62,7 +63,7 @@ A100 40 GB khoảng 2,32 USD/giờ. CPU và RAM tính theo mức dùng thật
 hoặc mức yêu cầu, lấy mức cao hơn, nên giảm yêu cầu xuống mức tối
 thiểu chạy được.
 
-Quy đổi tín dụng còn lại tháng 12, 13,24 USD: khoảng 16 giờ T4 trọn
+Quy đổi tín dụng còn lại tháng 12 sau E1.1, 13,17 USD: khoảng 16 giờ T4 trọn
 gói, 10 giờ A10G, hoặc 5,7 giờ A100 40 GB. Tín dụng tháng 1, 30 USD:
 khoảng 37 giờ T4, 23 giờ A10G, hoặc 13 giờ A100 40 GB.
 
@@ -110,7 +111,7 @@ hiệu quả, E1.5 reranker, E1.6 mở mẫu chỉ khi có tín hiệu.
 
 | Thứ tự | Việc | GPU giờ ước tính | Nơi chạy | Chi phí Modal ước tính | Cổng dừng |
 | --- | --- | --- | --- | --- | --- |
-| 1 | E1.1 Kiểm chứng judge (đã xong 21/12/2026, chi khoảng 0,13 USD tín dụng, billed 0): chấm cặp hai thứ tự đầu ra P2, P3a, P3b, tỉ lệ đổi phán quyết, kappa với chấm tay | 1-2 giờ T4 | Modal T4, một container Ollama Qwen2.5 7B; thay thế Kaggle sau 26/12 hoặc Colab phiên ngắn | 0,8-1,6 USD | Có kappa và tỉ lệ đổi phán quyết; judge không đạt thì thang chính đổi sang contains_gold kèm chấm tay mẫu, dừng mọi kết luận dựa judge |
+| 1 | E1.1 Kiểm chứng judge (đã xong 21/12/2026, metered khoảng 0,13 USD, tín dụng trừ tăng 0,07 USD, billed 0): chấm cặp hai thứ tự đầu ra P2, P3a, P3b, tỉ lệ đổi phán quyết, kappa với chấm tay | 1-2 giờ T4 | Modal T4, một container Ollama Qwen2.5 7B; thay thế Kaggle sau 26/12 hoặc Colab phiên ngắn | 0,8-1,6 USD | Có kappa và tỉ lệ đổi phán quyết; judge không đạt thì thang chính đổi sang contains_gold kèm chấm tay mẫu, dừng mọi kết luận dựa judge |
 | 2 | E1.2 Đóng băng đồ thị dùng chung, trace đầy đủ kế hoạch, clue-query, đường đi, tài liệu, prompt, thống kê đồ thị P2, P3b | 3-5 giờ, phần lớn CPU và dịch vụ | Kaggle notebook pipeline đã chứng minh; Modal chỉ khi đóng gói một container đạt khói thử | 0 USD trên Kaggle; Modal T4 2,4-4,1 USD nếu chuyển được | Trace đủ cho 100 câu, một đồ thị đóng băng dùng cho mọi điều kiện so sánh; thiếu trace thì không chạy E1.4 |
 | 3 | E1.3 Chuẩn hóa thực thể, chống trùng lặp kiểu EDC, Ditto, ngưỡng gộp là biến thí nghiệm | 2-4 giờ GPU embedding, còn lại CPU | Modal T4 hoặc A10G cho embedding e5 và đối sánh cặp; CPU local cho chặn ứng viên | T4 1,6-3,2 USD | Precision gộp trên mẫu chấm tay tối thiểu 0,9, số đỉnh và cạnh trước sau đo được; dưới ngưỡng thì tăng ngưỡng, không gộp hàng loạt |
 | 4 | E1.4 Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu, cùng đồ thị đóng băng | 2-4 giờ GPU | Kaggle pipeline; thay thế Colab nếu phiên ngắn và checkpoint từng phần | 0 USD trên Kaggle | Paired win/loss, contains_gold, judge đã kiểm chứng, độ trễ, báo cả kết quả âm; chênh trong nhiễu thì không mở mẫu |
@@ -120,7 +121,7 @@ hiệu quả, E1.5 reranker, E1.6 mở mẫu chỉ khi có tín hiệu.
 Tổng Bài 1: GPU khoảng 11-22 giờ theo lộ trình gốc, cộng phần CPU và
 dịch vụ. Phần đưa lên Modal hợp lí E1.1, E1.3, E1.5 tổng khoảng 6-12
 giờ T4, chi phí 4,9-9,7 USD, vừa tín dụng tháng 12 còn khoảng
-13,24 USD. Phần pipeline E1.2, E1.4, E1.6 giữ Kaggle miễn phí, chạy
+13,17 USD. Phần pipeline E1.2, E1.4, E1.6 giữ Kaggle miễn phí, chạy
 sau 26/12 theo tuần hạn mức. Colab chỉ đỡ phiên judge hoặc embedding
 ngắn khi Kaggle và Modal đều bận.
 
@@ -153,11 +154,17 @@ tăng đủ bù giá gấp 3,6 lần T4.
 
 ## 6. Lịch chi tiêu và thứ tự chạy
 
-1. E1.1 judge đã chạy xong 21/12/2026 trên Modal T4, chi khoảng
-   0,13 USD tín dụng, billed 0, thời gian hàm khoảng 2,5 phút, nhanh
-   hơn ước tính 1-2 giờ trong bảng mục 4; ước tính GPU giờ cho việc một
-   container tương tự cần rà lại theo nhịp thật này. Tín dụng tháng 12
-   còn khoảng 13,24 - 0,13 = 13,17 USD. E1.1 chạy trước khi đặt ngân
+1. E1.1 judge đã chạy xong 21/12/2026 trên Modal T4, billed 0, thời
+   gian hàm khoảng 2,5 phút, nhanh hơn ước tính 1-2 giờ trong bảng
+   mục 4; ước tính GPU giờ cho việc một container tương tự cần rà lại
+   theo nhịp thật này. Đối chiếu tín dụng tháng 12: metered cost tăng
+   17,833 lên 17,96 USD (tăng khoảng 0,13), tín dụng đã trừ tăng
+   16,760 lên 16,83 USD (tăng 0,07), tín dụng còn lại
+   30 - 16,83 = 13,17 USD. Chênh metered và tín dụng đã trừ trước
+   E1.1 là 1,073 USD, khớp phần volumes 1,060 USD trừ bằng free
+   storage cộng egress 0,012 USD trừ bằng hạn mức egress ở phân rã
+   trên; số sau E1.1 làm tròn hai chữ số thập phân nên không cộng
+   khớp tuyệt đối. E1.1 chạy trước khi đặt ngân
    sách workspace vì CLI không đặt được; ngân sách vẫn chưa đặt, phải
    đặt trên trang quản trị và đối chiếu số dư trước phiên Modal tiếp
    theo, chặn ở phần tín dụng còn lại để không phát sinh thanh toán
