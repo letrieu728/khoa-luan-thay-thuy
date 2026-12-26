@@ -73,6 +73,6 @@ https://forge.coreweave.com/wandb/24022750-vietnamnet/personalai-2.0/reports/Unt
 Bảng đầy đủ 3 cấu hình, khoảng tin cậy, paired win/loss và phân loại lỗi ở
 `so-sanh-p2-p3a-p3b-2026-12-19.md`. Tóm tắt: BS+WC so với BS+NR (cùng plan
 bật) judge thô 59 so với 61, judge hiệu chỉnh 55 so với 52, contains_gold 49
-so với 53, EM 2 so với 3, độ trễ trung bình 36,0 so với 34,9 giây/câu.
+so với 52, EM 2 so với 3, độ trễ trung bình 36,0 so với 34,9 giây/câu.
 Chênh lệch đều nằm trong khoảng tin cậy 95% của n=100, không kết luận hơn
 kém chắc chắn. Báo cáo gửi thầy chờ Triệu duyệt, không tự gửi.

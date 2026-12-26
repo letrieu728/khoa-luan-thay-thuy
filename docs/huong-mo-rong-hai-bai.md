@@ -9,9 +9,9 @@ là ước tính.
 Số mốc đã đo, dùng làm căn cứ chọn hướng:
 
 - PersonalAI 2.0, 100 câu HotpotQA, pool 200 tài liệu vàng: judge hiệu
-  chỉnh P2 59, P3a 56, P3b 57; contains_gold 53/47/49; 24-27/100 câu
+  chỉnh P2 59, P3a 56, P3b 57; contains_gold 52/47/49; 24-27/100 câu
   không sinh đáp án nội dung; judge tự chấm sai 23 dương tính giả và 18
-  âm tính giả trong 68 câu bất đồng; baseline TF-IDF recall@5 0,975.
+  âm tính giả trong 67 câu bất đồng; baseline TF-IDF recall@5 0,975.
 - TKG-Thinker, 200 câu MULTITQ: mô hình nền Hits@1 0,270, SFT harness sửa
   0,470, GRPO 0,500, answered 128/200 lên 200/200, mean_search 1,0 ở hai
   mốc huấn luyện; câu thứ tự thời gian mô hình nền after_first 0/23,
@@ -79,7 +79,7 @@ hiện có đỡ được giả thuyết.
 ### Ưu tiên 1 - Kiểm chứng judge và thang chấm
 
 - Giả thuyết: một phần chênh lệch cấu hình hiện tại là nhiễu thang chấm,
-  judge tự chấm sai hai chiều 41/68 câu bất đồng.
+  judge tự chấm sai hai chiều 41/67 câu bất đồng.
 - Thước đo (kế hoạch gốc): chấm lại đầu ra sẵn có theo cặp hai thứ tự,
   tỉ lệ đổi phán quyết, Cohen kappa với chấm tay, khoảng Wilson, paired
   win/loss. Kết quả đã báo: kappa A-B 0,675 giữa hai thứ tự prompt và
@@ -206,7 +206,7 @@ không đủ bù khởi động lạnh.
 | Giai đoạn | Việc | Công nghệ | Thời gian ước tính | Cổng dừng |
 | --- | --- | --- | --- | --- |
 | E1.1 | Kiểm chứng judge: đã xong 21/12/2026 trên Modal T4, đổi phán quyết 42/300 = 14,0%, kappa A-B 0,675, thang chính đổi sang contains_gold kèm chấm tay mẫu bất đồng, judge báo phụ thứ tự A | Python, Qwen2.5 7B 4-bit, dữ liệu từng câu trong repo | Đã chạy, thời gian hàm khoảng 2,5 phút | Đã đạt cổng báo cáo thang chấm; judge không dùng làm thang chính đơn độc |
-| E1.2 | Đóng băng đồ thị dùng chung, trace đầy đủ từng bước, thống kê đồ thị | Neo4j, Qdrant, OpenSearch, MongoDB, Redis, Ollama, W&B | 3-5 giờ | Trace đủ kế hoạch, clue-query, đường đi, tài liệu, prompt cho 100 câu |
+| E1.2 | Đóng băng đồ thị dùng chung, trace đầy đủ từng bước, thống kê đồ thị. Trạng thái: đồ thị đóng băng và QA 100 câu đã xong, cổng trace chưa đạt đầy đủ (4/6 trường trích rỗng), chưa chạy E1.4; báo cáo `01-personalai-2.0/mo-rong/bao-cao-e12-do-thi-dong-bang-trace.md` | Neo4j, Qdrant, OpenSearch, MongoDB, Redis, Ollama, W&B | 3-5 giờ (kế hoạch gốc) | Trace đủ kế hoạch, clue-query, đường đi, tài liệu, prompt cho 100 câu; chưa đạt, không chạy E1.4 |
 | E1.3 | Chuẩn hóa thực thể và chống trùng lặp, ngưỡng là biến thí nghiệm | Embedding e5, đối sánh cặp, EDC canonicalization, Neo4j | 4-8 giờ | Precision gộp trên mẫu chấm tay tối thiểu 0,9, đồ thị thu nhỏ đo được |
 | E1.4 | Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu | Pipeline PersonalAI, W&B, judge phụ thứ tự A kèm contains_gold và chấm tay mẫu bất đồng | 2-4 giờ GPU | Paired win/loss và khoảng tin cậy báo đủ hai chiều, kể cả kết quả âm |
 | E1.5 | RotatE làm điểm ưu tiên duyệt hoặc PPR reranker, chọn một | PyTorch, RotatE hoặc Personalized PageRank, FAISS | 3-6 giờ | Recall supporting facts cải thiện trên mẫu thí điểm mới mở hỏi đáp đầy đủ |

@@ -3,7 +3,8 @@
 ## Trạng thái P2
 
 - Version 2, chạy 8.249,9 giây. Memorize 200/200, 68,79 phút, 2,907 tài liệu/phút.
-- QA 100/100, n_error 0. EM 3/100, contains_gold 53/100, LLM Judge cục bộ Qwen2.5 7B 61/100.
+- QA 100/100, n_error 0. EM 3/100, contains_gold 52/100 (sửa từ 53/100, câu 33 đáp án
+`<|NotEnoughtInfo|>` bị hàm đo đếm thừa), LLM Judge cục bộ Qwen2.5 7B 61/100.
 - Độ trễ trung bình 34,9 giây/câu, tối đa 138,9 giây. W&B run `36zg8fis` (`P2-BS-NR-plan-on`).
 - Cấu hình: pool 200 tài liệu vàng, medium reasoner, plan enhancement bật, BS+NR, max_paths 18, filter max_k 50, clue-query tối đa 8, tiền xử lý tắt.
 
@@ -13,7 +14,7 @@
 | --- | --- | --- | --- |
 | Trả `None` | 12 | Tổng hợp cuối không sinh đáp án, pipeline trả rỗng quy về chuỗi `None` | Ngoài ablation: sửa prompt/tổng hợp là đổi biến thứ hai, không làm ở P3. Ghi đếm riêng từng cấu hình để so sánh |
 | Trả `<|NotEnoughtInfo|>` | 12 | Prompt tổng hợp chặt (strict_answers_summarisation) yêu cầu token này khi bằng chứng truy hồi không đủ; truy hồi hoặc khớp entity thiếu bằng chứng | Một phần thuộc ablation: P3a tắt plan enhancement và P3b đổi BS+WC đo trực tiếp nhóm này tăng hay giảm. Không sửa prompt ở P3 |
-| EM thấp, contains_gold/judge cao hơn | EM 3, contains 53, judge 61 | Đáp án dài dạng câu, EM so khớp chuỗi gần như luôn trượt; contains_gold và judge đo nội dung | Thang đo, không phải lỗi pipeline. P3 giữ cả ba thang, kết luận chính theo judge và contains_gold, EM ghi kèm |
+| EM thấp, contains_gold/judge cao hơn | EM 3, contains 52, judge 61 | Đáp án dài dạng câu, EM so khớp chuỗi gần như luôn trượt; contains_gold và judge đo nội dung | Thang đo, không phải lỗi pipeline. P3 giữ cả ba thang, kết luận chính theo judge và contains_gold, EM ghi kèm |
 | `execute_query` AttributeError | 1 nhánh kiểm tra | Nhánh đếm nút gọi phương thức không tồn tại ở commit 82bf3ac, không fatal | Ngoài ablation. Không sửa ở P3 để giữ nguyên điều kiện so sánh, ghi trong báo cáo |
 
 - 24/100 câu `None`/`NotEnoughtInfo` là nhóm lỗi lớn nhất. Nếu hai cấu hình P3 giữ nguyên tỉ lệ này, kết luận chất lượng phải ghi kèm giới hạn đó, không kết luận riêng về truy hồi.

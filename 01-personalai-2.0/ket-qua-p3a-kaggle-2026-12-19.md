@@ -74,7 +74,7 @@ giá trị cuối ở `summary/qa_contains_gold_rate` 0,48), `qa_judge_acc`,
 | --- | --- | --- |
 | Memorize | 200/200, 68,79 phút, 2,907 tài liệu/phút | 200/200, 86,89 phút, 2,302 tài liệu/phút |
 | EM | 3/100 | 3/100 |
-| contains_gold | 53/100 | 47/100 |
+| contains_gold | 52/100 | 47/100 |
 | Judge cục bộ | 61/100 | 57/100 |
 | Độ trễ trung bình | 34,9 giây/câu | 42,5 giây/câu |
 | Độ trễ tối đa | 138,9 giây | 132,9 giây |
@@ -82,7 +82,7 @@ giá trị cuối ở `summary/qa_contains_gold_rate` 0,48), `qa_judge_acc`,
 | `<|NotEnoughtInfo|>` | 12 | 16 |
 | Tổng hai nhóm | 24/100 | 25/100 |
 
-- Tắt plan enhancement: judge giảm 4 điểm, contains_gold giảm 6 điểm, EM giữ
+- Tắt plan enhancement: judge giảm 4 điểm, contains_gold giảm 5 điểm, EM giữ
   nguyên 3/100, độ trễ trung bình tăng 7,6 giây/câu. Nhóm `None` giảm 3 câu,
   nhóm `<|NotEnoughtInfo|>` tăng 4 câu.
 - Giới hạn giữ nguyên như P2: pool 200 tài liệu vàng không tài liệu gây nhiễu

@@ -87,7 +87,7 @@ Chi tiết: `ket-qua-p1-kaggle-2026-12-18.md`.
 | --- | --- | --- | --- |
 | Memorize | 200/200, 68,79 phút, 2,907/min | 200/200, 86,89 phút, 2,302/min | 200/200, 70,42 phút, 2,840/min |
 | EM | 3/100 | 3/100 | 2/100 |
-| contains_gold | 53/100 | 47/100 | 49/100 |
+| contains_gold | 52/100 | 47/100 | 49/100 |
 | Judge thô | 61/100 | 57/100 | 59/100 |
 | Judge hiệu chỉnh | 52/100 | 53/100 | 55/100 |
 | Độ trễ trung bình | 34,9 s/câu | 42,5 s/câu | 36,0 s/câu |
@@ -107,14 +107,15 @@ khác bài báo, trong điều kiện đồ thị nhỏ hơn, judge tự chấm 
 
 Nhận định kĩ thuật:
 
-- Tắt plan enhancement: judge hiệu chỉnh 52 lên 53, contains_gold 53 xuống 47
-  (P3a đã sửa từ 48 xuống 47: câu 59 đáp án `None`, đáp án vàng "no" là
-  chuỗi con của "None" nên hàm đo đếm thừa 1 câu; thứ tự P2 > P3b > P3a
-  không đổi),
+- Tắt plan enhancement: judge hiệu chỉnh 52 lên 53, contains_gold 52 xuống 47
+  (đã sửa hàm đo loại đáp án `None`, rỗng và `<|NotEnoughtInfo|>`: P2 sửa
+  từ 53 xuống 52 ở câu 33 đáp án `<|NotEnoughtInfo|>` chứa chuỗi con "no",
+  P3a sửa từ 48 xuống 47 ở câu 59 đáp án `None` chứa chuỗi con "no"; thứ tự
+  P2 > P3b > P3a không đổi),
   độ trễ trung bình tăng 7,6 s/câu, `<|NotEnoughtInfo|>` tăng 12 lên 16.
   Không đo được đóng góp dương của plan enhancement trên tập con này, trái
   chiều với mức giảm 17 điểm khi tắt plan trong bài báo.
-- Đổi NR sang WC: judge hiệu chỉnh 52 lên 55, contains_gold 53 xuống 49,
+- Đổi NR sang WC: judge hiệu chỉnh 52 lên 55, contains_gold 52 xuống 49,
   sai nội dung giảm 24 xuống 18, nhóm không trả lời tăng 24 lên 27.
 - Giới hạn lớn nhất: 24-27/100 câu không sinh đáp án nội dung ở mọi cấu hình.
 
@@ -259,11 +260,21 @@ thiếu thành phần câu hỏi yêu cầu, tính sai.
 
 | Lượt | Bất đồng | Judge đúng trong nhóm bất đồng | Dương tính giả judge | Âm tính giả judge | Điểm chấm tay câu bất đồng, toàn lượt |
 |---|---:|---:|---:|---:|---:|
-| P2 | 28/100 | 8/28 | 11 | 9 | 59/100 |
+| P2 | 27/100 | 7/27 | 11 | 9 | 59/100 |
 | P3a | 22/100 | 11/22 | 6 | 5 | 56/100 |
 | P3b | 18/100 | 8/18 | 6 | 4 | 57/100 |
-| Tổng | 68/300 | 27/68 (39,7%) | 23 | 18 | - |
+| Tổng | 67/300 | 26/67 (38,8%) | 23 | 18 | - |
 
+Đếm lại từ `du-lieu/p2-plan-on-bs-nr/`, `du-lieu/p3a-plan-off-bs-nr/`,
+`du-lieu/p3b-plan-on-bs-wc/` (`qa_results.jsonl` và `judge_results.jsonl`):
+hàm contains_gold thô cho 69 ca bất đồng (28/23/18); bảng cũ ghi 68 vì
+câu 59 của P3a đáp án `None` đã bị loại; loại tiếp câu 33 của P2 đáp án
+`<|NotEnoughtInfo|>` (đáp án vàng "no" là chuỗi con của token) còn 67 ca
+(27/22/18). Ở cả hai câu judge đều chấm WRONG và đáp án thật đều sai, nên
+judge đúng trong nhóm bất đồng sửa từ 27/68 thành 26/67, dương tính giả
+23 và âm tính giả 18 không đổi, điểm chấm tay toàn lượt 59/56/57 không đổi.
+Kappa A-B và tỉ lệ đổi phán quyết của E1.1 không dùng nhãn contains_gold
+nên không bị ảnh hưởng.
 Điểm chấm tay câu bất đồng, toàn lượt, giả định nhóm đồng thuận đúng;
 chưa chấm tay nhóm đồng thuận. Dương tính giả gồm đáp án `None` được
 chấm CORRECT và đáp án một phần. Âm tính giả gồm đáp án đúng dạng câu

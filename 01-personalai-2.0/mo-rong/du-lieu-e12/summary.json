@@ -32,9 +32,17 @@
     "n_ok": 100,
     "n_error": 0,
     "exact_match": "4/100",
-    "contains_gold": "55/100",
+    "contains_gold": "53/100",
     "mean_seconds_per_question": 36.0,
-    "max_seconds_per_question": 141.9
+    "max_seconds_per_question": 141.9,
+    "contains_gold_note": "Da sua tu 55/100 da log: cau 33 dap an <|NotEnoughtInfo|> va cau 59 dap an None, dap an vang \"no\" la chuoi con cua token va cua \"None\" nen ham do dem thua 2 cau. Ham do da sua loai dap an None, rong va <|NotEnoughtInfo|>.",
+    "n_answer": 88,
+    "status_counts": {
+      "success": 88,
+      "zero_entities": 9,
+      "not_supported_lang": 3
+    },
+    "n_error_note": "n_error 0 nghia la khong co exception, khong phai cau nao cung co dap an; 12/100 dap an None."
   },
   "trace_gate": {
     "n_trace_records": 100,
@@ -55,11 +63,16 @@
       "retrieved_documents": 0,
       "synthesis_prompt": 99
     },
-    "gate_pass": true,
-    "rule": "Thieu trace 100 cau tren mot do thi dong bang thi E1.2 chua xong, khong chay E1.4. Truong rong hop le (zero_entities/cache hit) phai co field_sources + rinfo ghi ro."
+    "gate_pass": false,
+    "rule": "Thieu trace 100 cau tren mot do thi dong bang thi E1.2 chua xong, khong chay E1.4. Truong rong hop le (zero_entities/cache hit) phai co field_sources + rinfo ghi ro.",
+    "gate_pass_content": false,
+    "gate_pass_reason": "4/6 truong trich rong 100/100: extracted_entities, clue_queries, graph_paths, retrieved_documents. Ban summary goc ghi gate_pass true theo tieu chi truong co mat."
   },
   "primary_metric": "contains_gold + cham tay mau bat dong (hand_audit_sample.jsonl)",
   "judge": "phu, thu tu A, chay rieng sau neu can; E1.1 doi phan quyet 42/300, kappa 0,675",
   "hand_audit_sample_n": 70,
-  "note": "Khong doi so lieu P2/P3 cu. Diem EM/contains do nhom tu dinh nghia, khong phai diem bai bao."
+  "note": "Contains_gold P2/P3a da sua cung ham do: P2 52/100, P3a 47/100, P3b 49/100. Diem EM/contains do nhom tu dinh nghia, khong phai diem bai bao.",
+  "trace_fields_present_note": "trace_fields_present trong qa_results.jsonl va hand_audit_sample.jsonl ghi truong khong rong, khop field_nonempty_of_100, khong phai field_present_of_100.",
+  "hand_audit_sample_rule": "EM khac contains_gold, hoac dap an rong, None hay chua <|NotEnoughtInfo|> (notebook E1.2 cell 12); ap lai cho dung 70 cau, tap cau khong doi voi nhan contains_gold da sua.",
+  "hand_audit_result": "Dung 49/70: nhan contains_gold tho 51/70 gom 2 duong tinh gia cau 33 va 59, am tinh gia 0. hand_verdict tung cau van null vi phan quyet tay tung cau khong nam trong goi ket qua."
 }

@@ -30,7 +30,10 @@
 ### Hỏi đáp (QA)
 
 - 100/100 câu, `n_ok` 100, `n_error` 0.
-- EM 3/100, contains_gold 53/100, LLM Judge (Qwen2.5 7B) 61/100 (acc 0,61).
+- EM 3/100, contains_gold 52/100 (đã sửa từ 53/100: câu 33 đáp án
+  `<|NotEnoughtInfo|>`, đáp án vàng "no" là chuỗi con của token nên hàm đo
+  đếm thừa 1 câu; giá trị W&B đã log 0,53 mang cùng lỗi), LLM Judge
+  (Qwen2.5 7B) 61/100 (acc 0,61).
 - Độ trễ: trung bình 34,9 giây/câu, max 138,9 giây
   (`latency_s_mean 34.9`, `latency_s_max 138.9`); tổng suy ra khoảng 3.490 giây.
 - Đáp án bất thường đếm từ log: `got='None'` ở 12 câu
@@ -54,7 +57,7 @@
   P2 judge cục bộ Qwen2.5 7B: 0,61. Lệch cấu hình: pool 200 tài liệu vàng,
   không tài liệu gây nhiễu, so với đồ thị HotpotQA 3.933 tài liệu của bài báo;
   stack 6 service dựng tay trên Kaggle, Neo4j Community; judge cục bộ thay
-  judge của bài báo. EM 3/100 và contains_gold 53/100 là thang tự định nghĩa,
+  judge của bài báo. EM 3/100 và contains_gold 52/100 là thang tự định nghĩa,
   không so trực tiếp với thang judge của bài báo.
 - Độ trễ bài báo HotpotQA 115 giây/câu; P2 đo 34,9 giây/câu ở cấu hình thu nhỏ
   trên.

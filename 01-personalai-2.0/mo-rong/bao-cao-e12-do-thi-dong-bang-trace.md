@@ -32,31 +32,56 @@ multilingual-e5-large, seed 42, temperature 0.
 
 ## QA 100 câu trên đồ thị đóng băng
 
-- 100/100 câu có kết quả, 0 lỗi. contains_gold 54/100, EM 4/100, latency
-  trung bình 35,995 giây/câu (summary làm tròn 36,0), tối đa 141,9 giây.
-  Tính lại độc lập từ qa_results.jsonl và trace_e12.jsonl cho cùng
-  54/100, 4/100, 35,995 giây sau khi sửa lỗi hàm đo ở mục dưới.
-  W&B: qa/contains_gold_cum 0,55 (giá trị đã log, mang cùng lỗi đếm
-  thừa 1 câu), qa/em_cum 0,04, qa/latency_mean_cum 35,995, qa/error 0.
-- So với P2 (contains_gold 53/100, EM 3/100, latency 34,9 giây): đồ thị
+- 100/100 câu có bản ghi kết quả, `n_error` 0 nghĩa là không có exception,
+  không phải câu nào cũng có đáp án: status success 88, zero_entities 9,
+  not_supported_lang 3 (qa_idx 27, 59, 72); 12/100 đáp án `None`, 88/100
+  câu có đáp án. contains_gold 53/100, EM 4/100, latency trung bình
+  35,995 giây/câu (summary làm tròn 36,0), tối đa 141,9 giây. Tính lại độc
+  lập từ qa_results.jsonl cho cùng 53/100, 4/100, 35,995 giây sau khi sửa
+  lỗi hàm đo ở mục dưới. W&B: qa/contains_gold_cum 0,55 (giá trị đã log,
+  mang cùng lỗi đếm thừa 2 câu), qa/em_cum 0,04, qa/latency_mean_cum
+  35,995, qa/error 0.
+- So với P2 (contains_gold 52/100, EM 3/100, latency 34,9 giây): đồ thị
   xây lại mỗi lượt nên đây không phải so sánh một biến; không kết luận
-  hơn kém từ chênh 1 câu. Cùng lỗi hàm đo này dính P3a, contains_gold
-  P3a sửa từ 48 xuống 47; thứ tự P2 > P3b > P3a không đổi.
-- Mẫu chấm tay bất đồng: 70 câu (`du-lieu-e12/hand_audit_sample.jsonl`)
-  đã chấm tay, đúng 50/70. contains_gold trong mẫu 51/70: 1 dương tính
-  giả ở câu 59, đáp án `None` mà đáp án vàng "no" là chuỗi con của
-  "None" nên hàm đo tính nhầm là chứa đáp án; âm tính giả trong mẫu 0.
-  Đây là lỗi hàm đo, contains_gold toàn bộ sửa từ 55/100 xuống 54/100.
+  hơn kém từ chênh 1 câu. Cùng lỗi hàm đo này dính P2 (câu 33 đáp án
+  `<|NotEnoughtInfo|>`, sửa 53 xuống 52) và P3a (câu 59 đáp án `None`, sửa
+  48 xuống 47); bộ ba P2/P3a/P3b sửa thành 52/47/49, thứ tự
+  P2 > P3b > P3a không đổi, chênh tắt plan enhancement là 5 điểm và đổi
+  NR sang WC là 3 điểm.
+- Mẫu chấm tay bất đồng: 70 câu (`du-lieu-e12/hand_audit_sample.jsonl`).
+  Quy tắc chọn trong notebook E1.2 cell 12: câu có EM khác contains_gold,
+  hoặc đáp án rỗng, `None` hay chứa `<|NotEnoughtInfo|>`; áp lại quy tắc
+  cho đúng 70 câu trong file, và tập câu không đổi khi dùng nhãn
+  contains_gold đã sửa. Mẫu đã chấm tay, đúng 49/70: nhãn contains_gold
+  thô trong mẫu 51/70 gồm 2 dương tính giả ở câu 33 (đáp án
+  `<|NotEnoughtInfo|>`) và câu 59 (đáp án `None`), đáp án vàng của cả hai
+  là "no", là chuỗi con của token và của "None" nên hàm đo tính nhầm là
+  chứa đáp án; âm tính giả trong mẫu 0. Nhãn contains_gold trong
+  hand_audit_sample.jsonl đã sửa theo hàm đo loại đáp án `None`, rỗng và
+  `<|NotEnoughtInfo|>` (49/70 true); `hand_verdict` từng câu vẫn là null
+  vì phán quyết tay từng câu không nằm trong gói kết quả, chỉ có số tổng
+  49/70 ở báo cáo này. contains_gold toàn bộ sửa từ 55/100 xuống 53/100.
   Judge phụ thứ tự A, chưa chạy trong E1.2.
+- Đỉnh episodic 199 so với Memorize 200/200: đếm từ nodes.jsonl trong gói
+  Output local được 199 đỉnh episodic với 199 tiêu đề và 199 str_id duy
+  nhất. Danh sách tiêu đề của pool 200 tài liệu không nằm trong repo nên
+  chưa xác định được tài liệu nào trùng hoặc không sinh đỉnh episodic;
+  không suy diễn thêm. Số 199 ở W&B memorize/docs_done là bước log cuối
+  như đã ghi ở trên, khác cơ chế với số đỉnh episodic.
 
 ## Cổng trace: chưa đạt đầy đủ
 
-summary.json ghi gate_pass true theo tiêu chí trường có mặt, nhưng kiểm
-chứng nội dung cho thấy cổng chưa đạt đầy đủ:
+summary.json đã sửa: `gate_pass` false và `gate_pass_content` false kèm lý
+do 4/6 trường trích rỗng; bản summary gốc ghi gate_pass true theo tiêu chí
+trường có mặt. Kiểm chứng nội dung cho thấy cổng chưa đạt đầy đủ:
 
 - trace_e12.jsonl đủ 100 bản ghi, graph_sha256 khớp cả 100/100, 6 trường
   có mặt 100/100 kèm field_sources, raw_trace có ở 100/100.
-- Trường không rỗng: plan_steps 100/100, synthesis_prompt 99/100 (câu 27
+- Trường không rỗng: plan_steps 100/100, synthesis_prompt 99/100. Trường
+  `trace_fields_present` trong qa_results.jsonl và hand_audit_sample.jsonl
+  thực chất ghi trường không rỗng, khớp bảng field_nonempty_of_100 của
+  summary, không phải field_present_of_100 (6 trường đều 100); định nghĩa
+  này cũng ghi trong summary.json. (câu 27
   status not_supported_lang, 0 lời gọi LLM, đáp án None, rinfo ghi rõ),
   nhưng extracted_entities 0/100, clue_queries 0/100, graph_paths 0/100,
   retrieved_documents 0/100.

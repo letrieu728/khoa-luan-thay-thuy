@@ -23,7 +23,7 @@ thầy chỉ gửi sau khi Triệu duyệt.
   đánh giá, kèm bằng chứng và mã băm dữ liệu.
 - **Bài 1 PersonalAI 2.0 hoàn thành.** P1 khói thử: Memorize 2,319 tài liệu/phút,
   EM 2/20, độ trễ 16,1 giây/câu. P2/P3a/P3b trên 100 câu HotpotQA, pool 200 tài
-  liệu vàng: điểm chấm tay câu bất đồng 59/56/57 trên 100, contains_gold 53/47/49, độ trễ
+  liệu vàng: điểm chấm tay câu bất đồng 59/56/57 trên 100, contains_gold 52/47/49, độ trễ
   trung bình 34,9/42,5/36,0 giây/câu. Báo cáo Bài 1:
   `01-personalai-2.0/bao-cao-bai-1-personalai-2.0.md`, chưa gửi thầy.
 - **Bài 2 TKG-Thinker tầng B thu nhỏ SFT LoRA + GRPO hoàn thành 20/12.** SFT
