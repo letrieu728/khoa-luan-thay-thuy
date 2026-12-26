@@ -1,0 +1,65 @@
+{
+  "phase": "E1.2",
+  "graph_id": "hotpotqa_e12_frozen_100q",
+  "graph_sha256": "c00a38180baea69c9382a7e078592c5ebdbb30e565a8d6e05fd93a85669224d1",
+  "graph_stats": {
+    "graph_id": "hotpotqa_e12_frozen_100q",
+    "n_nodes": 5376,
+    "n_edges": 13331,
+    "label_counts": {
+      "object": 3460,
+      "hyper": 1717,
+      "episodic": 199
+    },
+    "relation_counts": {
+      "simple": 1963,
+      "hyper": 5508,
+      "episodic": 5860
+    },
+    "mean_degree": 4.9594,
+    "max_degree": 101,
+    "isolated_nodes": 0,
+    "dropped_embedding_keys": []
+  },
+  "memorize": {
+    "docs": 200,
+    "minutes": 70.25,
+    "docs_per_min": 2.847,
+    "exit_code": 0
+  },
+  "qa": {
+    "n_questions": 100,
+    "n_ok": 100,
+    "n_error": 0,
+    "exact_match": "4/100",
+    "contains_gold": "55/100",
+    "mean_seconds_per_question": 36.0,
+    "max_seconds_per_question": 141.9
+  },
+  "trace_gate": {
+    "n_trace_records": 100,
+    "same_frozen_graph_all_100": true,
+    "field_present_of_100": {
+      "plan_steps": 100,
+      "extracted_entities": 100,
+      "clue_queries": 100,
+      "graph_paths": 100,
+      "retrieved_documents": 100,
+      "synthesis_prompt": 100
+    },
+    "field_nonempty_of_100": {
+      "plan_steps": 100,
+      "extracted_entities": 0,
+      "clue_queries": 0,
+      "graph_paths": 0,
+      "retrieved_documents": 0,
+      "synthesis_prompt": 99
+    },
+    "gate_pass": true,
+    "rule": "Thieu trace 100 cau tren mot do thi dong bang thi E1.2 chua xong, khong chay E1.4. Truong rong hop le (zero_entities/cache hit) phai co field_sources + rinfo ghi ro."
+  },
+  "primary_metric": "contains_gold + cham tay mau bat dong (hand_audit_sample.jsonl)",
+  "judge": "phu, thu tu A, chay rieng sau neu can; E1.1 doi phan quyet 42/300, kappa 0,675",
+  "hand_audit_sample_n": 70,
+  "note": "Khong doi so lieu P2/P3 cu. Diem EM/contains do nhom tu dinh nghia, khong phai diem bai bao."
+}

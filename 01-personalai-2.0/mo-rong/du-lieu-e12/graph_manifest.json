@@ -1,0 +1,48 @@
+{
+  "graph_id": "hotpotqa_e12_frozen_100q",
+  "pool": "200 tai lieu vang cua 100 cau HotpotQA dau (nhu P2)",
+  "pool_qa_first100_sha256": "59a3d390479c55cc522d26b8b1518241f1e3225a23f6a2b5659aaf457b33d05c",
+  "n_questions_pool": 100,
+  "nodes_sha256": "d7798ca3d38683b2602c64edb8e74f963e6cff357bf9f41d5b4c602d438a3199",
+  "edges_sha256": "7d65da540d05644f6877d3f79aba6fd247fad1b0efe0279683333c350ffddea6",
+  "graph_sha256": "c00a38180baea69c9382a7e078592c5ebdbb30e565a8d6e05fd93a85669224d1",
+  "settings_sha256": {
+    "kgconn_params.yaml": "dc029235f7033595c1e016ebcdc60dd1b751c70ba071561fc2c8623e9a9e629a",
+    "kgenv_params.yaml": "954e45795e5acfabff79582e92aeecf2c957bf4e4dd71642ac01837a25c7d874",
+    "kghyperp_params.yaml": "b4d88d33bc887756d3f8444b906b0bcc32824531934af7441c6cf4ef39c2f8af"
+  },
+  "config": {
+    "commit": "82bf3ac",
+    "model": "qwen2.5:7b",
+    "embedding": "multilingual-e5-large",
+    "reasoner": "medium",
+    "plan_enhancement": true,
+    "retriever": "BS+NR",
+    "max_paths": 18,
+    "filter_max_k": 50,
+    "max_clue_queries": 8,
+    "preprocessing": "off",
+    "seed": 42,
+    "temperature": 0.0
+  },
+  "stats": {
+    "graph_id": "hotpotqa_e12_frozen_100q",
+    "n_nodes": 5376,
+    "n_edges": 13331,
+    "label_counts": {
+      "object": 3460,
+      "hyper": 1717,
+      "episodic": 199
+    },
+    "relation_counts": {
+      "simple": 1963,
+      "hyper": 5508,
+      "episodic": 5860
+    },
+    "mean_degree": 4.9594,
+    "max_degree": 101,
+    "isolated_nodes": 0,
+    "dropped_embedding_keys": []
+  },
+  "note": "Hash tren bang dinh/canh da loai vector embedding; moi dieu kien so sanh sau phai dung dung graph_sha256 nay."
+}
