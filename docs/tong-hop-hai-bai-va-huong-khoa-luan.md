@@ -32,13 +32,13 @@ tài liệu: `tom-tat-va-ke-hoach-3-tai-lieu.md`, `kiem-chung/`.
 - P1: Memorize 20/20 tài liệu, 2,319 tài liệu/phút, EM 2/20, độ trễ
   trung bình 16,1 giây/câu. Cấu hình weak + BFS chỉ kiểm chứng đường ống.
 - P2/P3a/P3b, 100 câu, pool 200 tài liệu vàng, đồ thị dựng lại mỗi lượt:
-  contains_gold 53/48/49, judge thô 61/57/59, điểm chấm tay toàn bộ
+  contains_gold 53/47/49, judge thô 61/57/59, điểm chấm tay toàn bộ
   68 câu bất đồng judge-contains_gold là 59/56/57 (thang riêng, khác
   judge hiệu chỉnh ép `None` thành sai 52/53/55), độ trễ trung bình
   34,9/42,5/36,0 giây/câu. Thứ tự ba cấu hình theo điểm chấm tay không
   đổi so với judge thô, khoảng Wilson 95% chồng lấp rộng.
 - Không đo được đóng góp dương của plan enhancement trên tập con này:
-  tắt plan, điểm chấm tay câu bất đồng 59 xuống 56, contains_gold 53 xuống 48,
+  tắt plan, điểm chấm tay câu bất đồng 59 xuống 56, contains_gold 53 xuống 47,
   độ trễ tăng 7,6 giây/câu, `<|NotEnoughtInfo|>` tăng 12 lên 16. Bài báo
   Bảng VI HotpotQA 100 câu: BS+NR plan bật 0,75, plan tắt 0,58,
   BS+WC plan bật 0,73, chỉ tham chiếu quy mô vì chưa xác minh trùng tập

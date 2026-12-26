@@ -35,7 +35,9 @@
 ### Hỏi đáp (QA) và judge
 
 - 100/100 câu, `n_ok` 100, `n_error` 0, `qa/error` 0.
-- EM 3/100 (0,03), contains_gold 48/100 (0,48), LLM Judge cục bộ Qwen2.5 7B
+- EM 3/100 (0,03), contains_gold 47/100 (0,47, đã sửa từ 48/100: câu 59
+  đáp án `None`, đáp án vàng "no" là chuỗi con của "None" nên hàm đo đếm
+  thừa 1 câu; giá trị W&B đã log 0,48 mang cùng lỗi), LLM Judge cục bộ Qwen2.5 7B
   57/100 (acc 0,57, n=100).
 - Độ trễ: trung bình 42,5 giây/câu (`qa/latency_mean_cum` 42,511), tối đa
   132,9 giây (`max_seconds_per_question` trong `summary.json`).
@@ -72,7 +74,7 @@ giá trị cuối ở `summary/qa_contains_gold_rate` 0,48), `qa_judge_acc`,
 | --- | --- | --- |
 | Memorize | 200/200, 68,79 phút, 2,907 tài liệu/phút | 200/200, 86,89 phút, 2,302 tài liệu/phút |
 | EM | 3/100 | 3/100 |
-| contains_gold | 53/100 | 48/100 |
+| contains_gold | 53/100 | 47/100 |
 | Judge cục bộ | 61/100 | 57/100 |
 | Độ trễ trung bình | 34,9 giây/câu | 42,5 giây/câu |
 | Độ trễ tối đa | 138,9 giây | 132,9 giây |
@@ -80,7 +82,7 @@ giá trị cuối ở `summary/qa_contains_gold_rate` 0,48), `qa_judge_acc`,
 | `<|NotEnoughtInfo|>` | 12 | 16 |
 | Tổng hai nhóm | 24/100 | 25/100 |
 
-- Tắt plan enhancement: judge giảm 4 điểm, contains_gold giảm 5 điểm, EM giữ
+- Tắt plan enhancement: judge giảm 4 điểm, contains_gold giảm 6 điểm, EM giữ
   nguyên 3/100, độ trễ trung bình tăng 7,6 giây/câu. Nhóm `None` giảm 3 câu,
   nhóm `<|NotEnoughtInfo|>` tăng 4 câu.
 - Giới hạn giữ nguyên như P2: pool 200 tài liệu vàng không tài liệu gây nhiễu

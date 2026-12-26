@@ -32,16 +32,22 @@ multilingual-e5-large, seed 42, temperature 0.
 
 ## QA 100 câu trên đồ thị đóng băng
 
-- 100/100 câu có kết quả, 0 lỗi. contains_gold 55/100, EM 4/100, latency
+- 100/100 câu có kết quả, 0 lỗi. contains_gold 54/100, EM 4/100, latency
   trung bình 35,995 giây/câu (summary làm tròn 36,0), tối đa 141,9 giây.
   Tính lại độc lập từ qa_results.jsonl và trace_e12.jsonl cho cùng
-  55/100, 4/100, 35,995 giây. W&B: qa/contains_gold_cum 0,55,
-  qa/em_cum 0,04, qa/latency_mean_cum 35,995, qa/error 0.
+  54/100, 4/100, 35,995 giây sau khi sửa lỗi hàm đo ở mục dưới.
+  W&B: qa/contains_gold_cum 0,55 (giá trị đã log, mang cùng lỗi đếm
+  thừa 1 câu), qa/em_cum 0,04, qa/latency_mean_cum 35,995, qa/error 0.
 - So với P2 (contains_gold 53/100, EM 3/100, latency 34,9 giây): đồ thị
   xây lại mỗi lượt nên đây không phải so sánh một biến; không kết luận
-  hơn kém từ chênh 2 câu. Số liệu P2/P3 cũ không đổi.
-- Mẫu chấm tay bất đồng: 70 câu (`du-lieu-e12/hand_audit_sample.jsonl`),
-  hand_verdict chưa chấm. Judge phụ thứ tự A, chưa chạy trong E1.2.
+  hơn kém từ chênh 1 câu. Cùng lỗi hàm đo này dính P3a, contains_gold
+  P3a sửa từ 48 xuống 47; thứ tự P2 > P3b > P3a không đổi.
+- Mẫu chấm tay bất đồng: 70 câu (`du-lieu-e12/hand_audit_sample.jsonl`)
+  đã chấm tay, đúng 50/70. contains_gold trong mẫu 51/70: 1 dương tính
+  giả ở câu 59, đáp án `None` mà đáp án vàng "no" là chuỗi con của
+  "None" nên hàm đo tính nhầm là chứa đáp án; âm tính giả trong mẫu 0.
+  Đây là lỗi hàm đo, contains_gold toàn bộ sửa từ 55/100 xuống 54/100.
+  Judge phụ thứ tự A, chưa chạy trong E1.2.
 
 ## Cổng trace: chưa đạt đầy đủ
 

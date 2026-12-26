@@ -87,7 +87,7 @@ Chi tiết: `ket-qua-p1-kaggle-2026-12-18.md`.
 | --- | --- | --- | --- |
 | Memorize | 200/200, 68,79 phút, 2,907/min | 200/200, 86,89 phút, 2,302/min | 200/200, 70,42 phút, 2,840/min |
 | EM | 3/100 | 3/100 | 2/100 |
-| contains_gold | 53/100 | 48/100 | 49/100 |
+| contains_gold | 53/100 | 47/100 | 49/100 |
 | Judge thô | 61/100 | 57/100 | 59/100 |
 | Judge hiệu chỉnh | 52/100 | 53/100 | 55/100 |
 | Độ trễ trung bình | 34,9 s/câu | 42,5 s/câu | 36,0 s/câu |
@@ -107,7 +107,10 @@ khác bài báo, trong điều kiện đồ thị nhỏ hơn, judge tự chấm 
 
 Nhận định kĩ thuật:
 
-- Tắt plan enhancement: judge hiệu chỉnh 52 lên 53, contains_gold 53 xuống 48,
+- Tắt plan enhancement: judge hiệu chỉnh 52 lên 53, contains_gold 53 xuống 47
+  (P3a đã sửa từ 48 xuống 47: câu 59 đáp án `None`, đáp án vàng "no" là
+  chuỗi con của "None" nên hàm đo đếm thừa 1 câu; thứ tự P2 > P3b > P3a
+  không đổi),
   độ trễ trung bình tăng 7,6 s/câu, `<|NotEnoughtInfo|>` tăng 12 lên 16.
   Không đo được đóng góp dương của plan enhancement trên tập con này, trái
   chiều với mức giảm 17 điểm khi tắt plan trong bài báo.
