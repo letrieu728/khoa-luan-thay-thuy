@@ -111,10 +111,10 @@ hiệu quả, E1.5 reranker, E1.6 mở mẫu chỉ khi có tín hiệu.
 
 | Thứ tự | Việc | GPU giờ ước tính | Nơi chạy | Chi phí Modal ước tính | Cổng dừng |
 | --- | --- | --- | --- | --- | --- |
-| 1 | E1.1 Kiểm chứng judge (đã xong 21/12/2026, metered khoảng 0,13 USD, tín dụng trừ tăng 0,07 USD, billed 0): chấm cặp hai thứ tự đầu ra P2, P3a, P3b, tỉ lệ đổi phán quyết, kappa với chấm tay | 1-2 giờ T4 | Modal T4, một container Ollama Qwen2.5 7B; thay thế Kaggle sau 26/12 hoặc Colab phiên ngắn | 0,8-1,6 USD | Có kappa và tỉ lệ đổi phán quyết; judge không đạt thì thang chính đổi sang contains_gold kèm chấm tay mẫu, dừng mọi kết luận dựa judge |
+| 1 | E1.1 Kiểm chứng judge (đã xong 21/12/2026, metered khoảng 0,13 USD, tín dụng trừ tăng 0,07 USD, billed 0): chấm cặp hai thứ tự đầu ra P2, P3a, P3b, tỉ lệ đổi phán quyết, kappa với chấm tay | 1-2 giờ T4 | Modal T4, một container Ollama Qwen2.5 7B (kế hoạch gốc; thực tế chạy Qwen2.5-7B-Instruct 4-bit NF4 với chat template thay Ollama, thời gian hàm khoảng 2,5 phút; cột GPU giờ và chi phí là ước tính trước khi chạy); thay thế Kaggle sau 26/12 hoặc Colab phiên ngắn | 0,8-1,6 USD | Có kappa và tỉ lệ đổi phán quyết; judge không đạt thì thang chính đổi sang contains_gold kèm chấm tay mẫu, dừng mọi kết luận dựa judge |
 | 2 | E1.2 Đóng băng đồ thị dùng chung, trace đầy đủ kế hoạch, clue-query, đường đi, tài liệu, prompt, thống kê đồ thị P2, P3b | 3-5 giờ, phần lớn CPU và dịch vụ | Kaggle notebook pipeline đã chứng minh; Modal chỉ khi đóng gói một container đạt khói thử | 0 USD trên Kaggle; Modal T4 2,4-4,1 USD nếu chuyển được | Trace đủ cho 100 câu, một đồ thị đóng băng dùng cho mọi điều kiện so sánh; thiếu trace thì không chạy E1.4 |
 | 3 | E1.3 Chuẩn hóa thực thể, chống trùng lặp kiểu EDC, Ditto, ngưỡng gộp là biến thí nghiệm | 2-4 giờ GPU embedding, còn lại CPU | Modal T4 hoặc A10G cho embedding e5 và đối sánh cặp; CPU local cho chặn ứng viên | T4 1,6-3,2 USD | Precision gộp trên mẫu chấm tay tối thiểu 0,9, số đỉnh và cạnh trước sau đo được; dưới ngưỡng thì tăng ngưỡng, không gộp hàng loạt |
-| 4 | E1.4 Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu, cùng đồ thị đóng băng | 2-4 giờ GPU | Kaggle pipeline; thay thế Colab nếu phiên ngắn và checkpoint từng phần | 0 USD trên Kaggle | Paired win/loss, contains_gold, judge đã kiểm chứng, độ trễ, báo cả kết quả âm; chênh trong nhiễu thì không mở mẫu |
+| 4 | E1.4 Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu, cùng đồ thị đóng băng | 2-4 giờ GPU | Kaggle pipeline; thay thế Colab nếu phiên ngắn và checkpoint từng phần | 0 USD trên Kaggle | Paired win/loss, contains_gold, judge phụ thứ tự A kèm chấm tay mẫu bất đồng, độ trễ, báo cả kết quả âm; chênh trong nhiễu thì không mở mẫu |
 | 5 | E1.5 RotatE điểm ưu tiên duyệt hoặc PPR reranker kiểu HippoRAG 2, chọn một theo E1.4 | 3-6 giờ | Modal T4 huấn luyện RotatE hoặc CPU PPR; hỏi đáp đo trên Kaggle | T4 2,4-4,9 USD phần huấn luyện | Recall supporting facts, both@2, both@5 cải thiện trên thí điểm mới chạy hỏi đáp đầy đủ |
 | 6 | E1.6 Mở mẫu đánh giá, pool tài liệu gây nhiễu, báo cáo mở rộng Bài 1 | 6-12 giờ GPU | Kaggle sau đặt lại hạn mức; Modal A10G chỉ khi pipeline một container đã chứng minh | Kaggle 0 USD; Modal A10G 7,9-15,8 USD | Chỉ mở khi E1.4 hoặc E1.5 có tín hiệu ngoài nhiễu n=100 |
 
@@ -161,7 +161,8 @@ tăng đủ bù giá gấp 3,6 lần T4.
    17,833 lên 17,96 USD (tăng khoảng 0,13), tín dụng đã trừ tăng
    16,760 lên 16,83 USD (tăng 0,07), tín dụng còn lại
    30 - 16,83 = 13,17 USD. Chênh metered và tín dụng đã trừ trước
-   E1.1 là 1,073 USD, khớp phần volumes 1,060 USD trừ bằng free
+   E1.1 là 1,073 USD, khớp trong sai số làm tròn 0,001 USD với phần
+   volumes 1,060 USD trừ bằng free
    storage cộng egress 0,012 USD trừ bằng hạn mức egress ở phân rã
    trên; số sau E1.1 làm tròn hai chữ số thập phân nên không cộng
    khớp tuyệt đối. E1.1 chạy trước khi đặt ngân

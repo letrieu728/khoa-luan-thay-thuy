@@ -80,11 +80,16 @@ hiện có đỡ được giả thuyết.
 
 - Giả thuyết: một phần chênh lệch cấu hình hiện tại là nhiễu thang chấm,
   judge tự chấm sai hai chiều 41/68 câu bất đồng.
-- Thước đo: chấm lại đầu ra sẵn có theo cặp hai thứ tự, tỉ lệ đổi phán
-  quyết, Cohen kappa với chấm tay, khoảng Wilson, paired win/loss.
+- Thước đo (kế hoạch gốc): chấm lại đầu ra sẵn có theo cặp hai thứ tự,
+  tỉ lệ đổi phán quyết, Cohen kappa với chấm tay, khoảng Wilson, paired
+  win/loss. Kết quả đã báo: kappa A-B 0,675 giữa hai thứ tự prompt và
+  tỉ lệ đổi phán quyết 42/300; kappa với chấm tay và khoảng Wilson
+  chưa làm.
 - Dữ liệu: đầu ra từng câu P2, P3a, P3b đã có trong repo, không chạy
   lại pipeline.
-- Khả thi: CPU và một phiên Kaggle ngắn, ước tính dưới 2 giờ.
+- Khả thi (kế hoạch gốc): CPU và một phiên Kaggle ngắn, ước tính dưới
+  2 giờ. Thực tế chạy trên Modal T4, Qwen2.5-7B-Instruct 4-bit NF4,
+  thời gian hàm khoảng 2,5 phút.
 - Rủi ro: thấp. Giá trị: bảo vệ mọi kết luận chất lượng, điều kiện trước
   mọi mở rộng khác.
 - Trạng thái: đã xong 21/12/2026, đổi phán quyết 42/300 = 14,0%,
@@ -203,7 +208,7 @@ không đủ bù khởi động lạnh.
 | E1.1 | Kiểm chứng judge: đã xong 21/12/2026 trên Modal T4, đổi phán quyết 42/300 = 14,0%, kappa A-B 0,675, thang chính đổi sang contains_gold kèm chấm tay mẫu bất đồng, judge báo phụ thứ tự A | Python, Qwen2.5 7B 4-bit, dữ liệu từng câu trong repo | Đã chạy, thời gian hàm khoảng 2,5 phút | Đã đạt cổng báo cáo thang chấm; judge không dùng làm thang chính đơn độc |
 | E1.2 | Đóng băng đồ thị dùng chung, trace đầy đủ từng bước, thống kê đồ thị | Neo4j, Qdrant, OpenSearch, MongoDB, Redis, Ollama, W&B | 3-5 giờ | Trace đủ kế hoạch, clue-query, đường đi, tài liệu, prompt cho 100 câu |
 | E1.3 | Chuẩn hóa thực thể và chống trùng lặp, ngưỡng là biến thí nghiệm | Embedding e5, đối sánh cặp, EDC canonicalization, Neo4j | 4-8 giờ | Precision gộp trên mẫu chấm tay tối thiểu 0,9, đồ thị thu nhỏ đo được |
-| E1.4 | Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu | Pipeline PersonalAI, W&B, judge đã kiểm chứng | 2-4 giờ GPU | Paired win/loss và khoảng tin cậy báo đủ hai chiều, kể cả kết quả âm |
+| E1.4 | Hỏi đáp đồ thị gốc so đồ thị đã chuẩn hóa, cùng 100 câu | Pipeline PersonalAI, W&B, judge phụ thứ tự A kèm contains_gold và chấm tay mẫu bất đồng | 2-4 giờ GPU | Paired win/loss và khoảng tin cậy báo đủ hai chiều, kể cả kết quả âm |
 | E1.5 | RotatE làm điểm ưu tiên duyệt hoặc PPR reranker, chọn một | PyTorch, RotatE hoặc Personalized PageRank, FAISS | 3-6 giờ | Recall supporting facts cải thiện trên mẫu thí điểm mới mở hỏi đáp đầy đủ |
 | E1.6 | Mở mẫu đánh giá và pool tài liệu gây nhiễu, báo cáo mở rộng | Kaggle T4 x2, HotpotQA, W&B | 6-12 giờ GPU | Chỉ mở khi E1.4 hoặc E1.5 có tín hiệu ngoài nhiễu |
 
