@@ -82,7 +82,7 @@ tài liệu: `tom-tat-va-ke-hoach-3-tai-lieu.md`, `kiem-chung/`.
   answered, câu thứ tự thời gian gần như 0. Huấn luyện định dạng hành
   động ở TKG-Thinker sửa được answered và tăng +40 câu ở giai đoạn SFT.
 - Thang chấm và harness quyết định kết luận ở quy mô nhỏ. Judge tự chấm
-  PersonalAI có 23 dương tính giả và 18 âm tính giả trong 68 câu bất
+  PersonalAI có 23 dương tính giả và 18 âm tính giả trong 67 câu bất
   đồng. Harness TKG-Thinker sai cho 0/200, sửa harness cho 0,470 trên
   cùng adapter. Mọi so sánh ở quy mô này cần dữ liệu từng câu, đầu ra
   thô và khoảng tin cậy kèm theo.

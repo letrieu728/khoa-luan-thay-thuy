@@ -4,7 +4,7 @@
 
 - Version 2, chạy 8.249,9 giây. Memorize 200/200, 68,79 phút, 2,907 tài liệu/phút.
 - QA 100/100, n_error 0. EM 3/100, contains_gold 52/100 (sửa từ 53/100, câu 33 đáp án
-`<|NotEnoughtInfo|>` bị hàm đo đếm thừa), LLM Judge cục bộ Qwen2.5 7B 61/100.
+  `<|NotEnoughtInfo|>` bị hàm đo đếm thừa), LLM Judge cục bộ Qwen2.5 7B 61/100.
 - Độ trễ trung bình 34,9 giây/câu, tối đa 138,9 giây. W&B run `36zg8fis` (`P2-BS-NR-plan-on`).
 - Cấu hình: pool 200 tài liệu vàng, medium reasoner, plan enhancement bật, BS+NR, max_paths 18, filter max_k 50, clue-query tối đa 8, tiền xử lý tắt.
 

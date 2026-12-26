@@ -8,8 +8,8 @@ là ước tính.
 
 Số mốc đã đo, dùng làm căn cứ chọn hướng:
 
-- PersonalAI 2.0, 100 câu HotpotQA, pool 200 tài liệu vàng: judge hiệu
-  chỉnh P2 59, P3a 56, P3b 57; contains_gold 52/47/49; 24-27/100 câu
+- PersonalAI 2.0, 100 câu HotpotQA, pool 200 tài liệu vàng: điểm chấm
+  tay câu bất đồng P2 59, P3a 56, P3b 57; contains_gold 52/47/49; 24-27/100 câu
   không sinh đáp án nội dung; judge tự chấm sai 23 dương tính giả và 18
   âm tính giả trong 67 câu bất đồng; baseline TF-IDF recall@5 0,975.
 - TKG-Thinker, 200 câu MULTITQ: mô hình nền Hits@1 0,270, SFT harness sửa

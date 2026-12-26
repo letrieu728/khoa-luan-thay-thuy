@@ -59,8 +59,9 @@ multilingual-e5-large, seed 42, temperature 0.
   chứa đáp án; âm tính giả trong mẫu 0. Nhãn contains_gold trong
   hand_audit_sample.jsonl đã sửa theo hàm đo loại đáp án `None`, rỗng và
   `<|NotEnoughtInfo|>` (49/70 true); `hand_verdict` từng câu vẫn là null
-  vì phán quyết tay từng câu không nằm trong gói kết quả, chỉ có số tổng
-  49/70 ở báo cáo này. contains_gold toàn bộ sửa từ 55/100 xuống 53/100.
+  và bảng phán quyết tay từng câu không còn trong gói kết quả local lẫn
+  repo, chỉ còn số tổng 49/70 ở báo cáo này, không đối chiếu lại được
+  từng câu từ repo. contains_gold toàn bộ sửa từ 55/100 xuống 53/100.
   Judge phụ thứ tự A, chưa chạy trong E1.2.
 - Đỉnh episodic 199 so với Memorize 200/200: đếm từ nodes.jsonl trong gói
   Output local được 199 đỉnh episodic với 199 tiêu đề và 199 str_id duy
@@ -77,14 +78,14 @@ trường có mặt. Kiểm chứng nội dung cho thấy cổng chưa đạt đ
 
 - trace_e12.jsonl đủ 100 bản ghi, graph_sha256 khớp cả 100/100, 6 trường
   có mặt 100/100 kèm field_sources, raw_trace có ở 100/100.
-- Trường không rỗng: plan_steps 100/100, synthesis_prompt 99/100. Trường
-  `trace_fields_present` trong qa_results.jsonl và hand_audit_sample.jsonl
-  thực chất ghi trường không rỗng, khớp bảng field_nonempty_of_100 của
-  summary, không phải field_present_of_100 (6 trường đều 100); định nghĩa
-  này cũng ghi trong summary.json. (câu 27
+- Trường không rỗng: plan_steps 100/100, synthesis_prompt 99/100 (câu 27
   status not_supported_lang, 0 lời gọi LLM, đáp án None, rinfo ghi rõ),
   nhưng extracted_entities 0/100, clue_queries 0/100, graph_paths 0/100,
-  retrieved_documents 0/100.
+  retrieved_documents 0/100. Trường `trace_fields_present` trong
+  qa_results.jsonl và hand_audit_sample.jsonl thực chất ghi trường không
+  rỗng, khớp bảng field_nonempty_of_100 của summary, không phải
+  field_present_of_100 (6 trường đều 100); định nghĩa này cũng ghi trong
+  summary.json.
 - Nguyên nhân: hàm trích tìm module theo tên dự đoán
   (entities_extractor, get_cluequeries, knowledge_retriever) trong khi cây
   trace thật dùng prepare_searchqueries (99/100 câu) và traverse_kg
