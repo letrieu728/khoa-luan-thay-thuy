@@ -20,9 +20,12 @@ Khác lượt gốc: chat template và 4-bit thay Ollama, ghi rõ khi so.
 - Thang chính từ E1.4: contains_gold kèm chấm tay mẫu, judge báo phụ
   kèm thứ tự prompt cố định A.
 - Chấm tay trước: 67 ca judge và contains_gold bất đồng, judge đúng
-  26/67 = 38,8%. Đếm lại từ `du-lieu/` của P2, P3a, P3b
-  (`qa_results.jsonl`, `judge_results.jsonl`): hàm contains_gold thô cho
-  69 ca, loại câu 59 P3a đáp án `None` còn 68 ca như số cũ, loại tiếp câu
+  26/67 = 38,8%. Đếm lại từ `../du-lieu/` của P2, P3a, P3b
+  (`qa_results.jsonl`, `judge_results.jsonl`): contains_gold chuẩn hóa hạ
+  chữ thường, bỏ dấu câu, gộp khoảng trắng rồi kiểm tra chuỗi con cho
+  69 ca (chỉ hạ chữ thường, không bỏ dấu câu, cho 70 ca vì câu 54 P3b
+  khác một dấu phẩy trước "and"), loại câu 59 P3a đáp án `None` còn
+  68 ca như số cũ, loại tiếp câu
   33 P2 đáp án `<|NotEnoughtInfo|>` còn 67 ca; cả hai câu judge chấm WRONG
   và đáp án thật đều sai. Kappa A-B và tỉ lệ đổi phán quyết không dùng nhãn
   contains_gold nên không đổi. Bảng phán quyết tay từng câu của 67 ca này
@@ -30,7 +33,7 @@ Khác lượt gốc: chat template và 4-bit thay Ollama, ghi rõ khi so.
   giả, 18 âm tính giả và điểm chấm tay toàn lượt 59/56/57 ở báo cáo Bài 1
   mục 13.2, không đối chiếu lại được từng câu từ repo; tập bất đồng vẫn
   đếm lại được từ `qa_results.jsonl` và `judge_results.jsonl` trong
-  `du-lieu/`.
+  `../du-lieu/`.
 
 Chi phí Modal: metered cost tháng 12 từ 17,83 lên 17,96 USD sau hai
 phiên E1.1 (tăng khoảng 0,13 USD), tín dụng đã trừ tăng từ 16,76 lên

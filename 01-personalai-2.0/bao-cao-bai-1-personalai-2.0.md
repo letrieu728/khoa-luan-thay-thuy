@@ -267,7 +267,10 @@ thiếu thành phần câu hỏi yêu cầu, tính sai.
 
 Đếm lại từ `du-lieu/p2-plan-on-bs-nr/`, `du-lieu/p3a-plan-off-bs-nr/`,
 `du-lieu/p3b-plan-on-bs-wc/` (`qa_results.jsonl` và `judge_results.jsonl`):
-hàm contains_gold thô cho 69 ca bất đồng (28/23/18); bảng cũ ghi 68 vì
+contains_gold chuẩn hóa hạ chữ thường, bỏ dấu câu, gộp khoảng trắng rồi
+kiểm tra chuỗi con cho 69 ca bất đồng (28/23/18; chỉ hạ chữ thường, không
+bỏ dấu câu, cho 70 ca vì câu 54 P3b khác một dấu phẩy trước "and"); bảng
+cũ ghi 68 vì
 câu 59 của P3a đáp án `None` đã bị loại; loại tiếp câu 33 của P2 đáp án
 `<|NotEnoughtInfo|>` (đáp án vàng "no" là chuỗi con của token) còn 67 ca
 (27/22/18). Ở cả hai câu judge đều chấm WRONG và đáp án thật đều sai, nên
