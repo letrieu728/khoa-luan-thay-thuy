@@ -25,7 +25,12 @@ Khác lượt gốc: chat template và 4-bit thay Ollama, ghi rõ khi so.
   69 ca, loại câu 59 P3a đáp án `None` còn 68 ca như số cũ, loại tiếp câu
   33 P2 đáp án `<|NotEnoughtInfo|>` còn 67 ca; cả hai câu judge chấm WRONG
   và đáp án thật đều sai. Kappa A-B và tỉ lệ đổi phán quyết không dùng nhãn
-  contains_gold nên không đổi.
+  contains_gold nên không đổi. Bảng phán quyết tay từng câu của 67 ca này
+  không còn trong bản local lẫn repo, chỉ còn số tổng 26/67, 23 dương tính
+  giả, 18 âm tính giả và điểm chấm tay toàn lượt 59/56/57 ở báo cáo Bài 1
+  mục 13.2, không đối chiếu lại được từng câu từ repo; tập bất đồng vẫn
+  đếm lại được từ `qa_results.jsonl` và `judge_results.jsonl` trong
+  `du-lieu/`.
 
 Chi phí Modal: metered cost tháng 12 từ 17,83 lên 17,96 USD sau hai
 phiên E1.1 (tăng khoảng 0,13 USD), tín dụng đã trừ tăng từ 16,76 lên

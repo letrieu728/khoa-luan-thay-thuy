@@ -282,6 +282,10 @@ chấm CORRECT và đáp án một phần. Âm tính giả gồm đáp án đún
 thành sai ở các mục trước (P2 52, P3a 53, P3b 55, P3b cao nhất). Thứ
 tự ba cấu hình theo điểm chấm tay là P2 59, P3b 57, P3a 56, không đổi
 so với judge thô 61/57/59, khác thứ tự của thang ép `None`.
+Bảng phán quyết tay từng câu của 67 ca bất đồng không còn trong bản
+local lẫn repo, chỉ còn số tổng ở bảng trên, không đối chiếu lại được
+từng câu từ repo; tập bất đồng vẫn đếm lại được từ `qa_results.jsonl`
+và `judge_results.jsonl` trong `du-lieu/`.
 
 ### 13.3 Baseline truy hồi thường TF-IDF
 
