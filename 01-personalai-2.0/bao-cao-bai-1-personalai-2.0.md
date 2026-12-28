@@ -38,12 +38,13 @@ xuất trực tiếp từ W&B, không vẽ lại từ số tổng hợp.
 Chấm điểm ba thang:
 
 - EM: đáp án khớp nguyên văn đáp án vàng sau khi chuẩn hóa cả đáp án và
-  đáp án vàng bằng cùng một hàm: NFKD, hạ chữ thường, thay ký tự không
-  phải chữ hoặc số bằng khoảng trắng, gộp khoảng trắng, bỏ `a`/`an`/`the`.
-  Thang tự định nghĩa.
+  đáp án vàng bằng cùng một hàm: NFKD, hạ chữ thường, thay ký tự ngoài
+  `a-z`, `0-9` và khoảng trắng bằng khoảng trắng, gộp khoảng trắng, bỏ
+  `a`/`an`/`the`. Thang tự định nghĩa.
 - contains_gold: đáp án chứa đáp án vàng sau khi chuẩn hóa cả đáp án và
-  đáp án vàng bằng cùng hàm trên; đáp án `None` và `<|NotEnoughtInfo|>`
-  tính sai. Thang tự định nghĩa.
+  đáp án vàng bằng cùng hàm trên, với điều kiện đáp án vàng sau chuẩn hóa
+  không rỗng; đáp án `None` và `<|NotEnoughtInfo|>` tính sai. Thang tự
+  định nghĩa.
 - LLM Judge cục bộ: Qwen2.5 7B qua Ollama chấm CORRECT/WRONG. Judge hiệu chỉnh
   tính `None` và `<|NotEnoughtInfo|>` là sai, vì judge thô chấm CORRECT cho
   đáp án rỗng ở P2 9/12 câu `None`, P3a 4/9, P3b 4/11.
@@ -272,9 +273,12 @@ thiếu thành phần câu hỏi yêu cầu, tính sai.
 
 Đếm lại từ `du-lieu/p2-plan-on-bs-nr/`, `du-lieu/p3a-plan-off-bs-nr/`,
 `du-lieu/p3b-plan-on-bs-wc/` (`qa_results.jsonl` và `judge_results.jsonl`):
-contains_gold chuẩn hóa cả đáp án và đáp án vàng (hạ chữ thường, bỏ dấu
-câu, gộp khoảng trắng) rồi kiểm tra chuỗi con cho 69 ca bất đồng (28/23/18; chỉ hạ chữ thường, không
-bỏ dấu câu, cho 70 ca vì câu 54 P3b khác một dấu phẩy trước "and");
+contains_gold chuẩn hóa cả đáp án và đáp án vàng bằng hàm đầy đủ ở đầu
+bài (NFKD, hạ chữ thường, thay ký tự ngoài `a-z`, `0-9` và khoảng trắng
+bằng khoảng trắng, gộp khoảng trắng, bỏ `a`/`an`/`the`; đáp án vàng sau
+chuẩn hóa phải không rỗng) rồi kiểm tra chuỗi con cho 69 ca bất đồng
+(28/23/18; chỉ hạ chữ thường, không bỏ dấu câu, cho 70 ca vì câu 54 P3b
+khác một dấu phẩy trước "and");
 bảng cũ ghi 68 vì câu 59 của P3a đáp án `None` đã bị loại; loại tiếp
 câu 33 của P2 đáp án
 `<|NotEnoughtInfo|>` (đáp án vàng "no" là chuỗi con của token) còn 67 ca

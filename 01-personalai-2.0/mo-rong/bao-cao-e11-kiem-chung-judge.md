@@ -21,8 +21,11 @@ Khác lượt gốc: chat template và 4-bit thay Ollama, ghi rõ khi so.
   kèm thứ tự prompt cố định A.
 - Chấm tay trước: 67 ca judge và contains_gold bất đồng, judge đúng
   26/67 = 38,8%. Đếm lại từ `../du-lieu/` của P2, P3a, P3b
-  (`qa_results.jsonl`, `judge_results.jsonl`): contains_gold chuẩn hóa hạ
-  chữ thường, bỏ dấu câu, gộp khoảng trắng rồi kiểm tra chuỗi con cho
+  (`qa_results.jsonl`, `judge_results.jsonl`): contains_gold chuẩn hóa cả
+  đáp án và đáp án vàng bằng hàm đầy đủ ở đầu báo cáo Bài 1 (NFKD, hạ chữ
+  thường, thay ký tự ngoài `a-z`, `0-9` và khoảng trắng bằng khoảng trắng,
+  gộp khoảng trắng, bỏ `a`/`an`/`the`; đáp án vàng sau chuẩn hóa phải
+  không rỗng) rồi kiểm tra chuỗi con cho
   69 ca (chỉ hạ chữ thường, không bỏ dấu câu, cho 70 ca vì câu 54 P3b
   khác một dấu phẩy trước "and"), loại câu 59 P3a đáp án `None` còn
   68 ca như số cũ, loại tiếp câu
