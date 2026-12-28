@@ -40,7 +40,10 @@ Chấm điểm ba thang:
 - EM: đáp án khớp nguyên văn đáp án vàng sau khi chuẩn hóa cả đáp án và
   đáp án vàng bằng cùng một hàm: NFKD, hạ chữ thường, thay ký tự ngoài
   `a-z`, `0-9` và khoảng trắng bằng khoảng trắng, gộp khoảng trắng, bỏ
-  `a`/`an`/`the`. Thang tự định nghĩa.
+  `a`/`an`/`the`. Code so hai chuỗi sau chuẩn hóa bằng nhau, không kèm
+  điều kiện không rỗng, nên cả hai cùng rỗng sau chuẩn hóa cũng tính
+  khớp; trong 300 câu P2, P3a, P3b không câu nào rơi vào trường hợp
+  này. Thang tự định nghĩa.
 - contains_gold: đáp án chứa đáp án vàng sau khi chuẩn hóa cả đáp án và
   đáp án vàng bằng cùng hàm trên, với điều kiện đáp án vàng sau chuẩn hóa
   không rỗng; đáp án `None` và `<|NotEnoughtInfo|>` tính sai. Thang tự
