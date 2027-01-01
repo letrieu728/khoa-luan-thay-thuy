@@ -1,0 +1,1257 @@
+{
+  "n_clusters_input": 95,
+  "clusters_applied": 95,
+  "clusters_skipped_lt2_found": 0,
+  "member_names_input": 196,
+  "member_names_found": 196,
+  "member_names_missing": [],
+  "nodes_merged_away": 101,
+  "edges_rewired": 228,
+  "self_loops_dropped": 1,
+  "duplicate_edges_dropped": 68,
+  "per_cluster": [
+    {
+      "canonical_name": "published",
+      "canonical_used": "published",
+      "found": [
+        "published",
+        "published by",
+        "published on",
+        "published in"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "appeared",
+      "canonical_used": "appeared",
+      "found": [
+        "appeared",
+        "appeared on",
+        "appeared in"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "multinational",
+      "canonical_used": "multinational",
+      "found": [
+        "multinational",
+        "multinational corporation",
+        "multinational company"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "drama romantic comedy",
+      "canonical_used": "drama romantic comedy",
+      "found": [
+        "drama romantic comedy",
+        "romantic comedy-drama",
+        "romantic comedy-drama film"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "halliburton company",
+      "canonical_used": "halliburton company",
+      "found": [
+        "halliburton",
+        "halliburton company",
+        "the halliburton company"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "washington, d.c.",
+      "canonical_used": "washington, d.c.",
+      "found": [
+        "washington, d.c",
+        "washington, d.c."
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "executed",
+      "canonical_used": "executed",
+      "found": [
+        "executed",
+        "executed by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "apple",
+      "canonical_used": "apple",
+      "found": [
+        "apple inc",
+        "apple"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "vocals, guitar",
+      "canonical_used": "vocals, guitar",
+      "found": [
+        "vocals, guitar",
+        "guitars, vocals"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "uefa champions league 1999",
+      "canonical_used": "uefa champions league 1999",
+      "found": [
+        "uefa champions league 1999",
+        "1999 uefa champions league"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "these boots are made for walkin",
+      "canonical_used": "these boots are made for walkin",
+      "found": [
+        "these boots are made for walkin",
+        "\"these boots are made for walkin\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "united states billboard hot 100",
+      "canonical_used": "united states billboard hot 100",
+      "found": [
+        "united states billboard hot 100",
+        "united states \"billboard\" hot 100"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "valley of the free hork-bajir",
+      "canonical_used": "valley of the free hork-bajir",
+      "found": [
+        "the valley of the free hork-bajir",
+        "valley of the free hork-bajir"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "species",
+      "canonical_used": "species",
+      "found": [
+        "species",
+        "species of"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "story",
+      "canonical_used": "story",
+      "found": [
+        "story",
+        "story by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "hork-bajir",
+      "canonical_used": "hork-bajir",
+      "found": [
+        "a hork-bajir",
+        "hork-bajir"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "attract flies",
+      "canonical_used": "attract flies",
+      "found": [
+        "attracts flies",
+        "attract flies"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "born",
+      "canonical_used": "born",
+      "found": [
+        "born",
+        "born in"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "operated",
+      "canonical_used": "operated",
+      "found": [
+        "operated",
+        "operated by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "40 million records",
+      "canonical_used": "40 million records",
+      "found": [
+        "40 million records worldwide",
+        "40 million records"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "melbourne, australia",
+      "canonical_used": "melbourne, australia",
+      "found": [
+        "melbourne, australia",
+        "melbourne"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "inspired by",
+      "canonical_used": "inspired by",
+      "found": [
+        "inspired by",
+        "inspired"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "\"here & now\"",
+      "canonical_used": "\"here & now\"",
+      "found": [
+        "here & now",
+        "\"here & now\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "\"aurora gory alice\"",
+      "canonical_used": "\"aurora gory alice\"",
+      "found": [
+        "aurora gory alice",
+        "\"aurora gory alice\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "18th-century",
+      "canonical_used": "18th-century",
+      "found": [
+        "18th-century",
+        "18th century"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "over 60 million",
+      "canonical_used": "over 60 million",
+      "found": [
+        "over 60 million people",
+        "over 60 million"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "directed",
+      "canonical_used": "directed",
+      "found": [
+        "directed",
+        "directed by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "upper manhattan",
+      "canonical_used": "upper manhattan",
+      "found": [
+        "upper manhattan",
+        "upper manhattan, new york city"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "gordon setter",
+      "canonical_used": "gordon setter",
+      "found": [
+        "gordon setter",
+        "gordon setters"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "irish setter",
+      "canonical_used": "irish setter",
+      "found": [
+        "irish setter",
+        "irish setters"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "included",
+      "canonical_used": "included",
+      "found": [
+        "included",
+        "included in"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "subsidiary",
+      "canonical_used": "subsidiary",
+      "found": [
+        "subsidiary of",
+        "subsidiary"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "main character",
+      "canonical_used": "main character",
+      "found": [
+        "main characters",
+        "main character"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "battle of adwa",
+      "canonical_used": "battle of adwa",
+      "found": [
+        "battle of adwa",
+        "the battle of adwa"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "north berwick west links golf course",
+      "canonical_used": "north berwick west links golf course",
+      "found": [
+        "north berwick west links golf course (east)",
+        "north berwick west links golf course"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "17th century",
+      "canonical_used": "17th century",
+      "found": [
+        "17th century",
+        "17th-century"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "east lothian",
+      "canonical_used": "east lothian",
+      "found": [
+        "east lothian, scotland",
+        "east lothian"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "the teddy bears",
+      "canonical_used": "the teddy bears",
+      "found": [
+        "the teddy bears",
+        "teddy bears"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "recorded",
+      "canonical_used": "recorded",
+      "found": [
+        "recorded by",
+        "recorded"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "based on",
+      "canonical_used": "based on",
+      "found": [
+        "based on",
+        "based"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "chairman",
+      "canonical_used": "chairman",
+      "found": [
+        "chairman of the",
+        "chairman"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "flowering plants",
+      "canonical_used": "flowering plants",
+      "found": [
+        "flowering plant",
+        "flowering plants"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "hypermarket chain",
+      "canonical_used": "hypermarket chain",
+      "found": [
+        "hypermarket chain",
+        "hypermarket chains"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "americas",
+      "canonical_used": "americas",
+      "found": [
+        "americas",
+        "the americas"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "produced",
+      "canonical_used": "produced",
+      "found": [
+        "produced by",
+        "produced"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "carrefour s.a.",
+      "canonical_used": "carrefour s.a.",
+      "found": [
+        "carrefour s.a",
+        "carrefour s.a."
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "3",
+      "canonical_used": "3",
+      "found": [
+        "3%",
+        "3"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "indianapolis",
+      "canonical_used": "indianapolis",
+      "found": [
+        "indianapolis, indiana",
+        "indianapolis"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "1951-1976",
+      "canonical_used": "1951-1976",
+      "found": [
+        "1951-1976",
+        "1951 to 1976"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "1961-1975",
+      "canonical_used": "1961-1975",
+      "found": [
+        "1961-1975",
+        "1961 to 1975"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "new york city",
+      "canonical_used": "new york city",
+      "found": [
+        "new york city",
+        "new york"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "highest first-week sales figures",
+      "canonical_used": "highest first-week sales figures",
+      "found": [
+        "highest first-week sales figures (us)",
+        "highest first-week sales figures"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "westminster school",
+      "canonical_used": "westminster school",
+      "found": [
+        "westminster school",
+        "westminster school in london"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "director",
+      "canonical_used": "director",
+      "found": [
+        "director",
+        "director of"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "released",
+      "canonical_used": "released",
+      "found": [
+        "released",
+        "released by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "longest running drifting series",
+      "canonical_used": "longest running drifting series",
+      "found": [
+        "longest running drifting series in the world",
+        "longest running drifting series"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "played",
+      "canonical_used": "played",
+      "found": [
+        "played",
+        "played for"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "composed",
+      "canonical_used": "composed",
+      "found": [
+        "composed",
+        "composed by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "lincolnshire",
+      "canonical_used": "lincolnshire",
+      "found": [
+        "lincolnshire, england",
+        "lincolnshire"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "formed",
+      "canonical_used": "formed",
+      "found": [
+        "formed",
+        "formed by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "national basketball association",
+      "canonical_used": "national basketball association",
+      "found": [
+        "national basketball association (nba)",
+        "national basketball association"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "consists",
+      "canonical_used": "consists",
+      "found": [
+        "consists",
+        "consists of"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "member",
+      "canonical_used": "member",
+      "found": [
+        "member",
+        "member of"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "what are little boys made of?",
+      "canonical_used": "what are little boys made of?",
+      "found": [
+        "what are little boys made of?",
+        "\"what are little boys made of?\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "\"what are little girls made of?\"",
+      "canonical_used": "\"what are little girls made of?\"",
+      "found": [
+        "what are little girls made of?",
+        "\"what are little girls made of?\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "black comedy",
+      "canonical_used": "black comedy",
+      "found": [
+        "black comedy",
+        "black comedy film"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "yeah!",
+      "canonical_used": "yeah!",
+      "found": [
+        "yeah",
+        "yeah!"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "series",
+      "canonical_used": "series",
+      "found": [
+        "series",
+        "the \"\" series"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "tv series",
+      "canonical_used": "tv series",
+      "found": [
+        "tv series",
+        "television series"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "media attention for sports",
+      "canonical_used": "media attention for sports",
+      "found": [
+        "media attention for sports",
+        "media attention for sports fans"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "2004 tv sony pictures movie \"suburban madness",
+      "canonical_used": "2004 tv sony pictures movie \"suburban madness",
+      "found": [
+        "2004 tv sony pictures movie \"suburban madness",
+        "2004 tv sony pictures movie \"suburban madness\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "south of st augustine",
+      "canonical_used": "south of st augustine",
+      "found": [
+        "south of st. augustine",
+        "south of st augustine"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "the london gazette",
+      "canonical_used": "the london gazette",
+      "found": [
+        "the london gazette",
+        "\"the london gazette\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "opened",
+      "canonical_used": "opened",
+      "found": [
+        "opened",
+        "opened by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "draft",
+      "canonical_used": "draft",
+      "found": [
+        "the draft",
+        "draft"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "mondelez international",
+      "canonical_used": "mondelez international",
+      "found": [
+        "mondelez international",
+        "mondelez international, inc."
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "handi-snack",
+      "canonical_used": "handi-snack",
+      "found": [
+        "handi-snacks",
+        "handi-snack"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "donald trump jr",
+      "canonical_used": "donald trump jr",
+      "found": [
+        "donald trump jr",
+        "donald trump jr."
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "nina",
+      "canonical_used": "nina",
+      "found": [
+        "nina",
+        "\"nina\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "crime and punishment",
+      "canonical_used": "crime and punishment",
+      "found": [
+        "crime and punishment",
+        "\"crime and punishment\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "\"mrs. bixby and the colonel's coat\"",
+      "canonical_used": "\"mrs. bixby and the colonel's coat\"",
+      "found": [
+        "mrs. bixby and the colonel's coat",
+        "\"mrs. bixby and the colonel's coat\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "why is there air?",
+      "canonical_used": "why is there air?",
+      "found": [
+        "why is there air?",
+        "\"why is there air?\""
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "london review of books",
+      "canonical_used": "london review of books",
+      "found": [
+        "london review of books",
+        "the london review of books"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "high-end shopping destination",
+      "canonical_used": "high-end shopping destination",
+      "found": [
+        "high-end shopping destinations",
+        "high-end shopping destination"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "tysons corner",
+      "canonical_used": "tysons corner",
+      "found": [
+        "tysons corner center",
+        "tysons corner"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "viglen ltd",
+      "canonical_used": "viglen ltd",
+      "found": [
+        "viglen",
+        "viglen ltd"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "data/voice communications equipment",
+      "canonical_used": "data/voice communications equipment",
+      "found": [
+        "data/voice communications equipment",
+        "data/voice communications equipment and services"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "liaoning province",
+      "canonical_used": "liaoning province",
+      "found": [
+        "liaoning province, people's republic of china",
+        "liaoning province"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "film",
+      "canonical_used": "film",
+      "found": [
+        "film",
+        "the film"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "founded",
+      "canonical_used": "founded",
+      "found": [
+        "founded",
+        "founded by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "stars",
+      "canonical_used": "stars",
+      "found": [
+        "stars",
+        "stars in"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "red eye grill",
+      "canonical_used": "red eye grill",
+      "found": [
+        "red eye grill",
+        "the red eye grill"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "designed",
+      "canonical_used": "designed",
+      "found": [
+        "designed",
+        "designed by"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "located",
+      "canonical_used": "located",
+      "found": [
+        "located",
+        "located in"
+      ],
+      "applied": true
+    },
+    {
+      "canonical_name": "best known for",
+      "canonical_used": "best known for",
+      "found": [
+        "best known",
+        "best known for"
+      ],
+      "applied": true
+    }
+  ],
+  "nodes_before": 5376,
+  "edges_before": 13331,
+  "nodes_after": 5275,
+  "edges_after": 13262,
+  "member_name_match_rate": 1.0,
+  "cache_clear": {
+    "mongo_before": {
+      "personalaikvdb": {
+        "medreasn_cquerygen_main_stage_cache": 159,
+        "qa_mixture_t_retriever_cache": 498,
+        "medreasn_entextr_agent_task_cache": 161,
+        "qa_kretriever_stage_cache": 498,
+        "qa_pipeline_cache": 87,
+        "medreasn_answcls_agent_task_cache": 160,
+        "qa_naive_t_filter_cache": 498,
+        "medreasn_casumm_agent_task_cache": 159,
+        "medreasn_cagen_agent_task_cache": 481,
+        "medreasn_entextr_main_stage_cache": 161,
+        "qa_naive_t_retriever_cache": 498,
+        "medreasn_answgen_main_stage_cache": 160,
+        "qa_mediumreasoner_cache": 87,
+        "medreasn_planenh_agent_task_cache": 89,
+        "mem_agent_tripletextr_task_cache": 198,
+        "medreasn_planinit_agent_task_cache": 99,
+        "medreasn_cqgen_agent_task_cache": 500,
+        "mem_agent_thesisextr_task_cache": 199,
+        "medreasn_cagen_main_stage_cache": 481,
+        "qa_beamsearch_t_retriever_cache": 1109,
+        "medreasn_canswgen_agent_task_cache": 71,
+        "answers_aggregation_main_stage_cache": 87,
+        "medreasn_e2nmatcher_main_stage_cache": 336,
+        "query_preprocessing_main_stage_cache": 100,
+        "medreasn_cquerysumm_main_stage_cache": 159,
+        "medreasn_planenh_main_stage_cache": 188,
+        "medreasn_sanswgen_agent_task_cache": 16,
+        "medreasn_searchscls_agent_task_cache": 89
+      }
+    },
+    "mongo_deleted": {
+      "personalaikvdb.medreasn_cquerygen_main_stage_cache": 159,
+      "personalaikvdb.qa_mixture_t_retriever_cache": 498,
+      "personalaikvdb.medreasn_entextr_agent_task_cache": 161,
+      "personalaikvdb.qa_kretriever_stage_cache": 498,
+      "personalaikvdb.qa_pipeline_cache": 87,
+      "personalaikvdb.medreasn_answcls_agent_task_cache": 160,
+      "personalaikvdb.qa_naive_t_filter_cache": 498,
+      "personalaikvdb.medreasn_casumm_agent_task_cache": 159,
+      "personalaikvdb.medreasn_cagen_agent_task_cache": 481,
+      "personalaikvdb.medreasn_entextr_main_stage_cache": 161,
+      "personalaikvdb.qa_naive_t_retriever_cache": 498,
+      "personalaikvdb.medreasn_answgen_main_stage_cache": 160,
+      "personalaikvdb.qa_mediumreasoner_cache": 87,
+      "personalaikvdb.medreasn_planenh_agent_task_cache": 89,
+      "personalaikvdb.mem_agent_tripletextr_task_cache": 198,
+      "personalaikvdb.medreasn_planinit_agent_task_cache": 99,
+      "personalaikvdb.medreasn_cqgen_agent_task_cache": 500,
+      "personalaikvdb.mem_agent_thesisextr_task_cache": 199,
+      "personalaikvdb.medreasn_cagen_main_stage_cache": 481,
+      "personalaikvdb.qa_beamsearch_t_retriever_cache": 1109,
+      "personalaikvdb.medreasn_canswgen_agent_task_cache": 71,
+      "personalaikvdb.answers_aggregation_main_stage_cache": 87,
+      "personalaikvdb.medreasn_e2nmatcher_main_stage_cache": 336,
+      "personalaikvdb.query_preprocessing_main_stage_cache": 100,
+      "personalaikvdb.medreasn_cquerysumm_main_stage_cache": 159,
+      "personalaikvdb.medreasn_planenh_main_stage_cache": 188,
+      "personalaikvdb.medreasn_sanswgen_agent_task_cache": 16,
+      "personalaikvdb.medreasn_searchscls_agent_task_cache": 89
+    },
+    "mongo_after": {
+      "personalaikvdb": {
+        "medreasn_cquerygen_main_stage_cache": 0,
+        "qa_mixture_t_retriever_cache": 0,
+        "medreasn_entextr_agent_task_cache": 0,
+        "qa_kretriever_stage_cache": 0,
+        "qa_pipeline_cache": 0,
+        "medreasn_answcls_agent_task_cache": 0,
+        "qa_naive_t_filter_cache": 0,
+        "medreasn_casumm_agent_task_cache": 0,
+        "medreasn_cagen_agent_task_cache": 0,
+        "medreasn_entextr_main_stage_cache": 0,
+        "qa_naive_t_retriever_cache": 0,
+        "medreasn_answgen_main_stage_cache": 0,
+        "qa_mediumreasoner_cache": 0,
+        "medreasn_planenh_agent_task_cache": 0,
+        "mem_agent_tripletextr_task_cache": 0,
+        "medreasn_planinit_agent_task_cache": 0,
+        "medreasn_cqgen_agent_task_cache": 0,
+        "mem_agent_thesisextr_task_cache": 0,
+        "medreasn_cagen_main_stage_cache": 0,
+        "qa_beamsearch_t_retriever_cache": 0,
+        "medreasn_canswgen_agent_task_cache": 0,
+        "answers_aggregation_main_stage_cache": 0,
+        "medreasn_e2nmatcher_main_stage_cache": 0,
+        "query_preprocessing_main_stage_cache": 0,
+        "medreasn_cquerysumm_main_stage_cache": 0,
+        "medreasn_planenh_main_stage_cache": 0,
+        "medreasn_sanswgen_agent_task_cache": 0,
+        "medreasn_searchscls_agent_task_cache": 0
+      }
+    },
+    "redis": [
+      {
+        "port": 6380,
+        "keys_before": 14,
+        "keys_after": 0
+      }
+    ],
+    "mongo_docs_left": 0,
+    "redis_keys_left": 0,
+    "cache_empty_verified": true
+  },
+  "embedding_index_cleanup": {
+    "merged_names": [
+      "published by",
+      "published on",
+      "published in",
+      "appeared on",
+      "appeared in",
+      "multinational corporation",
+      "multinational company",
+      "romantic comedy-drama",
+      "romantic comedy-drama film",
+      "halliburton",
+      "the halliburton company",
+      "washington, d.c",
+      "executed by",
+      "apple inc",
+      "guitars, vocals",
+      "1999 uefa champions league",
+      "\"these boots are made for walkin\"",
+      "united states \"billboard\" hot 100",
+      "the valley of the free hork-bajir",
+      "species of",
+      "story by",
+      "a hork-bajir",
+      "attracts flies",
+      "born in",
+      "operated by",
+      "40 million records worldwide",
+      "melbourne",
+      "inspired",
+      "here & now",
+      "aurora gory alice",
+      "18th century",
+      "over 60 million people",
+      "directed by",
+      "upper manhattan, new york city",
+      "gordon setters",
+      "irish setters",
+      "included in",
+      "subsidiary of",
+      "main characters",
+      "the battle of adwa",
+      "north berwick west links golf course (east)",
+      "17th-century",
+      "east lothian, scotland",
+      "teddy bears",
+      "recorded by",
+      "based",
+      "chairman of the",
+      "flowering plant",
+      "hypermarket chains",
+      "the americas",
+      "produced by",
+      "carrefour s.a",
+      "3%",
+      "indianapolis, indiana",
+      "1951 to 1976",
+      "1961 to 1975",
+      "new york",
+      "highest first-week sales figures (us)",
+      "westminster school in london",
+      "director of",
+      "released by",
+      "longest running drifting series in the world",
+      "played for",
+      "composed by",
+      "lincolnshire, england",
+      "formed by",
+      "national basketball association (nba)",
+      "consists of",
+      "member of",
+      "\"what are little boys made of?\"",
+      "what are little girls made of?",
+      "black comedy film",
+      "yeah",
+      "the \"\" series",
+      "television series",
+      "media attention for sports fans",
+      "2004 tv sony pictures movie \"suburban madness\"",
+      "south of st. augustine",
+      "\"the london gazette\"",
+      "opened by",
+      "the draft",
+      "mondelez international, inc.",
+      "handi-snacks",
+      "donald trump jr.",
+      "\"nina\"",
+      "\"crime and punishment\"",
+      "mrs. bixby and the colonel's coat",
+      "\"why is there air?\"",
+      "the london review of books",
+      "high-end shopping destinations",
+      "tysons corner center",
+      "viglen",
+      "data/voice communications equipment and services",
+      "liaoning province, people's republic of china",
+      "the film",
+      "founded by",
+      "stars in",
+      "the red eye grill",
+      "designed by",
+      "located in",
+      "best known"
+    ],
+    "canonical_of": {
+      "published by": "published",
+      "published on": "published",
+      "published in": "published",
+      "appeared on": "appeared",
+      "appeared in": "appeared",
+      "multinational corporation": "multinational",
+      "multinational company": "multinational",
+      "romantic comedy-drama": "drama romantic comedy",
+      "romantic comedy-drama film": "drama romantic comedy",
+      "halliburton": "halliburton company",
+      "the halliburton company": "halliburton company",
+      "washington, d.c": "washington, d.c.",
+      "executed by": "executed",
+      "apple inc": "apple",
+      "guitars, vocals": "vocals, guitar",
+      "1999 uefa champions league": "uefa champions league 1999",
+      "\"these boots are made for walkin\"": "these boots are made for walkin",
+      "united states \"billboard\" hot 100": "united states billboard hot 100",
+      "the valley of the free hork-bajir": "valley of the free hork-bajir",
+      "species of": "species",
+      "story by": "story",
+      "a hork-bajir": "hork-bajir",
+      "attracts flies": "attract flies",
+      "born in": "born",
+      "operated by": "operated",
+      "40 million records worldwide": "40 million records",
+      "melbourne": "melbourne, australia",
+      "inspired": "inspired by",
+      "here & now": "\"here & now\"",
+      "aurora gory alice": "\"aurora gory alice\"",
+      "18th century": "18th-century",
+      "over 60 million people": "over 60 million",
+      "directed by": "directed",
+      "upper manhattan, new york city": "upper manhattan",
+      "gordon setters": "gordon setter",
+      "irish setters": "irish setter",
+      "included in": "included",
+      "subsidiary of": "subsidiary",
+      "main characters": "main character",
+      "the battle of adwa": "battle of adwa",
+      "north berwick west links golf course (east)": "north berwick west links golf course",
+      "17th-century": "17th century",
+      "east lothian, scotland": "east lothian",
+      "teddy bears": "the teddy bears",
+      "recorded by": "recorded",
+      "based": "based on",
+      "chairman of the": "chairman",
+      "flowering plant": "flowering plants",
+      "hypermarket chains": "hypermarket chain",
+      "the americas": "americas",
+      "produced by": "produced",
+      "carrefour s.a": "carrefour s.a.",
+      "3%": "3",
+      "indianapolis, indiana": "indianapolis",
+      "1951 to 1976": "1951-1976",
+      "1961 to 1975": "1961-1975",
+      "new york": "new york city",
+      "highest first-week sales figures (us)": "highest first-week sales figures",
+      "westminster school in london": "westminster school",
+      "director of": "director",
+      "released by": "released",
+      "longest running drifting series in the world": "longest running drifting series",
+      "played for": "played",
+      "composed by": "composed",
+      "lincolnshire, england": "lincolnshire",
+      "formed by": "formed",
+      "national basketball association (nba)": "national basketball association",
+      "consists of": "consists",
+      "member of": "member",
+      "\"what are little boys made of?\"": "what are little boys made of?",
+      "what are little girls made of?": "\"what are little girls made of?\"",
+      "black comedy film": "black comedy",
+      "yeah": "yeah!",
+      "the \"\" series": "series",
+      "television series": "tv series",
+      "media attention for sports fans": "media attention for sports",
+      "2004 tv sony pictures movie \"suburban madness\"": "2004 tv sony pictures movie \"suburban madness",
+      "south of st. augustine": "south of st augustine",
+      "\"the london gazette\"": "the london gazette",
+      "opened by": "opened",
+      "the draft": "draft",
+      "mondelez international, inc.": "mondelez international",
+      "handi-snacks": "handi-snack",
+      "donald trump jr.": "donald trump jr",
+      "\"nina\"": "nina",
+      "\"crime and punishment\"": "crime and punishment",
+      "mrs. bixby and the colonel's coat": "\"mrs. bixby and the colonel's coat\"",
+      "\"why is there air?\"": "why is there air?",
+      "the london review of books": "london review of books",
+      "high-end shopping destinations": "high-end shopping destination",
+      "tysons corner center": "tysons corner",
+      "viglen": "viglen ltd",
+      "data/voice communications equipment and services": "data/voice communications equipment",
+      "liaoning province, people's republic of china": "liaoning province",
+      "the film": "film",
+      "founded by": "founded",
+      "stars in": "stars",
+      "the red eye grill": "red eye grill",
+      "designed by": "designed",
+      "located in": "located",
+      "best known": "best known for"
+    },
+    "limitation": "Remap chuoi payload bang dung str_id/ten da gop sang canonical; van ban tu do chua ten da gop trong cau khong doi. Kiem chung scroll Qdrant + dem OpenSearch phai bang 0 moi chay QA chuan hoa (index_clean_verified).",
+    "qdrant": {
+      "personalaiembeddb_vectorized_nodes_episodic": {
+        "points_before": 199,
+        "points_after": 199,
+        "points_remapped": 0,
+        "points_with_merged_ref_left": 0
+      },
+      "personalaiembeddb_vectorized_nodes_hyper": {
+        "points_before": 1717,
+        "points_after": 1717,
+        "points_remapped": 0,
+        "points_with_merged_ref_left": 0
+      },
+      "personalaiembeddb_vectorized_nodes_object": {
+        "points_before": 3460,
+        "points_after": 3359,
+        "points_remapped": 0,
+        "points_with_merged_ref_left": 0
+      },
+      "personalaiembeddb_vectorized_nodes_time": {
+        "points_before": 0,
+        "points_after": 0,
+        "points_remapped": 0,
+        "points_with_merged_ref_left": 0
+      },
+      "personalaiembeddb_vectorized_triplets": {
+        "points_before": 3779,
+        "points_after": 3779,
+        "points_remapped": 0,
+        "points_with_merged_ref_left": 0
+      }
+    },
+    "opensearch": {
+      "personalaiembeddb_bm25_nodes_time": {
+        "deleted": 0,
+        "failures": 0,
+        "merged_ref_count_left": 0
+      },
+      "personalaiembeddb_bm25_nodes_hyper": {
+        "deleted": 0,
+        "failures": 0,
+        "merged_ref_count_left": 0
+      },
+      "personalaiembeddb_bm25_triplets": {
+        "deleted": 0,
+        "failures": 0,
+        "merged_ref_count_left": 0
+      },
+      "personalaiembeddb_bm25_nodes_object": {
+        "deleted": 101,
+        "failures": 0,
+        "merged_ref_count_left": 0
+      },
+      "personalaiembeddb_bm25_nodes_episodic": {
+        "deleted": 0,
+        "failures": 0,
+        "merged_ref_count_left": 0
+      }
+    },
+    "qdrant_merged_ref_left": 0,
+    "opensearch_merged_ref_left": 0,
+    "index_clean_verified": true
+  }
+}
