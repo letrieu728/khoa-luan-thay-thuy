@@ -1,0 +1,29 @@
+[
+  {
+    "threshold": 0.85,
+    "n_judged_ge_threshold": 102,
+    "n_correct": 94,
+    "precision": 0.9216,
+    "wilson95_low": 0.8528,
+    "wilson95_high": 0.9597,
+    "n_candidate_pairs": 4511
+  },
+  {
+    "threshold": 0.9,
+    "n_judged_ge_threshold": 102,
+    "n_correct": 94,
+    "precision": 0.9216,
+    "wilson95_low": 0.8528,
+    "wilson95_high": 0.9597,
+    "n_candidate_pairs": 1597
+  },
+  {
+    "threshold": 0.95,
+    "n_judged_ge_threshold": 86,
+    "n_correct": 79,
+    "precision": 0.9186,
+    "wilson95_low": 0.8414,
+    "wilson95_high": 0.96,
+    "n_candidate_pairs": 284
+  }
+]

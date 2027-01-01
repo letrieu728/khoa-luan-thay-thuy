@@ -1,0 +1,22 @@
+{
+  "graph_id": "hotpotqa_e13_normalized_100q",
+  "source_graph_id": "hotpotqa_e12_frozen_100q",
+  "source_graph_sha256": "218ea563ed0b2b4602d5bb5ded16aa7a4b2e66db633800d3efbcac8772d152e7",
+  "n_nodes": 5275,
+  "n_edges": 13330,
+  "label_counts": {
+    "object": 3359,
+    "hyper": 1717,
+    "episodic": 199
+  },
+  "relation_counts": {
+    "episodic": 5860,
+    "hyper": 5508,
+    "simple": 1962
+  },
+  "n_nodes_before": 5376,
+  "n_edges_before": 13331,
+  "n_nodes_merged_away": 101,
+  "n_self_loops_dropped": 1,
+  "n_duplicate_edges_merged": 0
+}

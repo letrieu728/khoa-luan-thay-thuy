@@ -1,0 +1,129 @@
+{
+  "phase": "E1.3",
+  "status": "merged_gate_passed",
+  "source_graph_id": "hotpotqa_e12_frozen_100q",
+  "source_graph_sha256": "218ea563ed0b2b4602d5bb5ded16aa7a4b2e66db633800d3efbcac8772d152e7",
+  "normalized_graph_id": "hotpotqa_e13_normalized_100q",
+  "normalized_graph_sha256": "fec3225719b23b061fd3d4210beafd32758ccd53ab8e89aa0afc586421a2ac74",
+  "entity_labels": [
+    "object"
+  ],
+  "embedding": "intfloat/multilingual-e5-large",
+  "thresholds_tried": [
+    0.85,
+    0.9,
+    0.95
+  ],
+  "threshold_stats": {
+    "0.85": {
+      "threshold": 0.85,
+      "n_candidate_pairs": 4511,
+      "n_clusters_gt1": 297,
+      "n_nodes_merged_away_preview": 2120,
+      "max_cluster_size_preview": 1428
+    },
+    "0.9": {
+      "threshold": 0.9,
+      "n_candidate_pairs": 1597,
+      "n_clusters_gt1": 475,
+      "n_nodes_merged_away_preview": 1218,
+      "max_cluster_size_preview": 188
+    },
+    "0.95": {
+      "threshold": 0.95,
+      "n_candidate_pairs": 284,
+      "n_clusters_gt1": 211,
+      "n_nodes_merged_away_preview": 263,
+      "max_cluster_size_preview": 7
+    }
+  },
+  "n_hand_sample": 102,
+  "precision_by_threshold": [
+    {
+      "threshold": 0.85,
+      "n_judged_ge_threshold": 102,
+      "n_correct": 94,
+      "precision": 0.9216,
+      "wilson95_low": 0.8528,
+      "wilson95_high": 0.9597,
+      "n_candidate_pairs": 4511
+    },
+    {
+      "threshold": 0.9,
+      "n_judged_ge_threshold": 102,
+      "n_correct": 94,
+      "precision": 0.9216,
+      "wilson95_low": 0.8528,
+      "wilson95_high": 0.9597,
+      "n_candidate_pairs": 1597
+    },
+    {
+      "threshold": 0.95,
+      "n_judged_ge_threshold": 86,
+      "n_correct": 79,
+      "precision": 0.9186,
+      "wilson95_low": 0.8414,
+      "wilson95_high": 0.96,
+      "n_candidate_pairs": 284
+    }
+  ],
+  "gate": {
+    "gate_pass": true,
+    "merge_rule": "v2_numeric_guard_string_rules",
+    "chosen_threshold": null,
+    "precision_at_chosen": 0.9216,
+    "n_judged": 102,
+    "n_judged_ge_chosen": 102,
+    "n_correct": 94,
+    "wilson95_at_chosen": [
+      0.8528,
+      0.9597
+    ],
+    "rule_counts": {
+      "exact_norm": 20,
+      "cos99": 2,
+      "token_set": 2,
+      "stopword_subset": 50,
+      "stem_token_set": 9,
+      "prefix_cos97": 19
+    },
+    "selection_rule": "toan bo cap qua luat v2 duoc cham tay; precision luat >= 0,9 va >= 100 cap"
+  },
+  "graph_before": {
+    "n_nodes": 5376,
+    "n_edges": 13331,
+    "label_counts": {
+      "object": 3460,
+      "hyper": 1717,
+      "episodic": 199
+    },
+    "relation_counts": {
+      "episodic": 5860,
+      "hyper": 5508,
+      "simple": 1963
+    }
+  },
+  "graph_after": {
+    "graph_id": "hotpotqa_e13_normalized_100q",
+    "source_graph_id": "hotpotqa_e12_frozen_100q",
+    "source_graph_sha256": "218ea563ed0b2b4602d5bb5ded16aa7a4b2e66db633800d3efbcac8772d152e7",
+    "n_nodes": 5275,
+    "n_edges": 13330,
+    "label_counts": {
+      "object": 3359,
+      "hyper": 1717,
+      "episodic": 199
+    },
+    "relation_counts": {
+      "episodic": 5860,
+      "hyper": 5508,
+      "simple": 1962
+    },
+    "n_nodes_before": 5376,
+    "n_edges_before": 13331,
+    "n_nodes_merged_away": 101,
+    "n_self_loops_dropped": 1,
+    "n_duplicate_edges_merged": 0
+  },
+  "recall_note": "Precision do tren mau cham tay cap ung vien; recall gop khong do truc tiep o E1.3, doc cung so cum/cap theo nguong va ket qua QA mot bien o E1.4."
+}

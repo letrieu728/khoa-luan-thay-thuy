@@ -1,0 +1,1249 @@
+[
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:293",
+    "canonical_name": "published",
+    "size": 4,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1713",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:293",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4682",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4808"
+    ],
+    "member_names": [
+      "published by",
+      "published",
+      "published on",
+      "published in"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1186",
+    "canonical_name": "appeared",
+    "size": 3,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1186",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2911",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4854"
+    ],
+    "member_names": [
+      "appeared",
+      "appeared on",
+      "appeared in"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2287",
+    "canonical_name": "multinational",
+    "size": 3,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2287",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3633",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4643"
+    ],
+    "member_names": [
+      "multinational",
+      "multinational corporation",
+      "multinational company"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:242",
+    "canonical_name": "drama romantic comedy",
+    "size": 3,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:242",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:679",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:689"
+    ],
+    "member_names": [
+      "drama romantic comedy",
+      "romantic comedy-drama",
+      "romantic comedy-drama film"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3621",
+    "canonical_name": "halliburton company",
+    "size": 3,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3567",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3621",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3631"
+    ],
+    "member_names": [
+      "halliburton",
+      "halliburton company",
+      "the halliburton company"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1011",
+    "canonical_name": "washington, d.c.",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1011",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:999"
+    ],
+    "member_names": [
+      "washington, d.c.",
+      "washington, d.c"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1093",
+    "canonical_name": "executed",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1093",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2103"
+    ],
+    "member_names": [
+      "executed",
+      "executed by"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1220",
+    "canonical_name": "apple",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1212",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1220"
+    ],
+    "member_names": [
+      "apple inc",
+      "apple"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1297",
+    "canonical_name": "vocals, guitar",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1297",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1299"
+    ],
+    "member_names": [
+      "vocals, guitar",
+      "guitars, vocals"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1346",
+    "canonical_name": "uefa champions league 1999",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1346",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1361"
+    ],
+    "member_names": [
+      "uefa champions league 1999",
+      "1999 uefa champions league"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1368",
+    "canonical_name": "these boots are made for walkin",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1368",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1374"
+    ],
+    "member_names": [
+      "these boots are made for walkin",
+      "\"these boots are made for walkin\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1372",
+    "canonical_name": "united states billboard hot 100",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1372",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1384"
+    ],
+    "member_names": [
+      "united states billboard hot 100",
+      "united states \"billboard\" hot 100"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:147",
+    "canonical_name": "valley of the free hork-bajir",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:127",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:147"
+    ],
+    "member_names": [
+      "the valley of the free hork-bajir",
+      "valley of the free hork-bajir"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1502",
+    "canonical_name": "species",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1502",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1504"
+    ],
+    "member_names": [
+      "species",
+      "species of"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:151",
+    "canonical_name": "story",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:151",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3837"
+    ],
+    "member_names": [
+      "story",
+      "story by"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:152",
+    "canonical_name": "hork-bajir",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:131",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:152"
+    ],
+    "member_names": [
+      "a hork-bajir",
+      "hork-bajir"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1570",
+    "canonical_name": "attract flies",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1544",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1570"
+    ],
+    "member_names": [
+      "attracts flies",
+      "attract flies"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:16",
+    "canonical_name": "born",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1287",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:16"
+    ],
+    "member_names": [
+      "born in",
+      "born"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1644",
+    "canonical_name": "operated",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1644",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5039"
+    ],
+    "member_names": [
+      "operated",
+      "operated by"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1784",
+    "canonical_name": "40 million records",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1768",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1784"
+    ],
+    "member_names": [
+      "40 million records worldwide",
+      "40 million records"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1941",
+    "canonical_name": "melbourne, australia",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1941",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1959"
+    ],
+    "member_names": [
+      "melbourne, australia",
+      "melbourne"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1975",
+    "canonical_name": "inspired by",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1975",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2581"
+    ],
+    "member_names": [
+      "inspired by",
+      "inspired"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1995",
+    "canonical_name": "\"here & now\"",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1984",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1995"
+    ],
+    "member_names": [
+      "here & now",
+      "\"here & now\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:1999",
+    "canonical_name": "\"aurora gory alice\"",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1985",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1999"
+    ],
+    "member_names": [
+      "aurora gory alice",
+      "\"aurora gory alice\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:211",
+    "canonical_name": "18th-century",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:211",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4362"
+    ],
+    "member_names": [
+      "18th-century",
+      "18th century"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2128",
+    "canonical_name": "over 60 million",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2112",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2128"
+    ],
+    "member_names": [
+      "over 60 million people",
+      "over 60 million"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:22",
+    "canonical_name": "directed",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:22",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:259"
+    ],
+    "member_names": [
+      "directed",
+      "directed by"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2206",
+    "canonical_name": "upper manhattan",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2206",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2213"
+    ],
+    "member_names": [
+      "upper manhattan",
+      "upper manhattan, new york city"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2239",
+    "canonical_name": "gordon setter",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2239",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2254"
+    ],
+    "member_names": [
+      "gordon setter",
+      "gordon setters"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2240",
+    "canonical_name": "irish setter",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2240",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2256"
+    ],
+    "member_names": [
+      "irish setter",
+      "irish setters"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2250",
+    "canonical_name": "included",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2250",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2697"
+    ],
+    "member_names": [
+      "included",
+      "included in"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2293",
+    "canonical_name": "subsidiary",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2293",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:280"
+    ],
+    "member_names": [
+      "subsidiary",
+      "subsidiary of"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2311",
+    "canonical_name": "main character",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:194",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2311"
+    ],
+    "member_names": [
+      "main characters",
+      "main character"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2358",
+    "canonical_name": "battle of adwa",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2358",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2368"
+    ],
+    "member_names": [
+      "battle of adwa",
+      "the battle of adwa"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2495",
+    "canonical_name": "north berwick west links golf course",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2472",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2495"
+    ],
+    "member_names": [
+      "north berwick west links golf course (east)",
+      "north berwick west links golf course"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2507",
+    "canonical_name": "17th century",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2507",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4320"
+    ],
+    "member_names": [
+      "17th century",
+      "17th-century"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2513",
+    "canonical_name": "east lothian",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2467",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2513"
+    ],
+    "member_names": [
+      "east lothian, scotland",
+      "east lothian"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2549",
+    "canonical_name": "the teddy bears",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2549",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2583"
+    ],
+    "member_names": [
+      "the teddy bears",
+      "teddy bears"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2584",
+    "canonical_name": "recorded",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1379",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2584"
+    ],
+    "member_names": [
+      "recorded by",
+      "recorded"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:263",
+    "canonical_name": "based on",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:263",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:295"
+    ],
+    "member_names": [
+      "based on",
+      "based"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2675",
+    "canonical_name": "chairman",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2664",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2675"
+    ],
+    "member_names": [
+      "chairman of the",
+      "chairman"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2703",
+    "canonical_name": "flowering plants",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1491",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2703"
+    ],
+    "member_names": [
+      "flowering plant",
+      "flowering plants"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2754",
+    "canonical_name": "hypermarket chain",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2754",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2789"
+    ],
+    "member_names": [
+      "hypermarket chain",
+      "hypermarket chains"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2775",
+    "canonical_name": "americas",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2775",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2796"
+    ],
+    "member_names": [
+      "americas",
+      "the americas"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:278",
+    "canonical_name": "produced",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:261",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:278"
+    ],
+    "member_names": [
+      "produced by",
+      "produced"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2781",
+    "canonical_name": "carrefour s.a.",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2769",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2781"
+    ],
+    "member_names": [
+      "carrefour s.a",
+      "carrefour s.a."
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2809",
+    "canonical_name": "3",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2131",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2809"
+    ],
+    "member_names": [
+      "3%",
+      "3"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2831",
+    "canonical_name": "indianapolis",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2820",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2831"
+    ],
+    "member_names": [
+      "indianapolis, indiana",
+      "indianapolis"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2870",
+    "canonical_name": "1951-1976",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2870",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2890"
+    ],
+    "member_names": [
+      "1951-1976",
+      "1951 to 1976"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2882",
+    "canonical_name": "1961-1975",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2882",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2909"
+    ],
+    "member_names": [
+      "1961-1975",
+      "1961 to 1975"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:289",
+    "canonical_name": "new york city",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2463",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:289"
+    ],
+    "member_names": [
+      "new york",
+      "new york city"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2949",
+    "canonical_name": "highest first-week sales figures",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2926",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2949"
+    ],
+    "member_names": [
+      "highest first-week sales figures (us)",
+      "highest first-week sales figures"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:2996",
+    "canonical_name": "westminster school",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2996",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3003"
+    ],
+    "member_names": [
+      "westminster school",
+      "westminster school in london"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3",
+    "canonical_name": "director",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:990"
+    ],
+    "member_names": [
+      "director",
+      "director of"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:309",
+    "canonical_name": "released",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:309",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:312"
+    ],
+    "member_names": [
+      "released",
+      "released by"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3090",
+    "canonical_name": "longest running drifting series",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3061",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3090"
+    ],
+    "member_names": [
+      "longest running drifting series in the world",
+      "longest running drifting series"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3130",
+    "canonical_name": "played",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3130",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3132"
+    ],
+    "member_names": [
+      "played",
+      "played for"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:320",
+    "canonical_name": "composed",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:320",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3387"
+    ],
+    "member_names": [
+      "composed",
+      "composed by"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3210",
+    "canonical_name": "lincolnshire",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3204",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3210"
+    ],
+    "member_names": [
+      "lincolnshire, england",
+      "lincolnshire"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:334",
+    "canonical_name": "formed",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2025",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:334"
+    ],
+    "member_names": [
+      "formed by",
+      "formed"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3371",
+    "canonical_name": "national basketball association",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3298",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3371"
+    ],
+    "member_names": [
+      "national basketball association (nba)",
+      "national basketball association"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:339",
+    "canonical_name": "consists",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:339",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4648"
+    ],
+    "member_names": [
+      "consists",
+      "consists of"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:342",
+    "canonical_name": "member",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2457",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:342"
+    ],
+    "member_names": [
+      "member of",
+      "member"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3525",
+    "canonical_name": "what are little boys made of?",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3525",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3544"
+    ],
+    "member_names": [
+      "what are little boys made of?",
+      "\"what are little boys made of?\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3527",
+    "canonical_name": "\"what are little girls made of?\"",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3519",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3527"
+    ],
+    "member_names": [
+      "what are little girls made of?",
+      "\"what are little girls made of?\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3645",
+    "canonical_name": "black comedy",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3645",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3658"
+    ],
+    "member_names": [
+      "black comedy",
+      "black comedy film"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3777",
+    "canonical_name": "yeah!",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3755",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3777"
+    ],
+    "member_names": [
+      "yeah",
+      "yeah!"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3965",
+    "canonical_name": "series",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3965",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3987"
+    ],
+    "member_names": [
+      "series",
+      "the \"\" series"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:3995",
+    "canonical_name": "tv series",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3995",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4001"
+    ],
+    "member_names": [
+      "tv series",
+      "television series"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4077",
+    "canonical_name": "media attention for sports",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4077",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4078"
+    ],
+    "member_names": [
+      "media attention for sports",
+      "media attention for sports fans"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4280",
+    "canonical_name": "2004 tv sony pictures movie \"suburban madness",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4280",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4288"
+    ],
+    "member_names": [
+      "2004 tv sony pictures movie \"suburban madness",
+      "2004 tv sony pictures movie \"suburban madness\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4336",
+    "canonical_name": "south of st augustine",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4332",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4336"
+    ],
+    "member_names": [
+      "south of st. augustine",
+      "south of st augustine"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4410",
+    "canonical_name": "the london gazette",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4410",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4424"
+    ],
+    "member_names": [
+      "the london gazette",
+      "\"the london gazette\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:445",
+    "canonical_name": "opened",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3017",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:445"
+    ],
+    "member_names": [
+      "opened by",
+      "opened"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4586",
+    "canonical_name": "draft",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4571",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4586"
+    ],
+    "member_names": [
+      "the draft",
+      "draft"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4614",
+    "canonical_name": "mondelez international",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4614",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4641"
+    ],
+    "member_names": [
+      "mondelez international",
+      "mondelez international, inc."
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4617",
+    "canonical_name": "handi-snack",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4613",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4617"
+    ],
+    "member_names": [
+      "handi-snacks",
+      "handi-snack"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4712",
+    "canonical_name": "donald trump jr",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4712",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4724"
+    ],
+    "member_names": [
+      "donald trump jr",
+      "donald trump jr."
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4777",
+    "canonical_name": "nina",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4777",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4786"
+    ],
+    "member_names": [
+      "nina",
+      "\"nina\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4778",
+    "canonical_name": "crime and punishment",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4778",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4789"
+    ],
+    "member_names": [
+      "crime and punishment",
+      "\"crime and punishment\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:4847",
+    "canonical_name": "\"mrs. bixby and the colonel's coat\"",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4838",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:4847"
+    ],
+    "member_names": [
+      "mrs. bixby and the colonel's coat",
+      "\"mrs. bixby and the colonel's coat\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5007",
+    "canonical_name": "why is there air?",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5007",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5012"
+    ],
+    "member_names": [
+      "why is there air?",
+      "\"why is there air?\""
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5104",
+    "canonical_name": "london review of books",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5104",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5113"
+    ],
+    "member_names": [
+      "london review of books",
+      "the london review of books"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5158",
+    "canonical_name": "high-end shopping destination",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5155",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5158"
+    ],
+    "member_names": [
+      "high-end shopping destinations",
+      "high-end shopping destination"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5172",
+    "canonical_name": "tysons corner",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5156",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5172"
+    ],
+    "member_names": [
+      "tysons corner center",
+      "tysons corner"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5202",
+    "canonical_name": "viglen ltd",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5190",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5202"
+    ],
+    "member_names": [
+      "viglen",
+      "viglen ltd"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5207",
+    "canonical_name": "data/voice communications equipment",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5207",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5215"
+    ],
+    "member_names": [
+      "data/voice communications equipment",
+      "data/voice communications equipment and services"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:5274",
+    "canonical_name": "liaoning province",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5268",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:5274"
+    ],
+    "member_names": [
+      "liaoning province, people's republic of china",
+      "liaoning province"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:58",
+    "canonical_name": "film",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3452",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:58"
+    ],
+    "member_names": [
+      "the film",
+      "film"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:583",
+    "canonical_name": "founded",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:1612",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:583"
+    ],
+    "member_names": [
+      "founded by",
+      "founded"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:60",
+    "canonical_name": "stars",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3426",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:60"
+    ],
+    "member_names": [
+      "stars in",
+      "stars"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:802",
+    "canonical_name": "red eye grill",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:802",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:823"
+    ],
+    "member_names": [
+      "red eye grill",
+      "the red eye grill"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:814",
+    "canonical_name": "designed",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:2101",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:814"
+    ],
+    "member_names": [
+      "designed by",
+      "designed"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:918",
+    "canonical_name": "located",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:3037",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:918"
+    ],
+    "member_names": [
+      "located in",
+      "located"
+    ]
+  },
+  {
+    "canonical_element_id": "4:9bfb8466-29b6-492c-82ad-5225c423b863:985",
+    "canonical_name": "best known for",
+    "size": 2,
+    "member_element_ids": [
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:20",
+      "4:9bfb8466-29b6-492c-82ad-5225c423b863:985"
+    ],
+    "member_names": [
+      "best known",
+      "best known for"
+    ]
+  }
+]

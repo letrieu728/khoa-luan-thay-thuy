@@ -1,0 +1,67 @@
+{
+  "graph_id": "hotpotqa_e13_normalized_100q",
+  "source_graph_id": "hotpotqa_e12_frozen_100q",
+  "source_graph_sha256": "218ea563ed0b2b4602d5bb5ded16aa7a4b2e66db633800d3efbcac8772d152e7",
+  "nodes_sha256": "bd675ec3c1c621c4e7578b89ea17a9d36431fe1cad92f4cd2ee5323bd8620d87",
+  "edges_sha256": "3e6a2be5e3e82f8c5b7489b8d21870059e45758ad3418dd4772dfd559c95a1a4",
+  "graph_sha256": "fec3225719b23b061fd3d4210beafd32758ccd53ab8e89aa0afc586421a2ac74",
+  "config": {
+    "entity_labels": [
+      "object"
+    ],
+    "embedding": "intfloat/multilingual-e5-large",
+    "thresholds_tried": [
+      0.85,
+      0.9,
+      0.95
+    ],
+    "chosen_threshold": -1,
+    "precision_gate": 0.9,
+    "seed": 42
+  },
+  "gate": {
+    "gate_pass": true,
+    "merge_rule": "v2_numeric_guard_string_rules",
+    "chosen_threshold": null,
+    "precision_at_chosen": 0.9216,
+    "n_judged": 102,
+    "n_judged_ge_chosen": 102,
+    "n_correct": 94,
+    "wilson95_at_chosen": [
+      0.8528,
+      0.9597
+    ],
+    "rule_counts": {
+      "exact_norm": 20,
+      "cos99": 2,
+      "token_set": 2,
+      "stopword_subset": 50,
+      "stem_token_set": 9,
+      "prefix_cos97": 19
+    },
+    "selection_rule": "toan bo cap qua luat v2 duoc cham tay; precision luat >= 0,9 va >= 100 cap"
+  },
+  "stats": {
+    "graph_id": "hotpotqa_e13_normalized_100q",
+    "source_graph_id": "hotpotqa_e12_frozen_100q",
+    "source_graph_sha256": "218ea563ed0b2b4602d5bb5ded16aa7a4b2e66db633800d3efbcac8772d152e7",
+    "n_nodes": 5275,
+    "n_edges": 13330,
+    "label_counts": {
+      "object": 3359,
+      "hyper": 1717,
+      "episodic": 199
+    },
+    "relation_counts": {
+      "episodic": 5860,
+      "hyper": 5508,
+      "simple": 1962
+    },
+    "n_nodes_before": 5376,
+    "n_edges_before": 13331,
+    "n_nodes_merged_away": 101,
+    "n_self_loops_dropped": 1,
+    "n_duplicate_edges_merged": 0
+  },
+  "note": "Hash tren bang dinh/canh da chuan hoa, cung cach tinh nhu do thi dong bang E1.2; E1.4 dung graph_sha256 nay cho dieu kien da chuan hoa, khong tron voi do thi goc."
+}
