@@ -110,3 +110,63 @@ E12_qa_contains_gold_cum.png, E12_qa_em_cum.png,
 E12_qa_latency_mean_cum.png, E12_memorize_docs_done.png. Connector GitHub
 chỉ đẩy UTF-8 nên ảnh chưa lên GitHub, cần tải lên bằng giao diện web
 hoặc git như các panel GRPO trước đây.
+
+## E1.2 rerun - cổng trace đạt
+
+Notebook Kaggle private `personalai-e12-rerun-trace` Version 1,
+GPU T4 x2, chạy 9.465,5 giây (2 giờ 37 phút 45 giây), thành công.
+W&B project `personalai-2.0`, run `E1.2-rerun-frozen-graph-trace`
+(id `2qkcp5o3`), Finished, runtime 2 giờ 37 phút 9 giây.
+Cấu hình P2 như Version 1: pool 200 tài liệu, 100 câu, plan bật,
+BS+NR, max_paths 18, filter 50, clue-query 8, seed 42,
+temperature 0, qwen2.5:7b, multilingual-e5-large.
+
+- Memorize 200/200 tài liệu, 76,26 phút, 2,623 tài liệu/phút,
+  exit_code 0. W&B memorize/docs_done hiển thị 199 ở bước log cuối.
+- Đồ thị `hotpotqa_e12_frozen_100q`: 5.376 đỉnh (object 3.460,
+  hyper 1.717, episodic 199), 13.331 cạnh (simple 1.963, hyper
+  5.508, episodic 5.860), mean_degree 4,9594, max_degree 101,
+  isolated_nodes 0. graph_sha256
+  `218ea563ed0b2b4602d5bb5ded16aa7a4b2e66db633800d3efbcac8772d152e7`.
+  Kiểm chứng độc lập trên gói Output tải về
+  (`pai-e12-rerun-results.tgz`): nodes.jsonl 5.376 dòng, SHA-256
+  `b7c41f74dcf99a5124d6becdf6463f8b7d801c8040580c7acf7b20ac7960f093`;
+  edges.jsonl 13.331 dòng, SHA-256
+  `7b4f5241473c984dc665742eaef9fd259a6aa9847a1791856d861bf5298960cd`;
+  cả hai khớp graph_manifest.json. trace_e12.jsonl đủ 100 bản ghi,
+  graph_sha256 khớp 100/100, raw_trace không rỗng 100/100.
+  trace_e12.jsonl (295 MB) giữ ở Kaggle Output và bản local, không
+  đẩy GitHub; summary, kết quả từng câu, mẫu chấm tay, manifest,
+  thống kê và bảng đỉnh/cạnh ở `du-lieu-e12-rerun/`.
+- QA 100 câu: n_error 0, contains_gold 55/100, EM 3/100, latency
+  trung bình 39,098 giây/câu (summary làm tròn 39,1), tối đa
+  197,7 giây. Tính lại độc lập từ qa_results.jsonl/trace_e12.jsonl
+  cho cùng số. Memorize lại cho graph_sha256 mới nên số QA không
+  so trực tiếp với Version 1 (53/100, EM 4/100) như một biến.
+  Mẫu chấm tay bất đồng: 73 câu
+  (`du-lieu-e12-rerun/hand_audit_sample.jsonl`), chưa chấm tay.
+- Trường trace không rỗng: plan_steps 100/100,
+  extracted_entities 93/100, clue_queries 93/100, graph_paths
+  92/100, retrieved_documents 92/100, synthesis_prompt 99/100.
+  gate_pass true, gate_pass_content true, mọi gate_checks true
+  (plan_steps và synthesis_prompt từ 95/100; extracted_entities và
+  clue_queries từ 85/100; graph_paths và retrieved_documents từ
+  90% câu success, n_success_rinfo 87; raw_trace đủ 100).
+  Khói thử trace 3 câu đạt trước khi chạy phần còn lại.
+- Lỗi không chết trong lượt chạy: AttributeError
+  `Neo4jGraphConnector.execute_query` ở bước kiểm tra đồ thị và
+  tee securityadmin_demo.sh Permission denied ở setup; kernel chạy
+  tiếp, qa/error 0.
+
+Kết luận: cổng nội dung trace E1.2 đạt. Bước kế tiếp theo plan là
+E1.3 chuẩn hóa thực thể trên đồ thị đóng băng graph_sha256 trên,
+cổng precision gộp mẫu chấm tay từ 0,9.
+
+## Biểu đồ W&B E1.2 rerun
+
+Panel thật xuất PNG từ run 2qkcp5o3, lưu local ở
+`01-personalai-2.0/hinh-anh/`: E12rerun_memorize_docs_done.png,
+E12rerun_qa_contains_gold_cum.png, E12rerun_qa_em_cum.png,
+E12rerun_qa_latency_mean_cum.png, E12rerun_trace_fields_nonempty.png,
+E12rerun_trace_n_graph_paths.png. Connector GitHub chỉ đẩy UTF-8
+nên ảnh chưa lên GitHub.

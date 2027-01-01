@@ -1,0 +1,19 @@
+{
+  "graph_id": "hotpotqa_e12_frozen_100q",
+  "n_nodes": 5376,
+  "n_edges": 13331,
+  "label_counts": {
+    "object": 3460,
+    "hyper": 1717,
+    "episodic": 199
+  },
+  "relation_counts": {
+    "simple": 1963,
+    "hyper": 5508,
+    "episodic": 5860
+  },
+  "mean_degree": 4.9594,
+  "max_degree": 101,
+  "isolated_nodes": 0,
+  "dropped_embedding_keys": []
+}
