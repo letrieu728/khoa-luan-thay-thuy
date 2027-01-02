@@ -1,0 +1,25 @@
+{
+  "n": 200,
+  "hits_at_1": 0.47,
+  "em": 0.47,
+  "answered": 200,
+  "mean_search": 1.0,
+  "mean_invalid": 0.0,
+  "eval_minutes": 121.1490200360616,
+  "smoke": {
+    "n": 20,
+    "hits": 8,
+    "em": 8,
+    "answered": 20,
+    "gate": 16,
+    "passed": true,
+    "first_actions": {
+      "search_time": 20
+    },
+    "empty_first": 0,
+    "mean_search": 1.0,
+    "mean_invalid": 0.0,
+    "minutes": 10.43429399728775
+  },
+  "label": "SFT eval lai harness sua, run thu nho"
+}
