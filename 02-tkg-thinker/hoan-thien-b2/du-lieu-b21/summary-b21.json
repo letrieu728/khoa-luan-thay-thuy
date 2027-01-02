@@ -1,0 +1,209 @@
+{
+ "n_common": 200,
+ "marks": {
+  "tier_a": {
+   "hits": 54,
+   "n": 200,
+   "hits_at_1": 0.27,
+   "wilson95": [
+    0.2132,
+    0.3354
+   ],
+   "by_qtype": {
+    "after_first": {
+     "hits": 0,
+     "n": 23,
+     "hits_at_1": 0.0
+    },
+    "before_after": {
+     "hits": 14,
+     "n": 41,
+     "hits_at_1": 0.34146341463414637
+    },
+    "before_last": {
+     "hits": 1,
+     "n": 23,
+     "hits_at_1": 0.043478260869565216
+    },
+    "equal": {
+     "hits": 29,
+     "n": 63,
+     "hits_at_1": 0.4603174603174603
+    },
+    "equal_multi": {
+     "hits": 4,
+     "n": 12,
+     "hits_at_1": 0.3333333333333333
+    },
+    "first_last": {
+     "hits": 6,
+     "n": 38,
+     "hits_at_1": 0.15789473684210525
+    }
+   }
+  },
+  "sft": {
+   "hits": 94,
+   "n": 200,
+   "hits_at_1": 0.47,
+   "wilson95": [
+    0.402,
+    0.5391
+   ],
+   "by_qtype": {
+    "after_first": {
+     "hits": 2,
+     "n": 23,
+     "hits_at_1": 0.08695652173913043
+    },
+    "before_after": {
+     "hits": 13,
+     "n": 41,
+     "hits_at_1": 0.3170731707317073
+    },
+    "before_last": {
+     "hits": 0,
+     "n": 23,
+     "hits_at_1": 0.0
+    },
+    "equal": {
+     "hits": 43,
+     "n": 63,
+     "hits_at_1": 0.6825396825396826
+    },
+    "equal_multi": {
+     "hits": 4,
+     "n": 12,
+     "hits_at_1": 0.3333333333333333
+    },
+    "first_last": {
+     "hits": 32,
+     "n": 38,
+     "hits_at_1": 0.8421052631578947
+    }
+   }
+  },
+  "grpo": {
+   "hits": 100,
+   "n": 200,
+   "hits_at_1": 0.5,
+   "wilson95": [
+    0.4314,
+    0.5686
+   ],
+   "by_qtype": {
+    "after_first": {
+     "hits": 2,
+     "n": 23,
+     "hits_at_1": 0.08695652173913043
+    },
+    "before_after": {
+     "hits": 17,
+     "n": 41,
+     "hits_at_1": 0.4146341463414634
+    },
+    "before_last": {
+     "hits": 0,
+     "n": 23,
+     "hits_at_1": 0.0
+    },
+    "equal": {
+     "hits": 46,
+     "n": 63,
+     "hits_at_1": 0.7301587301587301
+    },
+    "equal_multi": {
+     "hits": 3,
+     "n": 12,
+     "hits_at_1": 0.25
+    },
+    "first_last": {
+     "hits": 32,
+     "n": 38,
+     "hits_at_1": 0.8421052631578947
+    }
+   }
+  },
+  "multiturn": {
+   "hits": 122,
+   "n": 200,
+   "hits_at_1": 0.61,
+   "wilson95": [
+    0.5409,
+    0.6749
+   ],
+   "by_qtype": {
+    "after_first": {
+     "hits": 2,
+     "n": 23,
+     "hits_at_1": 0.08695652173913043
+    },
+    "before_after": {
+     "hits": 22,
+     "n": 41,
+     "hits_at_1": 0.5365853658536586
+    },
+    "before_last": {
+     "hits": 2,
+     "n": 23,
+     "hits_at_1": 0.08695652173913043
+    },
+    "equal": {
+     "hits": 58,
+     "n": 63,
+     "hits_at_1": 0.9206349206349206
+    },
+    "equal_multi": {
+     "hits": 6,
+     "n": 12,
+     "hits_at_1": 0.5
+    },
+    "first_last": {
+     "hits": 32,
+     "n": 38,
+     "hits_at_1": 0.8421052631578947
+    }
+   }
+  }
+ },
+ "paired": {
+  "tier_a_vs_sft": {
+   "win": 20,
+   "loss": 60,
+   "tie": 120,
+   "mcnemar_exact_p": 0.0
+  },
+  "tier_a_vs_grpo": {
+   "win": 17,
+   "loss": 63,
+   "tie": 120,
+   "mcnemar_exact_p": 0.0
+  },
+  "tier_a_vs_multiturn": {
+   "win": 11,
+   "loss": 79,
+   "tie": 110,
+   "mcnemar_exact_p": 0.0
+  },
+  "sft_vs_grpo": {
+   "win": 2,
+   "loss": 8,
+   "tie": 190,
+   "mcnemar_exact_p": 0.1094
+  },
+  "sft_vs_multiturn": {
+   "win": 9,
+   "loss": 37,
+   "tie": 154,
+   "mcnemar_exact_p": 0.0
+  },
+  "grpo_vs_multiturn": {
+   "win": 8,
+   "loss": 30,
+   "tie": 162,
+   "mcnemar_exact_p": 0.0005
+  }
+ },
+ "phase": "B2.1-raw-bon-moc",
+ "note": "Hit tinh lai tu pred/gold tung cau (subset, chuan hoa thuong); Tier A dung hit_subset. Raw day du SFT trong eval200_sft_raw.jsonl; GRPO/multiturn ban rut gon trich tu Output Kaggle qua notebook CPU tkg-b21-raw-grpo-multiturn (raw day du con tren Kaggle, output goc 449-745 MB)."
+}
